@@ -4,26 +4,6 @@
   "group": "AI 인프라 — 네트워킹 · 광 · 네오클라우드",
   "series": [
     {
-      "date": "2016-11-23",
-      "value": 5.95
-    },
-    {
-      "date": "2016-11-25",
-      "value": 5.92
-    },
-    {
-      "date": "2016-11-28",
-      "value": 6.0
-    },
-    {
-      "date": "2016-11-29",
-      "value": 5.97
-    },
-    {
-      "date": "2016-11-30",
-      "value": 5.93
-    },
-    {
       "date": "2016-12-01",
       "value": 5.83
     },
@@ -10053,19 +10033,35 @@
     },
     {
       "date": "2026-11-23",
-      "value": 179.51
+      "value": 178.31
+    },
+    {
+      "date": "2026-11-24",
+      "value": 168.56
+    },
+    {
+      "date": "2026-11-25",
+      "value": 163.99
+    },
+    {
+      "date": "2026-11-27",
+      "value": 174.73
+    },
+    {
+      "date": "2026-11-30",
+      "value": 182.13
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 226787049472.0,
-      "pe_ratio": 48.124664,
-      "forward_pe": 29.734138,
+      "market_cap": 230103482368.0,
+      "pe_ratio": 48.82842,
+      "forward_pe": 30.168959,
       "eps_ttm": 3.73,
       "dividend_yield": 0.0,
       "profit_margin": 0.39966,
       "operating_margin": 0.43827,
-      "price_to_book": 13.788985,
+      "price_to_book": 13.990629,
       "return_on_equity": 0.33519
     },
     "quarterly": [
@@ -10114,8 +10110,8 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 179.51,
+    "as_of": "2026-11-30",
+    "current_price": 182.13,
     "sector": "Technology",
     "methods": {
       "pe_benchmark": {
@@ -10124,7 +10120,7 @@
         "note": "EPS_TTM × 섹터 P/E (28)"
       },
       "forward_pe_benchmark": {
-        "fair_value": 132.82,
+        "fair_value": 132.81,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (22)"
       },
@@ -10134,8 +10130,8 @@
         "note": "sqrt(22.5 × EPS × 주당순자산)"
       }
     },
-    "fair_value": 98.68,
-    "valuation_gap": 0.8192,
+    "fair_value": 98.67,
+    "valuation_gap": 0.8458,
     "signal": "expensive",
     "gap_series_weekly": [
       {
@@ -10265,10 +10261,16 @@
         "gap": 0.6093
       },
       {
-        "date": "2026-11-23",
-        "price": 179.51,
+        "date": "2026-11-27",
+        "price": 174.73,
         "fair_value": 104.16,
-        "gap": 0.7234
+        "gap": 0.6775
+      },
+      {
+        "date": "2026-11-30",
+        "price": 182.13,
+        "fair_value": 104.16,
+        "gap": 0.7486
       }
     ],
     "qualitative": {
@@ -10292,10 +10294,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-08-31",
-          "narrative_score": 0.39
-        },
         {
           "date": "2026-09-07",
           "narrative_score": 0.39

@@ -4,26 +4,6 @@
   "group": "소비재",
   "series": [
     {
-      "date": "2016-11-23",
-      "value": 46.36
-    },
-    {
-      "date": "2016-11-25",
-      "value": 46.24
-    },
-    {
-      "date": "2016-11-28",
-      "value": 46.36
-    },
-    {
-      "date": "2016-11-29",
-      "value": 46.83
-    },
-    {
-      "date": "2016-11-30",
-      "value": 46.67
-    },
-    {
       "date": "2016-12-01",
       "value": 47.1
     },
@@ -3169,7 +3149,7 @@
     },
     {
       "date": "2020-01-17",
-      "value": 80.02
+      "value": 80.03
     },
     {
       "date": "2020-01-21",
@@ -10053,19 +10033,35 @@
     },
     {
       "date": "2026-11-23",
-      "value": 106.2
+      "value": 106.36
+    },
+    {
+      "date": "2026-11-24",
+      "value": 106.38
+    },
+    {
+      "date": "2026-11-25",
+      "value": 107.74
+    },
+    {
+      "date": "2026-11-27",
+      "value": 108.8
+    },
+    {
+      "date": "2026-11-30",
+      "value": 109.26
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 121090015232.0,
-      "pe_ratio": 48.058823,
-      "forward_pe": 28.512062,
-      "eps_ttm": 2.21,
-      "dividend_yield": 2.44,
+      "market_cap": 124567322624.0,
+      "pe_ratio": 48.995518,
+      "forward_pe": 29.330835,
+      "eps_ttm": 2.23,
+      "dividend_yield": 2.32,
       "profit_margin": 0.06665,
       "operating_margin": 0.10949001,
-      "price_to_book": -15.788612,
+      "price_to_book": -16.24201,
       "return_on_equity": null
     },
     "quarterly": [
@@ -10114,23 +10110,23 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 106.2,
+    "as_of": "2026-11-30",
+    "current_price": 109.26,
     "sector": "Consumer Discretionary",
     "methods": {
       "pe_benchmark": {
-        "fair_value": 55.25,
+        "fair_value": 55.75,
         "weight": 5.0,
         "note": "EPS_TTM × 섹터 P/E (25)"
       },
       "forward_pe_benchmark": {
-        "fair_value": 74.49,
+        "fair_value": 74.5,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (20)"
       }
     },
-    "fair_value": 62.46,
-    "valuation_gap": 0.7002,
+    "fair_value": 62.78,
+    "valuation_gap": 0.7403,
     "signal": "expensive",
     "gap_series_weekly": [
       {
@@ -10260,10 +10256,16 @@
         "gap": 0.8666
       },
       {
-        "date": "2026-11-23",
-        "price": 106.2,
+        "date": "2026-11-27",
+        "price": 108.8,
         "fair_value": 55.25,
-        "gap": 0.9222
+        "gap": 0.9692
+      },
+      {
+        "date": "2026-11-30",
+        "price": 109.26,
+        "fair_value": 55.25,
+        "gap": 0.9776
       }
     ],
     "qualitative": {

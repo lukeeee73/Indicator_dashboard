@@ -4,26 +4,6 @@
   "group": "산업재 / 방산",
   "series": [
     {
-      "date": "2016-11-23",
-      "value": 77.76
-    },
-    {
-      "date": "2016-11-25",
-      "value": 78.15
-    },
-    {
-      "date": "2016-11-28",
-      "value": 77.77
-    },
-    {
-      "date": "2016-11-29",
-      "value": 78.16
-    },
-    {
-      "date": "2016-11-30",
-      "value": 77.92
-    },
-    {
       "date": "2016-12-01",
       "value": 78.26
     },
@@ -637,7 +617,7 @@
     },
     {
       "date": "2017-07-13",
-      "value": 75.89
+      "value": 75.9
     },
     {
       "date": "2017-07-14",
@@ -1117,7 +1097,7 @@
     },
     {
       "date": "2018-01-03",
-      "value": 87.6
+      "value": 87.59
     },
     {
       "date": "2018-01-04",
@@ -2213,7 +2193,7 @@
     },
     {
       "date": "2019-02-06",
-      "value": 77.86
+      "value": 77.87
     },
     {
       "date": "2019-02-07",
@@ -5621,7 +5601,7 @@
     },
     {
       "date": "2022-06-24",
-      "value": 145.57
+      "value": 145.58
     },
     {
       "date": "2022-06-27",
@@ -6077,7 +6057,7 @@
     },
     {
       "date": "2022-12-06",
-      "value": 141.41
+      "value": 141.42
     },
     {
       "date": "2022-12-07",
@@ -10053,19 +10033,35 @@
     },
     {
       "date": "2026-11-23",
-      "value": 108.91
+      "value": 108.51
+    },
+    {
+      "date": "2026-11-24",
+      "value": 110.83
+    },
+    {
+      "date": "2026-11-25",
+      "value": 111.47
+    },
+    {
+      "date": "2026-11-27",
+      "value": 112.63
+    },
+    {
+      "date": "2026-11-30",
+      "value": 113.57
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 92733530112.0,
-      "pe_ratio": 20.984587,
-      "forward_pe": 13.452754,
-      "eps_ttm": 5.19,
-      "dividend_yield": 6.18,
+      "market_cap": 96701374464.0,
+      "pe_ratio": 21.673664,
+      "forward_pe": 14.028365,
+      "eps_ttm": 5.24,
+      "dividend_yield": 5.82,
       "profit_margin": 0.0484,
       "operating_margin": 0.09121,
-      "price_to_book": 6.1813955,
+      "price_to_book": 6.4458823,
       "return_on_equity": 0.28645
     },
     "quarterly": [
@@ -10107,12 +10103,12 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 108.91,
+    "as_of": "2026-11-30",
+    "current_price": 113.57,
     "sector": "Industrials",
     "methods": {
       "pe_benchmark": {
-        "fair_value": 103.8,
+        "fair_value": 104.8,
         "weight": 5.0,
         "note": "EPS_TTM × 섹터 P/E (20)"
       },
@@ -10122,13 +10118,13 @@
         "note": "내재 forward EPS × 섹터 Forward P/E (17)"
       },
       "graham_number": {
-        "fair_value": 45.36,
+        "fair_value": 45.58,
         "weight": 2.0,
         "note": "sqrt(22.5 × EPS × 주당순자산)"
       }
     },
-    "fair_value": 102.26,
-    "valuation_gap": 0.065,
+    "fair_value": 102.8,
+    "valuation_gap": 0.1047,
     "signal": "overvalued",
     "gap_series_weekly": [
       {
@@ -10258,10 +10254,16 @@
         "gap": 0.0213
       },
       {
-        "date": "2026-11-23",
-        "price": 108.91,
+        "date": "2026-11-27",
+        "price": 112.63,
         "fair_value": 104.0,
-        "gap": 0.0472
+        "gap": 0.083
+      },
+      {
+        "date": "2026-11-30",
+        "price": 113.57,
+        "fair_value": 104.0,
+        "gap": 0.092
       }
     ],
     "qualitative": {

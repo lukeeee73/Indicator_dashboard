@@ -4,26 +4,6 @@
   "group": "빅테크 / 소프트웨어",
   "series": [
     {
-      "date": "2016-11-23",
-      "value": 102.33
-    },
-    {
-      "date": "2016-11-25",
-      "value": 103.06
-    },
-    {
-      "date": "2016-11-28",
-      "value": 103.93
-    },
-    {
-      "date": "2016-11-29",
-      "value": 103.31
-    },
-    {
-      "date": "2016-11-30",
-      "value": 102.48
-    },
-    {
       "date": "2016-12-01",
       "value": 100.97
     },
@@ -629,7 +609,7 @@
     },
     {
       "date": "2017-07-11",
-      "value": 98.5
+      "value": 98.49
     },
     {
       "date": "2017-07-12",
@@ -3601,7 +3581,7 @@
     },
     {
       "date": "2020-06-23",
-      "value": 87.9
+      "value": 87.89
     },
     {
       "date": "2020-06-24",
@@ -7205,7 +7185,7 @@
     },
     {
       "date": "2024-01-23",
-      "value": 159.28
+      "value": 159.27
     },
     {
       "date": "2024-01-24",
@@ -10053,19 +10033,35 @@
     },
     {
       "date": "2026-11-23",
-      "value": 234.23
+      "value": 233.0
+    },
+    {
+      "date": "2026-11-24",
+      "value": 235.62
+    },
+    {
+      "date": "2026-11-25",
+      "value": 243.47
+    },
+    {
+      "date": "2026-11-27",
+      "value": 248.08
+    },
+    {
+      "date": "2026-11-30",
+      "value": 245.24
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 221441818624.0,
-      "pe_ratio": 19.991467,
-      "forward_pe": 17.698206,
-      "eps_ttm": 11.72,
-      "dividend_yield": 3.01,
+      "market_cap": 231781433344.0,
+      "pe_ratio": 20.539364,
+      "forward_pe": 18.518911,
+      "eps_ttm": 11.94,
+      "dividend_yield": 2.72,
       "profit_margin": 0.15989,
       "operating_margin": 0.18383,
-      "price_to_book": 6.2313833,
+      "price_to_book": 6.522341,
       "return_on_equity": 0.34769002
     },
     "quarterly": [
@@ -10107,28 +10103,28 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 234.23,
+    "as_of": "2026-11-30",
+    "current_price": 245.24,
     "sector": "Technology",
     "methods": {
       "pe_benchmark": {
-        "fair_value": 328.16,
+        "fair_value": 334.32,
         "weight": 5.0,
         "note": "EPS_TTM × 섹터 P/E (28)"
       },
       "forward_pe_benchmark": {
-        "fair_value": 291.16,
+        "fair_value": 291.34,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (22)"
       },
       "graham_number": {
-        "fair_value": 99.56,
+        "fair_value": 100.5,
         "weight": 2.0,
         "note": "sqrt(22.5 × EPS × 주당순자산)"
       }
     },
-    "fair_value": 271.34,
-    "valuation_gap": -0.1368,
+    "fair_value": 274.66,
+    "valuation_gap": -0.1071,
     "signal": "undervalued",
     "gap_series_weekly": [
       {
@@ -10258,10 +10254,16 @@
         "gap": -0.3166
       },
       {
-        "date": "2026-11-23",
-        "price": 234.23,
+        "date": "2026-11-27",
+        "price": 248.08,
         "fair_value": 328.44,
-        "gap": -0.2868
+        "gap": -0.2447
+      },
+      {
+        "date": "2026-11-30",
+        "price": 245.24,
+        "fair_value": 328.44,
+        "gap": -0.2533
       }
     ],
     "qualitative": {
@@ -10273,10 +10275,6 @@
       "news_count": 0,
       "competitor_context": [],
       "history": [
-        {
-          "date": "2026-08-31",
-          "narrative_score": 0.05
-        },
         {
           "date": "2026-09-07",
           "narrative_score": 0.12

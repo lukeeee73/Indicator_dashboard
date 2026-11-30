@@ -8945,19 +8945,35 @@
     },
     {
       "date": "2026-11-23",
-      "value": 24.18
+      "value": 24.16
+    },
+    {
+      "date": "2026-11-24",
+      "value": 24.77
+    },
+    {
+      "date": "2026-11-25",
+      "value": 25.12
+    },
+    {
+      "date": "2026-11-27",
+      "value": 25.12
+    },
+    {
+      "date": "2026-11-30",
+      "value": 24.59
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 26629754880.0,
-      "pe_ratio": 11.196758,
-      "forward_pe": 8.143097,
+      "market_cap": 27075694592.0,
+      "pe_ratio": 11.384259,
+      "forward_pe": 8.279461,
       "eps_ttm": 2.16,
-      "dividend_yield": 7.6,
+      "dividend_yield": 7.32,
       "profit_margin": 0.56459,
       "operating_margin": 0.77351,
-      "price_to_book": 0.91790646,
+      "price_to_book": 0.93327767,
       "return_on_equity": 0.08281
     },
     "quarterly": [
@@ -8999,8 +9015,8 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 24.18,
+    "as_of": "2026-11-30",
+    "current_price": 24.59,
     "sector": "Real Estate",
     "methods": {
       "pe_benchmark": {
@@ -9009,7 +9025,7 @@
         "note": "EPS_TTM × 섹터 P/E (18)"
       },
       "forward_pe_benchmark": {
-        "fair_value": 47.51,
+        "fair_value": 47.52,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (16)"
       },
@@ -9020,7 +9036,7 @@
       }
     },
     "fair_value": 40.85,
-    "valuation_gap": -0.4081,
+    "valuation_gap": -0.3981,
     "signal": "deep_value",
     "gap_series_weekly": [
       {
@@ -9150,10 +9166,16 @@
         "gap": -0.3833
       },
       {
-        "date": "2026-11-23",
-        "price": 24.18,
+        "date": "2026-11-27",
+        "price": 25.12,
         "fair_value": 39.24,
-        "gap": -0.3838
+        "gap": -0.3598
+      },
+      {
+        "date": "2026-11-30",
+        "price": 24.59,
+        "fair_value": 39.24,
+        "gap": -0.3733
       }
     ],
     "qualitative": {

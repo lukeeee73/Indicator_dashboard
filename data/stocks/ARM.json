@@ -3209,19 +3209,35 @@
     },
     {
       "date": "2026-11-23",
-      "value": 177.53
+      "value": 176.67
+    },
+    {
+      "date": "2026-11-24",
+      "value": 161.56
+    },
+    {
+      "date": "2026-11-25",
+      "value": 161.51
+    },
+    {
+      "date": "2026-11-27",
+      "value": 171.55
+    },
+    {
+      "date": "2026-11-30",
+      "value": 171.32
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 189930356736.0,
-      "pe_ratio": 204.02875,
-      "forward_pe": 57.502674,
+      "market_cap": 183312400384.0,
+      "pe_ratio": 196.91954,
+      "forward_pe": 55.499046,
       "eps_ttm": 0.87,
       "dividend_yield": 0.0,
       "profit_margin": 0.1713,
       "operating_margin": 0.1702,
-      "price_to_book": 20.900154,
+      "price_to_book": 20.171907,
       "return_on_equity": 0.11349
     },
     "quarterly": [
@@ -3263,8 +3279,8 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 177.53,
+    "as_of": "2026-11-30",
+    "current_price": 171.32,
     "sector": "Technology",
     "methods": {
       "pe_benchmark": {
@@ -3273,7 +3289,7 @@
         "note": "EPS_TTM × 섹터 P/E (28)"
       },
       "forward_pe_benchmark": {
-        "fair_value": 67.92,
+        "fair_value": 67.91,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (22)"
       },
@@ -3284,7 +3300,7 @@
       }
     },
     "fair_value": 35.13,
-    "valuation_gap": 4.0529,
+    "valuation_gap": 3.8766,
     "signal": "expensive",
     "gap_series_weekly": [
       {
@@ -3414,10 +3430,16 @@
         "gap": 5.2479
       },
       {
-        "date": "2026-11-23",
-        "price": 177.53,
+        "date": "2026-11-27",
+        "price": 171.55,
         "fair_value": 24.36,
-        "gap": 6.2878
+        "gap": 6.0423
+      },
+      {
+        "date": "2026-11-30",
+        "price": 171.32,
+        "fair_value": 24.36,
+        "gap": 6.0328
       }
     ],
     "qualitative": {

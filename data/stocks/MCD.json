@@ -4,26 +4,6 @@
   "group": "소비재",
   "series": [
     {
-      "date": "2016-11-23",
-      "value": 94.48
-    },
-    {
-      "date": "2016-11-25",
-      "value": 94.89
-    },
-    {
-      "date": "2016-11-28",
-      "value": 95.8
-    },
-    {
-      "date": "2016-11-29",
-      "value": 95.64
-    },
-    {
-      "date": "2016-11-30",
-      "value": 94.52
-    },
-    {
       "date": "2016-12-01",
       "value": 93.89
     },
@@ -193,7 +173,7 @@
     },
     {
       "date": "2017-02-02",
-      "value": 97.66
+      "value": 97.65
     },
     {
       "date": "2017-02-03",
@@ -1241,7 +1221,7 @@
     },
     {
       "date": "2018-02-16",
-      "value": 128.28
+      "value": 128.27
     },
     {
       "date": "2018-02-20",
@@ -5073,7 +5053,7 @@
     },
     {
       "date": "2021-12-07",
-      "value": 232.62
+      "value": 232.61
     },
     {
       "date": "2021-12-08",
@@ -10053,19 +10033,35 @@
     },
     {
       "date": "2026-11-23",
-      "value": 276.52
+      "value": 276.38
+    },
+    {
+      "date": "2026-11-24",
+      "value": 280.7
+    },
+    {
+      "date": "2026-11-25",
+      "value": 283.5
+    },
+    {
+      "date": "2026-11-27",
+      "value": 282.62
+    },
+    {
+      "date": "2026-11-30",
+      "value": 278.42
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 195163602944.0,
-      "pe_ratio": 21.876581,
-      "forward_pe": 20.253098,
-      "eps_ttm": 12.64,
-      "dividend_yield": 2.83,
+      "market_cap": 196504600576.0,
+      "pe_ratio": 22.096827,
+      "forward_pe": 20.39226,
+      "eps_ttm": 12.6,
+      "dividend_yield": 2.73,
       "profit_margin": 0.32377,
       "operating_margin": 0.46077,
-      "price_to_book": -568.9712,
+      "price_to_book": -572.8807,
       "return_on_equity": null
     },
     "quarterly": [
@@ -10107,12 +10103,12 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 276.52,
+    "as_of": "2026-11-30",
+    "current_price": 278.42,
     "sector": "Consumer Discretionary",
     "methods": {
       "pe_benchmark": {
-        "fair_value": 316.0,
+        "fair_value": 315.0,
         "weight": 5.0,
         "note": "EPS_TTM × 섹터 P/E (25)"
       },
@@ -10122,8 +10118,8 @@
         "note": "내재 forward EPS × 섹터 Forward P/E (20)"
       }
     },
-    "fair_value": 299.9,
-    "valuation_gap": -0.078,
+    "fair_value": 299.27,
+    "valuation_gap": -0.0697,
     "signal": "undervalued",
     "gap_series_weekly": [
       {
@@ -10253,10 +10249,16 @@
         "gap": -0.1353
       },
       {
-        "date": "2026-11-23",
-        "price": 276.52,
+        "date": "2026-11-27",
+        "price": 282.62,
         "fair_value": 316.0,
-        "gap": -0.1249
+        "gap": -0.1056
+      },
+      {
+        "date": "2026-11-30",
+        "price": 278.42,
+        "fair_value": 316.0,
+        "gap": -0.1189
       }
     ],
     "qualitative": {

@@ -4,26 +4,6 @@
   "group": "자동차 / 모빌리티",
   "series": [
     {
-      "date": "2016-11-23",
-      "value": 7.02
-    },
-    {
-      "date": "2016-11-25",
-      "value": 7.11
-    },
-    {
-      "date": "2016-11-28",
-      "value": 7.04
-    },
-    {
-      "date": "2016-11-29",
-      "value": 7.04
-    },
-    {
-      "date": "2016-11-30",
-      "value": 7.06
-    },
-    {
       "date": "2016-12-01",
       "value": 7.34
     },
@@ -10053,19 +10033,35 @@
     },
     {
       "date": "2026-11-23",
-      "value": 11.64
+      "value": 11.65
+    },
+    {
+      "date": "2026-11-24",
+      "value": 11.95
+    },
+    {
+      "date": "2026-11-25",
+      "value": 12.17
+    },
+    {
+      "date": "2026-11-27",
+      "value": 12.33
+    },
+    {
+      "date": "2026-11-30",
+      "value": 12.31
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 46461087744.0,
+      "market_cap": 49156509696.0,
       "pe_ratio": null,
-      "forward_pe": 6.2298875,
+      "forward_pe": 6.597954,
       "eps_ttm": -1.98,
-      "dividend_yield": 5.37,
+      "dividend_yield": 4.87,
       "profit_margin": -0.041690003,
       "operating_margin": 0.0093,
-      "price_to_book": 1.258382,
+      "price_to_book": 1.3313866,
       "return_on_equity": -0.18431999
     },
     "quarterly": [
@@ -10114,18 +10110,18 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 11.64,
+    "as_of": "2026-11-30",
+    "current_price": 12.31,
     "sector": "Consumer Discretionary",
     "methods": {
       "forward_pe_benchmark": {
-        "fair_value": 37.37,
+        "fair_value": 37.31,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (20)"
       }
     },
-    "fair_value": 37.37,
-    "valuation_gap": -0.6885,
+    "fair_value": 37.31,
+    "valuation_gap": -0.6701,
     "signal": "deep_value",
     "gap_series_weekly": [
       {
@@ -10255,10 +10251,16 @@
         "gap": -0.6809
       },
       {
-        "date": "2026-11-23",
-        "price": 11.64,
+        "date": "2026-11-27",
+        "price": 12.33,
         "fair_value": 35.0,
-        "gap": -0.6674
+        "gap": -0.6477
+      },
+      {
+        "date": "2026-11-30",
+        "price": 12.31,
+        "fair_value": 35.0,
+        "gap": -0.6483
       }
     ],
     "qualitative": {

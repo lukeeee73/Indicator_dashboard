@@ -4,26 +4,6 @@
   "group": "바이오 / 제약 / 헬스케어",
   "series": [
     {
-      "date": "2016-11-23",
-      "value": 40.15
-    },
-    {
-      "date": "2016-11-25",
-      "value": 41.26
-    },
-    {
-      "date": "2016-11-28",
-      "value": 40.69
-    },
-    {
-      "date": "2016-11-29",
-      "value": 40.66
-    },
-    {
-      "date": "2016-11-30",
-      "value": 39.8
-    },
-    {
       "date": "2016-12-01",
       "value": 39.29
     },
@@ -10053,19 +10033,35 @@
     },
     {
       "date": "2026-11-23",
-      "value": 176.96
+      "value": 177.02
+    },
+    {
+      "date": "2026-11-24",
+      "value": 183.2
+    },
+    {
+      "date": "2026-11-25",
+      "value": 184.21
+    },
+    {
+      "date": "2026-11-27",
+      "value": 183.69
+    },
+    {
+      "date": "2026-11-30",
+      "value": 182.13
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 274458132480.0,
-      "pe_ratio": 25.030409,
-      "forward_pe": 15.637549,
+      "market_cap": 282468745216.0,
+      "pe_ratio": 25.760962,
+      "forward_pe": 16.093956,
       "eps_ttm": 7.07,
-      "dividend_yield": 1.84,
+      "dividend_yield": 1.74,
       "profit_margin": 0.17681,
       "operating_margin": 0.25803,
-      "price_to_book": 5.3061376,
+      "price_to_book": 5.4610057,
       "return_on_equity": 0.22568001
     },
     "quarterly": [
@@ -10114,8 +10110,8 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 176.96,
+    "as_of": "2026-11-30",
+    "current_price": 182.13,
     "sector": "Healthcare",
     "methods": {
       "pe_benchmark": {
@@ -10124,7 +10120,7 @@
         "note": "EPS_TTM × 섹터 P/E (18)"
       },
       "forward_pe_benchmark": {
-        "fair_value": 181.06,
+        "fair_value": 181.07,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (16)"
       },
@@ -10135,7 +10131,7 @@
       }
     },
     "fair_value": 132.52,
-    "valuation_gap": 0.3354,
+    "valuation_gap": 0.3744,
     "signal": "expensive",
     "gap_series_weekly": [
       {
@@ -10265,10 +10261,16 @@
         "gap": 0.37
       },
       {
-        "date": "2026-11-23",
-        "price": 176.96,
+        "date": "2026-11-27",
+        "price": 183.69,
         "fair_value": 127.26,
-        "gap": 0.3905
+        "gap": 0.4434
+      },
+      {
+        "date": "2026-11-30",
+        "price": 182.13,
+        "fair_value": 127.26,
+        "gap": 0.4312
       }
     ],
     "qualitative": {

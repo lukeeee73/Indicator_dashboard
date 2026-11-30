@@ -4,26 +4,6 @@
   "group": "부동산 (REITs)",
   "series": [
     {
-      "date": "2016-11-23",
-      "value": 55.08
-    },
-    {
-      "date": "2016-11-25",
-      "value": 55.48
-    },
-    {
-      "date": "2016-11-28",
-      "value": 55.21
-    },
-    {
-      "date": "2016-11-29",
-      "value": 55.78
-    },
-    {
-      "date": "2016-11-30",
-      "value": 54.63
-    },
-    {
       "date": "2016-12-01",
       "value": 53.36
     },
@@ -5457,7 +5437,7 @@
     },
     {
       "date": "2022-04-26",
-      "value": 149.58
+      "value": 149.59
     },
     {
       "date": "2022-04-27",
@@ -10053,19 +10033,35 @@
     },
     {
       "date": "2026-11-23",
-      "value": 81.3
+      "value": 81.24
+    },
+    {
+      "date": "2026-11-24",
+      "value": 82.71
+    },
+    {
+      "date": "2026-11-25",
+      "value": 83.63
+    },
+    {
+      "date": "2026-11-27",
+      "value": 84.2
+    },
+    {
+      "date": "2026-11-30",
+      "value": 85.07
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 34591195136.0,
-      "pe_ratio": 32.650204,
-      "forward_pe": 27.75572,
-      "eps_ttm": 2.49,
-      "dividend_yield": 5.16,
+      "market_cap": 36195684352.0,
+      "pe_ratio": 33.89243,
+      "forward_pe": 29.04315,
+      "eps_ttm": 2.51,
+      "dividend_yield": 5.05,
       "profit_margin": 0.20127001,
       "operating_margin": 0.47821,
-      "price_to_book": -10.114332,
+      "price_to_book": -10.583478,
       "return_on_equity": null
     },
     "quarterly": [
@@ -10114,12 +10110,12 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 81.3,
+    "as_of": "2026-11-30",
+    "current_price": 85.07,
     "sector": "Real Estate",
     "methods": {
       "pe_benchmark": {
-        "fair_value": 44.82,
+        "fair_value": 45.18,
         "weight": 5.0,
         "note": "EPS_TTM × 섹터 P/E (18)"
       },
@@ -10129,8 +10125,8 @@
         "note": "내재 forward EPS × 섹터 Forward P/E (16)"
       }
     },
-    "fair_value": 45.59,
-    "valuation_gap": 0.7833,
+    "fair_value": 45.81,
+    "valuation_gap": 0.8569,
     "signal": "expensive",
     "gap_series_weekly": [
       {
@@ -10260,10 +10256,16 @@
         "gap": 1.4094
       },
       {
-        "date": "2026-11-23",
-        "price": 81.3,
+        "date": "2026-11-27",
+        "price": 84.2,
         "fair_value": 34.2,
-        "gap": 1.3772
+        "gap": 1.462
+      },
+      {
+        "date": "2026-11-30",
+        "price": 85.07,
+        "fair_value": 34.2,
+        "gap": 1.4874
       }
     ],
     "qualitative": {

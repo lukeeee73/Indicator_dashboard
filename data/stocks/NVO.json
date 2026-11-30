@@ -4,26 +4,6 @@
   "group": "바이오 / 제약 / 헬스케어",
   "series": [
     {
-      "date": "2016-11-23",
-      "value": 12.5
-    },
-    {
-      "date": "2016-11-25",
-      "value": 12.7
-    },
-    {
-      "date": "2016-11-28",
-      "value": 12.88
-    },
-    {
-      "date": "2016-11-29",
-      "value": 12.95
-    },
-    {
-      "date": "2016-11-30",
-      "value": 13.3
-    },
-    {
       "date": "2016-12-01",
       "value": 13.28
     },
@@ -10053,19 +10033,35 @@
     },
     {
       "date": "2026-11-23",
-      "value": 39.19
+      "value": 39.14
+    },
+    {
+      "date": "2026-11-24",
+      "value": 40.31
+    },
+    {
+      "date": "2026-11-25",
+      "value": 40.97
+    },
+    {
+      "date": "2026-11-27",
+      "value": 41.07
+    },
+    {
+      "date": "2026-11-30",
+      "value": 41.14
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 172746276864.0,
-      "pe_ratio": 9.897727,
-      "forward_pe": 11.158907,
+      "market_cap": 181272903680.0,
+      "pe_ratio": 10.388888,
+      "forward_pe": 11.712652,
       "eps_ttm": 3.96,
-      "dividend_yield": 4.75,
+      "dividend_yield": 4.37,
       "profit_margin": 0.33921,
       "operating_margin": 0.50778997,
-      "price_to_book": 5.2800446,
+      "price_to_book": 5.5420594,
       "return_on_equity": 0.58384
     },
     "quarterly": [
@@ -10114,8 +10110,8 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 39.19,
+    "as_of": "2026-11-30",
+    "current_price": 41.14,
     "sector": "Healthcare",
     "methods": {
       "pe_benchmark": {
@@ -10124,7 +10120,7 @@
         "note": "EPS_TTM × 섹터 P/E (18)"
       },
       "forward_pe_benchmark": {
-        "fair_value": 56.19,
+        "fair_value": 56.2,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (16)"
       },
@@ -10135,7 +10131,7 @@
       }
     },
     "fair_value": 57.64,
-    "valuation_gap": -0.3201,
+    "valuation_gap": -0.2863,
     "signal": "deep_value",
     "gap_series_weekly": [
       {
@@ -10265,10 +10261,16 @@
         "gap": -0.9175
       },
       {
-        "date": "2026-11-23",
-        "price": 39.19,
+        "date": "2026-11-27",
+        "price": 41.07,
         "fair_value": 458.64,
-        "gap": -0.9146
+        "gap": -0.9105
+      },
+      {
+        "date": "2026-11-30",
+        "price": 41.14,
+        "fair_value": 458.64,
+        "gap": -0.9103
       }
     ],
     "qualitative": {

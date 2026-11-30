@@ -4,26 +4,6 @@
   "group": "소비재",
   "series": [
     {
-      "date": "2016-11-23",
-      "value": 32.18
-    },
-    {
-      "date": "2016-11-25",
-      "value": 32.41
-    },
-    {
-      "date": "2016-11-28",
-      "value": 32.59
-    },
-    {
-      "date": "2016-11-29",
-      "value": 32.76
-    },
-    {
-      "date": "2016-11-30",
-      "value": 32.13
-    },
-    {
       "date": "2016-12-01",
       "value": 31.61
     },
@@ -10053,19 +10033,35 @@
     },
     {
       "date": "2026-11-23",
-      "value": 73.95
+      "value": 73.8
+    },
+    {
+      "date": "2026-11-24",
+      "value": 74.82
+    },
+    {
+      "date": "2026-11-25",
+      "value": 76.28
+    },
+    {
+      "date": "2026-11-27",
+      "value": 76.89
+    },
+    {
+      "date": "2026-11-30",
+      "value": 76.43
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 123011153920.0,
-      "pe_ratio": 15.247422,
-      "forward_pe": 12.482234,
-      "eps_ttm": 4.85,
-      "dividend_yield": 5.93,
+      "market_cap": 127136481280.0,
+      "pe_ratio": 15.629857,
+      "forward_pe": 12.87652,
+      "eps_ttm": 4.89,
+      "dividend_yield": 5.77,
       "profit_margin": 0.39333,
       "operating_margin": 0.61244,
-      "price_to_book": -55.310394,
+      "price_to_book": -57.165295,
       "return_on_equity": null
     },
     "quarterly": [
@@ -10114,23 +10110,23 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 73.95,
+    "as_of": "2026-11-30",
+    "current_price": 76.43,
     "sector": "Consumer Staples",
     "methods": {
       "pe_benchmark": {
-        "fair_value": 106.7,
+        "fair_value": 107.58,
         "weight": 5.0,
         "note": "EPS_TTM × 섹터 P/E (22)"
       },
       "forward_pe_benchmark": {
-        "fair_value": 106.64,
+        "fair_value": 106.84,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (18)"
       }
     },
-    "fair_value": 106.68,
-    "valuation_gap": -0.3068,
+    "fair_value": 107.3,
+    "valuation_gap": -0.2877,
     "signal": "deep_value",
     "gap_series_weekly": [
       {
@@ -10260,10 +10256,16 @@
         "gap": -0.3912
       },
       {
-        "date": "2026-11-23",
-        "price": 73.95,
+        "date": "2026-11-27",
+        "price": 76.89,
         "fair_value": 122.98,
-        "gap": -0.3987
+        "gap": -0.3748
+      },
+      {
+        "date": "2026-11-30",
+        "price": 76.43,
+        "fair_value": 122.98,
+        "gap": -0.3785
       }
     ],
     "qualitative": {

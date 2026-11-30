@@ -4,26 +4,6 @@
   "group": "산업재 / 방산",
   "series": [
     {
-      "date": "2016-11-23",
-      "value": 77.73
-    },
-    {
-      "date": "2016-11-25",
-      "value": 77.43
-    },
-    {
-      "date": "2016-11-28",
-      "value": 76.7
-    },
-    {
-      "date": "2016-11-29",
-      "value": 76.0
-    },
-    {
-      "date": "2016-11-30",
-      "value": 77.23
-    },
-    {
       "date": "2016-12-01",
       "value": 77.78
     },
@@ -2417,7 +2397,7 @@
     },
     {
       "date": "2019-04-22",
-      "value": 122.7
+      "value": 122.71
     },
     {
       "date": "2019-04-23",
@@ -2937,7 +2917,7 @@
     },
     {
       "date": "2019-10-24",
-      "value": 117.16
+      "value": 117.15
     },
     {
       "date": "2019-10-25",
@@ -9161,7 +9141,7 @@
     },
     {
       "date": "2026-01-05",
-      "value": 610.91
+      "value": 610.9
     },
     {
       "date": "2026-01-06",
@@ -10053,19 +10033,35 @@
     },
     {
       "date": "2026-11-23",
-      "value": 548.67
+      "value": 547.04
+    },
+    {
+      "date": "2026-11-24",
+      "value": 540.63
+    },
+    {
+      "date": "2026-11-25",
+      "value": 543.69
+    },
+    {
+      "date": "2026-11-27",
+      "value": 561.74
+    },
+    {
+      "date": "2026-11-30",
+      "value": 572.28
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 251068186624.0,
-      "pe_ratio": 21.53336,
-      "forward_pe": 17.051409,
-      "eps_ttm": 25.48,
-      "dividend_yield": 1.28,
+      "market_cap": 261872009216.0,
+      "pe_ratio": 21.734905,
+      "forward_pe": 17.782082,
+      "eps_ttm": 26.33,
+      "dividend_yield": 1.16,
       "profit_margin": 0.15212,
       "operating_margin": 0.18761,
-      "price_to_book": 11.686759,
+      "price_to_book": 12.189657,
       "return_on_equity": 0.56135
     },
     "quarterly": [
@@ -10107,28 +10103,28 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 548.67,
+    "as_of": "2026-11-30",
+    "current_price": 572.28,
     "sector": "Industrials",
     "methods": {
       "pe_benchmark": {
-        "fair_value": 509.6,
+        "fair_value": 526.6,
         "weight": 5.0,
         "note": "EPS_TTM × 섹터 P/E (20)"
       },
       "forward_pe_benchmark": {
-        "fair_value": 547.02,
+        "fair_value": 547.11,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (17)"
       },
       "graham_number": {
-        "fair_value": 164.06,
+        "fair_value": 166.77,
         "weight": 2.0,
         "note": "sqrt(22.5 × EPS × 주당순자산)"
       }
     },
-    "fair_value": 451.72,
-    "valuation_gap": 0.2146,
+    "fair_value": 460.79,
+    "valuation_gap": 0.242,
     "signal": "expensive",
     "gap_series_weekly": [
       {
@@ -10258,10 +10254,16 @@
         "gap": 0.0013
       },
       {
-        "date": "2026-11-23",
-        "price": 548.67,
+        "date": "2026-11-27",
+        "price": 561.74,
         "fair_value": 509.8,
-        "gap": 0.0762
+        "gap": 0.1019
+      },
+      {
+        "date": "2026-11-30",
+        "price": 572.28,
+        "fair_value": 509.8,
+        "gap": 0.1226
       }
     ],
     "qualitative": {

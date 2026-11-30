@@ -4,26 +4,6 @@
   "group": "부동산 (REITs)",
   "series": [
     {
-      "date": "2016-11-23",
-      "value": 136.86
-    },
-    {
-      "date": "2016-11-25",
-      "value": 137.51
-    },
-    {
-      "date": "2016-11-28",
-      "value": 140.02
-    },
-    {
-      "date": "2016-11-29",
-      "value": 140.1
-    },
-    {
-      "date": "2016-11-30",
-      "value": 139.89
-    },
-    {
       "date": "2016-12-01",
       "value": 138.93
     },
@@ -1081,7 +1061,7 @@
     },
     {
       "date": "2017-12-19",
-      "value": 145.85
+      "value": 145.84
     },
     {
       "date": "2017-12-20",
@@ -7169,7 +7149,7 @@
     },
     {
       "date": "2024-01-09",
-      "value": 265.99
+      "value": 265.98
     },
     {
       "date": "2024-01-10",
@@ -7605,7 +7585,7 @@
     },
     {
       "date": "2024-06-14",
-      "value": 259.23
+      "value": 259.22
     },
     {
       "date": "2024-06-17",
@@ -10053,19 +10033,35 @@
     },
     {
       "date": "2026-11-23",
-      "value": 330.11
+      "value": 330.48
+    },
+    {
+      "date": "2026-11-24",
+      "value": 331.92
+    },
+    {
+      "date": "2026-11-25",
+      "value": 337.98
+    },
+    {
+      "date": "2026-11-27",
+      "value": 338.2
+    },
+    {
+      "date": "2026-11-30",
+      "value": 333.15
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 61678891008.0,
-      "pe_ratio": 34.71188,
-      "forward_pe": 37.31844,
-      "eps_ttm": 9.51,
-      "dividend_yield": 3.69,
+      "market_cap": 62246895616.0,
+      "pe_ratio": 34.994747,
+      "forward_pe": 37.66211,
+      "eps_ttm": 9.52,
+      "dividend_yield": 3.55,
       "profit_margin": 0.37677,
       "operating_margin": 0.4437,
-      "price_to_book": 6.304983,
+      "price_to_book": 6.363046,
       "return_on_equity": 0.15597999
     },
     "quarterly": [
@@ -10121,12 +10117,12 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 330.11,
+    "as_of": "2026-11-30",
+    "current_price": 333.15,
     "sector": "Real Estate",
     "methods": {
       "pe_benchmark": {
-        "fair_value": 171.18,
+        "fair_value": 171.36,
         "weight": 5.0,
         "note": "EPS_TTM × 섹터 P/E (18)"
       },
@@ -10136,13 +10132,13 @@
         "note": "내재 forward EPS × 섹터 Forward P/E (16)"
       },
       "graham_number": {
-        "fair_value": 105.84,
+        "fair_value": 105.9,
         "weight": 2.0,
         "note": "sqrt(22.5 × EPS × 주당순자산)"
       }
     },
-    "fair_value": 149.22,
-    "valuation_gap": 1.2123,
+    "fair_value": 149.32,
+    "valuation_gap": 1.2311,
     "signal": "expensive",
     "gap_series_weekly": [
       {
@@ -10272,10 +10268,16 @@
         "gap": 0.8931
       },
       {
-        "date": "2026-11-23",
-        "price": 330.11,
+        "date": "2026-11-27",
+        "price": 338.2,
         "fair_value": 171.9,
-        "gap": 0.9204
+        "gap": 0.9674
+      },
+      {
+        "date": "2026-11-30",
+        "price": 333.15,
+        "fair_value": 171.9,
+        "gap": 0.938
       }
     ],
     "qualitative": {

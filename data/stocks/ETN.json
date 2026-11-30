@@ -4,26 +4,6 @@
   "group": "전력 인프라 (AI)",
   "series": [
     {
-      "date": "2016-11-23",
-      "value": 54.29
-    },
-    {
-      "date": "2016-11-25",
-      "value": 54.55
-    },
-    {
-      "date": "2016-11-28",
-      "value": 53.88
-    },
-    {
-      "date": "2016-11-29",
-      "value": 53.64
-    },
-    {
-      "date": "2016-11-30",
-      "value": 54.31
-    },
-    {
       "date": "2016-12-01",
       "value": 55.24
     },
@@ -697,7 +677,7 @@
     },
     {
       "date": "2017-08-03",
-      "value": 61.58
+      "value": 61.57
     },
     {
       "date": "2017-08-04",
@@ -4301,7 +4281,7 @@
     },
     {
       "date": "2021-03-04",
-      "value": 122.16
+      "value": 122.15
     },
     {
       "date": "2021-03-05",
@@ -6913,7 +6893,7 @@
     },
     {
       "date": "2023-10-06",
-      "value": 201.86
+      "value": 201.85
     },
     {
       "date": "2023-10-09",
@@ -10053,19 +10033,35 @@
     },
     {
       "date": "2026-11-23",
-      "value": 337.23
+      "value": 336.34
+    },
+    {
+      "date": "2026-11-24",
+      "value": 319.27
+    },
+    {
+      "date": "2026-11-25",
+      "value": 317.81
+    },
+    {
+      "date": "2026-11-27",
+      "value": 325.92
+    },
+    {
+      "date": "2026-11-30",
+      "value": 330.46
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 131015794688.0,
-      "pe_ratio": 33.689808,
-      "forward_pe": 20.447666,
-      "eps_ttm": 10.01,
-      "dividend_yield": 1.41,
+      "market_cap": 128383705088.0,
+      "pe_ratio": 32.17721,
+      "forward_pe": 20.036877,
+      "eps_ttm": 10.27,
+      "dividend_yield": 1.35,
       "profit_margin": 0.12184,
       "operating_margin": 0.17721,
-      "price_to_book": 6.2460175,
+      "price_to_book": 6.1205363,
       "return_on_equity": 0.19549999
     },
     "quarterly": [
@@ -10107,12 +10103,12 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 337.23,
+    "as_of": "2026-11-30",
+    "current_price": 330.46,
     "sector": "Industrials",
     "methods": {
       "pe_benchmark": {
-        "fair_value": 200.2,
+        "fair_value": 205.4,
         "weight": 5.0,
         "note": "EPS_TTM × 섹터 P/E (20)"
       },
@@ -10122,13 +10118,13 @@
         "note": "내재 forward EPS × 섹터 Forward P/E (17)"
       },
       "graham_number": {
-        "fair_value": 110.27,
+        "fair_value": 111.7,
         "weight": 2.0,
         "note": "sqrt(22.5 × EPS × 주당순자산)"
       }
     },
-    "fair_value": 206.27,
-    "valuation_gap": 0.6349,
+    "fair_value": 209.15,
+    "valuation_gap": 0.58,
     "signal": "expensive",
     "gap_series_weekly": [
       {
@@ -10258,10 +10254,16 @@
         "gap": 0.5551
       },
       {
-        "date": "2026-11-23",
-        "price": 337.23,
+        "date": "2026-11-27",
+        "price": 325.92,
         "fair_value": 200.2,
-        "gap": 0.6845
+        "gap": 0.628
+      },
+      {
+        "date": "2026-11-30",
+        "price": 330.46,
+        "fair_value": 200.2,
+        "gap": 0.6506
       }
     ],
     "qualitative": {

@@ -4,26 +4,6 @@
   "group": "산업재 / 방산",
   "series": [
     {
-      "date": "2016-11-23",
-      "value": 88.08
-    },
-    {
-      "date": "2016-11-25",
-      "value": 88.34
-    },
-    {
-      "date": "2016-11-28",
-      "value": 88.09
-    },
-    {
-      "date": "2016-11-29",
-      "value": 87.7
-    },
-    {
-      "date": "2016-11-30",
-      "value": 88.16
-    },
-    {
       "date": "2016-12-01",
       "value": 87.95
     },
@@ -5625,7 +5605,7 @@
     },
     {
       "date": "2022-06-27",
-      "value": 160.9
+      "value": 160.91
     },
     {
       "date": "2022-06-28",
@@ -7317,7 +7297,7 @@
     },
     {
       "date": "2024-03-04",
-      "value": 186.62
+      "value": 186.63
     },
     {
       "date": "2024-03-05",
@@ -10053,19 +10033,35 @@
     },
     {
       "date": "2026-11-23",
-      "value": 221.81
+      "value": 221.97
+    },
+    {
+      "date": "2026-11-24",
+      "value": 224.82
+    },
+    {
+      "date": "2026-11-25",
+      "value": 225.1
+    },
+    {
+      "date": "2026-11-27",
+      "value": 228.48
+    },
+    {
+      "date": "2026-11-30",
+      "value": 228.18
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 70393290752.0,
-      "pe_ratio": 10.9970255,
-      "forward_pe": 22.460247,
-      "eps_ttm": 20.17,
-      "dividend_yield": 1.32,
+      "market_cap": 72414863360.0,
+      "pe_ratio": 11.147044,
+      "forward_pe": 23.105267,
+      "eps_ttm": 20.47,
+      "dividend_yield": 1.23,
       "profit_margin": 0.18684,
       "operating_margin": 0.20263,
-      "price_to_book": 3.1401834,
+      "price_to_book": 3.2303638,
       "return_on_equity": 0.44387
     },
     "quarterly": [
@@ -10121,12 +10117,12 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 221.81,
+    "as_of": "2026-11-30",
+    "current_price": 228.18,
     "sector": "Industrials",
     "methods": {
       "pe_benchmark": {
-        "fair_value": 403.4,
+        "fair_value": 409.4,
         "weight": 5.0,
         "note": "EPS_TTM × 섹터 P/E (20)"
       },
@@ -10136,13 +10132,13 @@
         "note": "내재 forward EPS × 섹터 Forward P/E (17)"
       },
       "graham_number": {
-        "fair_value": 179.04,
+        "fair_value": 180.37,
         "weight": 2.0,
         "note": "sqrt(22.5 × EPS × 주당순자산)"
       }
     },
-    "fair_value": 287.88,
-    "valuation_gap": -0.2295,
+    "fair_value": 291.14,
+    "valuation_gap": -0.2163,
     "signal": "deep_value",
     "gap_series_weekly": [
       {
@@ -10272,10 +10268,16 @@
         "gap": -0.5458
       },
       {
-        "date": "2026-11-23",
-        "price": 221.81,
+        "date": "2026-11-27",
+        "price": 228.48,
         "fair_value": 468.2,
-        "gap": -0.5262
+        "gap": -0.512
+      },
+      {
+        "date": "2026-11-30",
+        "price": 228.18,
+        "fair_value": 468.2,
+        "gap": -0.5126
       }
     ],
     "qualitative": {

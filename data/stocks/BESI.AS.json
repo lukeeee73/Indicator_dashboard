@@ -4,26 +4,6 @@
   "group": "반도체 — 장비 · 소재",
   "series": [
     {
-      "date": "2016-11-23",
-      "value": 11.2
-    },
-    {
-      "date": "2016-11-24",
-      "value": 11.32
-    },
-    {
-      "date": "2016-11-25",
-      "value": 11.21
-    },
-    {
-      "date": "2016-11-28",
-      "value": 11.25
-    },
-    {
-      "date": "2016-11-29",
-      "value": 11.25
-    },
-    {
       "date": "2016-11-30",
       "value": 10.78
     },
@@ -10238,18 +10218,38 @@
     {
       "date": "2026-11-23",
       "value": 155.9
+    },
+    {
+      "date": "2026-11-24",
+      "value": 142.2
+    },
+    {
+      "date": "2026-11-25",
+      "value": 134.3
+    },
+    {
+      "date": "2026-11-26",
+      "value": 138.35
+    },
+    {
+      "date": "2026-11-27",
+      "value": 140.4
+    },
+    {
+      "date": "2026-11-30",
+      "value": 143.3
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 12326411264.0,
-      "pe_ratio": 42.947655,
-      "forward_pe": 23.840763,
+      "market_cap": 11327922176.0,
+      "pe_ratio": 39.476585,
+      "forward_pe": 21.917112,
       "eps_ttm": 3.63,
-      "dividend_yield": 1.11,
+      "dividend_yield": 1.13,
       "profit_margin": 0.32852,
       "operating_margin": 0.40543,
-      "price_to_book": 19.023794,
+      "price_to_book": 17.486273,
       "return_on_equity": 0.56796
     },
     "quarterly": [
@@ -10298,8 +10298,8 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 155.9,
+    "as_of": "2026-11-30",
+    "current_price": 143.3,
     "sector": "Technology",
     "methods": {
       "pe_benchmark": {
@@ -10308,7 +10308,7 @@
         "note": "EPS_TTM × 섹터 P/E (28)"
       },
       "forward_pe_benchmark": {
-        "fair_value": 143.86,
+        "fair_value": 143.84,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (22)"
       },
@@ -10319,7 +10319,7 @@
       }
     },
     "fair_value": 99.15,
-    "valuation_gap": 0.5723,
+    "valuation_gap": 0.4453,
     "signal": "expensive",
     "gap_series_weekly": [
       {
@@ -10527,10 +10527,16 @@
         "gap": 0.7454
       },
       {
-        "date": "2026-11-23",
-        "price": 155.9,
+        "date": "2026-11-27",
+        "price": 140.4,
         "fair_value": 81.76,
-        "gap": 0.9068
+        "gap": 0.7172
+      },
+      {
+        "date": "2026-11-30",
+        "price": 143.3,
+        "fair_value": 81.76,
+        "gap": 0.7527
       }
     ],
     "qualitative": {

@@ -4,26 +4,6 @@
   "group": "조선 (한국)",
   "series": [
     {
-      "date": "2016-11-23",
-      "value": 7488.94
-    },
-    {
-      "date": "2016-11-24",
-      "value": 7185.67
-    },
-    {
-      "date": "2016-11-25",
-      "value": 7219.37
-    },
-    {
-      "date": "2016-11-28",
-      "value": 7379.42
-    },
-    {
-      "date": "2016-11-29",
-      "value": 7084.58
-    },
-    {
       "date": "2016-11-30",
       "value": 6991.92
     },
@@ -9782,19 +9762,43 @@
     {
       "date": "2026-11-20",
       "value": 15120.0
+    },
+    {
+      "date": "2026-11-23",
+      "value": 14350.0
+    },
+    {
+      "date": "2026-11-24",
+      "value": 14970.0
+    },
+    {
+      "date": "2026-11-25",
+      "value": 14160.0
+    },
+    {
+      "date": "2026-11-26",
+      "value": 13900.0
+    },
+    {
+      "date": "2026-11-27",
+      "value": 14650.0
+    },
+    {
+      "date": "2026-11-30",
+      "value": 15100.0
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 12257058619392.0,
+      "market_cap": 12897671446528.0,
       "pe_ratio": null,
-      "forward_pe": 8.387807,
+      "forward_pe": 8.826194,
       "eps_ttm": null,
       "dividend_yield": 0.0,
-      "profit_margin": 0.048699997,
-      "operating_margin": 0.09758,
+      "profit_margin": 0.07374,
+      "operating_margin": 0.1017,
       "price_to_book": null,
-      "return_on_equity": 0.13371
+      "return_on_equity": 0.21974
     },
     "quarterly": [
       {
@@ -9849,18 +9853,18 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-20",
-    "current_price": 15120.0,
+    "as_of": "2026-11-30",
+    "current_price": 15100.0,
     "sector": "Industrials",
     "methods": {
       "forward_pe_benchmark": {
-        "fair_value": 30644.48,
+        "fair_value": 29083.88,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (17)"
       }
     },
-    "fair_value": 30644.48,
-    "valuation_gap": -0.5066,
+    "fair_value": 29083.88,
+    "valuation_gap": -0.4808,
     "signal": "deep_value",
     "gap_series_weekly": [
       {
@@ -9988,6 +9992,18 @@
         "price": 15120.0,
         "fair_value": 21998.93,
         "gap": -0.3127
+      },
+      {
+        "date": "2026-11-27",
+        "price": 14650.0,
+        "fair_value": 21998.93,
+        "gap": -0.3341
+      },
+      {
+        "date": "2026-11-30",
+        "price": 15100.0,
+        "fair_value": 21998.93,
+        "gap": -0.3136
       }
     ],
     "qualitative": {

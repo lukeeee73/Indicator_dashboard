@@ -4,26 +4,6 @@
   "group": "반도체 — 파운드리 · 패키징 · 기판",
   "series": [
     {
-      "date": "2016-11-23",
-      "value": 23.7
-    },
-    {
-      "date": "2016-11-25",
-      "value": 23.52
-    },
-    {
-      "date": "2016-11-28",
-      "value": 23.52
-    },
-    {
-      "date": "2016-11-29",
-      "value": 23.43
-    },
-    {
-      "date": "2016-11-30",
-      "value": 23.54
-    },
-    {
       "date": "2016-12-01",
       "value": 22.64
     },
@@ -8081,7 +8061,7 @@
     },
     {
       "date": "2024-12-04",
-      "value": 195.85
+      "value": 195.86
     },
     {
       "date": "2024-12-05",
@@ -10053,19 +10033,35 @@
     },
     {
       "date": "2026-11-23",
-      "value": 364.38
+      "value": 363.6
+    },
+    {
+      "date": "2026-11-24",
+      "value": 349.2
+    },
+    {
+      "date": "2026-11-25",
+      "value": 342.34
+    },
+    {
+      "date": "2026-11-27",
+      "value": 353.34
+    },
+    {
+      "date": "2026-11-30",
+      "value": 365.37
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 1889847083008.0,
-      "pe_ratio": 23.615036,
-      "forward_pe": 15.58159,
-      "eps_ttm": 15.43,
-      "dividend_yield": 1.18,
+      "market_cap": 1894981566464.0,
+      "pe_ratio": 22.935968,
+      "forward_pe": 15.603906,
+      "eps_ttm": 15.93,
+      "dividend_yield": 1.07,
       "profit_margin": 0.51116,
       "operating_margin": 0.57961,
-      "price_to_book": 69.99071,
+      "price_to_book": 70.18087,
       "return_on_equity": 0.4186
     },
     "quarterly": [
@@ -10114,29 +10110,29 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 364.38,
+    "as_of": "2026-11-30",
+    "current_price": 365.37,
     "sector": "Technology",
     "methods": {
       "pe_benchmark": {
-        "fair_value": 432.04,
+        "fair_value": 446.04,
         "weight": 5.0,
         "note": "EPS_TTM × 섹터 P/E (28)"
       },
       "forward_pe_benchmark": {
-        "fair_value": 514.48,
+        "fair_value": 515.14,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (22)"
       },
       "graham_number": {
-        "fair_value": 42.51,
+        "fair_value": 43.2,
         "weight": 2.0,
         "note": "sqrt(22.5 × EPS × 주당순자산)"
       }
     },
-    "fair_value": 378.87,
-    "valuation_gap": -0.0382,
-    "signal": "fair",
+    "fair_value": 386.2,
+    "valuation_gap": -0.0539,
+    "signal": "undervalued",
     "gap_series_weekly": [
       {
         "date": "2026-07-02",
@@ -10265,10 +10261,16 @@
         "gap": -0.9768
       },
       {
-        "date": "2026-11-23",
-        "price": 364.38,
+        "date": "2026-11-27",
+        "price": 353.34,
         "fair_value": 13756.4,
-        "gap": -0.9735
+        "gap": -0.9743
+      },
+      {
+        "date": "2026-11-30",
+        "price": 365.37,
+        "fair_value": 13756.4,
+        "gap": -0.9734
       }
     ],
     "qualitative": {

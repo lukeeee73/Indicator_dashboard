@@ -4,26 +4,6 @@
   "group": "에너지 / 원자재",
   "series": [
     {
-      "date": "2016-11-23",
-      "value": 110.16
-    },
-    {
-      "date": "2016-11-25",
-      "value": 110.78
-    },
-    {
-      "date": "2016-11-28",
-      "value": 110.96
-    },
-    {
-      "date": "2016-11-29",
-      "value": 112.29
-    },
-    {
-      "date": "2016-11-30",
-      "value": 113.06
-    },
-    {
       "date": "2016-12-01",
       "value": 112.76
     },
@@ -397,7 +377,7 @@
     },
     {
       "date": "2017-04-18",
-      "value": 107.25
+      "value": 107.24
     },
     {
       "date": "2017-04-19",
@@ -2697,7 +2677,7 @@
     },
     {
       "date": "2019-07-31",
-      "value": 191.66
+      "value": 191.67
     },
     {
       "date": "2019-08-01",
@@ -3017,7 +2997,7 @@
     },
     {
       "date": "2019-11-21",
-      "value": 200.58
+      "value": 200.59
     },
     {
       "date": "2019-11-22",
@@ -10053,19 +10033,35 @@
     },
     {
       "date": "2026-11-23",
-      "value": 303.08
+      "value": 304.18
+    },
+    {
+      "date": "2026-11-24",
+      "value": 308.58
+    },
+    {
+      "date": "2026-11-25",
+      "value": 314.26
+    },
+    {
+      "date": "2026-11-27",
+      "value": 319.09
+    },
+    {
+      "date": "2026-11-30",
+      "value": 318.21
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 67492806656.0,
-      "pe_ratio": 126.80962,
-      "forward_pe": 19.503939,
-      "eps_ttm": 2.39,
-      "dividend_yield": 2.44,
+      "market_cap": 70863265792.0,
+      "pe_ratio": 130.9506,
+      "forward_pe": 20.477942,
+      "eps_ttm": 2.43,
+      "dividend_yield": 2.27,
       "profit_margin": 0.040960003,
       "operating_margin": 0.24329,
-      "price_to_book": 4.7260213,
+      "price_to_book": 4.96203,
       "return_on_equity": 0.03191
     },
     "quarterly": [
@@ -10121,12 +10117,12 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 303.08,
+    "as_of": "2026-11-30",
+    "current_price": 318.21,
     "sector": "Materials",
     "methods": {
       "pe_benchmark": {
-        "fair_value": 38.24,
+        "fair_value": 38.88,
         "weight": 5.0,
         "note": "EPS_TTM × 섹터 P/E (16)"
       },
@@ -10136,13 +10132,13 @@
         "note": "내재 forward EPS × 섹터 Forward P/E (14)"
       },
       "graham_number": {
-        "fair_value": 58.72,
+        "fair_value": 59.21,
         "weight": 2.0,
         "note": "sqrt(22.5 × EPS × 주당순자산)"
       }
     },
-    "fair_value": 96.13,
-    "valuation_gap": 2.1528,
+    "fair_value": 96.55,
+    "valuation_gap": 2.2959,
     "signal": "expensive",
     "gap_series_weekly": [
       {
@@ -10194,10 +10190,16 @@
         "gap": 6.8017
       },
       {
-        "date": "2026-11-23",
-        "price": 303.08,
+        "date": "2026-11-27",
+        "price": 319.09,
         "fair_value": 38.08,
-        "gap": 6.959
+        "gap": 7.3795
+      },
+      {
+        "date": "2026-11-30",
+        "price": 318.21,
+        "fair_value": 38.08,
+        "gap": 7.3564
       }
     ],
     "qualitative": {

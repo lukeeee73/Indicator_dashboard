@@ -4,26 +4,6 @@
   "group": "유틸리티 / 전력",
   "series": [
     {
-      "date": "2016-11-23",
-      "value": 49.15
-    },
-    {
-      "date": "2016-11-25",
-      "value": 49.69
-    },
-    {
-      "date": "2016-11-28",
-      "value": 50.84
-    },
-    {
-      "date": "2016-11-29",
-      "value": 51.04
-    },
-    {
-      "date": "2016-11-30",
-      "value": 49.3
-    },
-    {
       "date": "2016-12-01",
       "value": 48.62
     },
@@ -6229,7 +6209,7 @@
     },
     {
       "date": "2023-02-01",
-      "value": 88.0
+      "value": 87.99
     },
     {
       "date": "2023-02-02",
@@ -10053,19 +10033,35 @@
     },
     {
       "date": "2026-11-23",
-      "value": 129.1
+      "value": 129.47
+    },
+    {
+      "date": "2026-11-24",
+      "value": 130.96
+    },
+    {
+      "date": "2026-11-25",
+      "value": 131.9
+    },
+    {
+      "date": "2026-11-27",
+      "value": 131.91
+    },
+    {
+      "date": "2026-11-30",
+      "value": 130.88
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 100664238080.0,
-      "pe_ratio": 18.930351,
-      "forward_pe": 18.016125,
+      "market_cap": 102048227328.0,
+      "pe_ratio": 19.190617,
+      "forward_pe": 18.261503,
       "eps_ttm": 6.82,
-      "dividend_yield": 3.34,
+      "dividend_yield": 3.29,
       "profit_margin": 0.16158001,
       "operating_margin": 0.27775,
-      "price_to_book": 1.8509942,
+      "price_to_book": 1.8764427,
       "return_on_equity": 0.10099
     },
     "quarterly": [
@@ -10114,8 +10110,8 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 129.1,
+    "as_of": "2026-11-30",
+    "current_price": 130.88,
     "sector": "Utilities",
     "methods": {
       "pe_benchmark": {
@@ -10124,18 +10120,18 @@
         "note": "EPS_TTM × 섹터 P/E (16)"
       },
       "forward_pe_benchmark": {
-        "fair_value": 107.49,
+        "fair_value": 107.5,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (15)"
       },
       "graham_number": {
-        "fair_value": 103.45,
+        "fair_value": 103.46,
         "weight": 2.0,
         "note": "sqrt(22.5 × EPS × 주당순자산)"
       }
     },
     "fair_value": 107.5,
-    "valuation_gap": 0.201,
+    "valuation_gap": 0.2175,
     "signal": "expensive",
     "gap_series_weekly": [
       {
@@ -10265,10 +10261,16 @@
         "gap": 0.1859
       },
       {
-        "date": "2026-11-23",
-        "price": 129.1,
+        "date": "2026-11-27",
+        "price": 131.91,
         "fair_value": 109.44,
-        "gap": 0.1796
+        "gap": 0.2053
+      },
+      {
+        "date": "2026-11-30",
+        "price": 130.88,
+        "fair_value": 109.44,
+        "gap": 0.1959
       }
     ],
     "qualitative": {

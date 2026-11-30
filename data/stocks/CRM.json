@@ -4,26 +4,6 @@
   "group": "빅테크 / 소프트웨어",
   "series": [
     {
-      "date": "2016-11-23",
-      "value": 72.56
-    },
-    {
-      "date": "2016-11-25",
-      "value": 72.35
-    },
-    {
-      "date": "2016-11-28",
-      "value": 71.56
-    },
-    {
-      "date": "2016-11-29",
-      "value": 71.56
-    },
-    {
-      "date": "2016-11-30",
-      "value": 70.65
-    },
-    {
       "date": "2016-12-01",
       "value": 67.18
     },
@@ -1033,7 +1013,7 @@
     },
     {
       "date": "2017-12-01",
-      "value": 101.88
+      "value": 101.89
     },
     {
       "date": "2017-12-04",
@@ -1125,7 +1105,7 @@
     },
     {
       "date": "2018-01-05",
-      "value": 106.08
+      "value": 106.07
     },
     {
       "date": "2018-01-08",
@@ -2181,7 +2161,7 @@
     },
     {
       "date": "2019-01-25",
-      "value": 146.93
+      "value": 146.94
     },
     {
       "date": "2019-01-28",
@@ -4977,7 +4957,7 @@
     },
     {
       "date": "2021-11-02",
-      "value": 297.28
+      "value": 297.27
     },
     {
       "date": "2021-11-03",
@@ -7141,7 +7121,7 @@
     },
     {
       "date": "2023-12-28",
-      "value": 260.6
+      "value": 260.61
     },
     {
       "date": "2023-12-29",
@@ -7897,7 +7877,7 @@
     },
     {
       "date": "2024-09-30",
-      "value": 269.78
+      "value": 269.77
     },
     {
       "date": "2024-10-01",
@@ -10053,19 +10033,35 @@
     },
     {
       "date": "2026-11-23",
-      "value": 185.45
+      "value": 185.46
+    },
+    {
+      "date": "2026-11-24",
+      "value": 193.26
+    },
+    {
+      "date": "2026-11-25",
+      "value": 197.21
+    },
+    {
+      "date": "2026-11-27",
+      "value": 198.21
+    },
+    {
+      "date": "2026-11-30",
+      "value": 193.56
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 152625348608.0,
-      "pe_ratio": 16.967062,
-      "forward_pe": 11.584108,
+      "market_cap": 159299878912.0,
+      "pe_ratio": 17.709057,
+      "forward_pe": 12.0729685,
       "eps_ttm": 10.93,
-      "dividend_yield": 0.97,
+      "dividend_yield": 0.89,
       "profit_margin": 0.2199,
       "operating_margin": 0.21519,
-      "price_to_book": 3.9768827,
+      "price_to_book": 4.150798,
       "return_on_equity": 0.19381
     },
     "quarterly": [
@@ -10114,8 +10110,8 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 185.45,
+    "as_of": "2026-11-30",
+    "current_price": 193.56,
     "sector": "Technology",
     "methods": {
       "pe_benchmark": {
@@ -10124,7 +10120,7 @@
         "note": "EPS_TTM × 섹터 P/E (28)"
       },
       "forward_pe_benchmark": {
-        "fair_value": 352.2,
+        "fair_value": 352.72,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (22)"
       },
@@ -10134,8 +10130,8 @@
         "note": "sqrt(22.5 × EPS × 주당순자산)"
       }
     },
-    "fair_value": 280.1,
-    "valuation_gap": -0.3379,
+    "fair_value": 280.25,
+    "valuation_gap": -0.3093,
     "signal": "deep_value",
     "gap_series_weekly": [
       {
@@ -10319,10 +10315,16 @@
         "gap": -0.412
       },
       {
-        "date": "2026-11-23",
-        "price": 185.45,
+        "date": "2026-11-27",
+        "price": 198.21,
         "fair_value": 307.16,
-        "gap": -0.3962
+        "gap": -0.3547
+      },
+      {
+        "date": "2026-11-30",
+        "price": 193.56,
+        "fair_value": 307.16,
+        "gap": -0.3698
       }
     ],
     "qualitative": {
@@ -10341,10 +10343,6 @@
       "news_count": 2,
       "competitor_context": [],
       "history": [
-        {
-          "date": "2026-08-31",
-          "narrative_score": 0.38
-        },
         {
           "date": "2026-09-07",
           "narrative_score": 0.32

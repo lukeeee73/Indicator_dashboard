@@ -1101,7 +1101,7 @@
     },
     {
       "date": "2025-05-01",
-      "value": 381.03
+      "value": 381.04
     },
     {
       "date": "2025-05-02",
@@ -2673,19 +2673,35 @@
     },
     {
       "date": "2026-11-23",
-      "value": 762.42
+      "value": 756.71
+    },
+    {
+      "date": "2026-11-24",
+      "value": 720.65
+    },
+    {
+      "date": "2026-11-25",
+      "value": 715.0
+    },
+    {
+      "date": "2026-11-27",
+      "value": 735.31
+    },
+    {
+      "date": "2026-11-30",
+      "value": 776.26
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 201796419584.0,
-      "pe_ratio": 20.016409,
-      "forward_pe": 29.437622,
+      "market_cap": 205458227200.0,
+      "pe_ratio": 20.379627,
+      "forward_pe": 29.585945,
       "eps_ttm": 38.09,
-      "dividend_yield": 0.29,
+      "dividend_yield": 0.27,
       "profit_margin": 0.23542,
       "operating_margin": 0.08218,
-      "price_to_book": 17.729578,
+      "price_to_book": 18.0513,
       "return_on_equity": 0.93035007
     },
     "quarterly": [
@@ -2741,8 +2757,8 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 762.42,
+    "as_of": "2026-11-30",
+    "current_price": 776.26,
     "sector": "Industrials",
     "methods": {
       "pe_benchmark": {
@@ -2751,7 +2767,7 @@
         "note": "EPS_TTM × 섹터 P/E (20)"
       },
       "forward_pe_benchmark": {
-        "fair_value": 440.29,
+        "fair_value": 446.04,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (17)"
       },
@@ -2761,8 +2777,8 @@
         "note": "sqrt(22.5 × EPS × 주당순자산)"
       }
     },
-    "fair_value": 551.38,
-    "valuation_gap": 0.3827,
+    "fair_value": 553.11,
+    "valuation_gap": 0.4035,
     "signal": "expensive",
     "gap_series_weekly": [
       {
@@ -2892,10 +2908,16 @@
         "gap": -0.0825
       },
       {
-        "date": "2026-11-23",
-        "price": 762.42,
+        "date": "2026-11-27",
+        "price": 735.31,
         "fair_value": 762.2,
-        "gap": 0.0003
+        "gap": -0.0353
+      },
+      {
+        "date": "2026-11-30",
+        "price": 776.26,
+        "fair_value": 762.2,
+        "gap": 0.0184
       }
     ],
     "qualitative": {

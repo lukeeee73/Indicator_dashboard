@@ -4,26 +4,6 @@
   "group": "반도체 — AI 칩 · 설계",
   "series": [
     {
-      "date": "2016-11-23",
-      "value": 13.71
-    },
-    {
-      "date": "2016-11-25",
-      "value": 13.69
-    },
-    {
-      "date": "2016-11-28",
-      "value": 13.52
-    },
-    {
-      "date": "2016-11-29",
-      "value": 13.42
-    },
-    {
-      "date": "2016-11-30",
-      "value": 13.39
-    },
-    {
       "date": "2016-12-01",
       "value": 13.05
     },
@@ -3869,7 +3849,7 @@
     },
     {
       "date": "2020-09-28",
-      "value": 38.95
+      "value": 38.96
     },
     {
       "date": "2020-09-29",
@@ -6929,7 +6909,7 @@
     },
     {
       "date": "2023-10-12",
-      "value": 54.16
+      "value": 54.17
     },
     {
       "date": "2023-10-13",
@@ -7013,7 +6993,7 @@
     },
     {
       "date": "2023-11-10",
-      "value": 54.16
+      "value": 54.17
     },
     {
       "date": "2023-11-13",
@@ -7933,7 +7913,7 @@
     },
     {
       "date": "2024-10-11",
-      "value": 73.66
+      "value": 73.65
     },
     {
       "date": "2024-10-14",
@@ -10053,19 +10033,35 @@
     },
     {
       "date": "2026-11-23",
-      "value": 145.51
+      "value": 144.74
+    },
+    {
+      "date": "2026-11-24",
+      "value": 131.57
+    },
+    {
+      "date": "2026-11-25",
+      "value": 130.93
+    },
+    {
+      "date": "2026-11-27",
+      "value": 140.54
+    },
+    {
+      "date": "2026-11-30",
+      "value": 144.93
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 130870943744.0,
-      "pe_ratio": 47.845394,
-      "forward_pe": 19.732494,
+      "market_cap": 130403065856.0,
+      "pe_ratio": 47.67434,
+      "forward_pe": 19.600496,
       "eps_ttm": 3.04,
-      "dividend_yield": 0.2,
+      "dividend_yield": 0.17,
       "profit_margin": 0.27934998,
       "operating_margin": 0.16812,
-      "price_to_book": 6.881949,
+      "price_to_book": 6.857345,
       "return_on_equity": 0.16523
     },
     "quarterly": [
@@ -10107,8 +10103,8 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 145.51,
+    "as_of": "2026-11-30",
+    "current_price": 144.93,
     "sector": "Technology",
     "methods": {
       "pe_benchmark": {
@@ -10117,18 +10113,18 @@
         "note": "EPS_TTM × 섹터 P/E (28)"
       },
       "forward_pe_benchmark": {
-        "fair_value": 162.23,
+        "fair_value": 162.67,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (22)"
       },
       "graham_number": {
-        "fair_value": 38.03,
+        "fair_value": 38.02,
         "weight": 2.0,
         "note": "sqrt(22.5 × EPS × 주당순자산)"
       }
     },
-    "fair_value": 98.83,
-    "valuation_gap": 0.4723,
+    "fair_value": 98.97,
+    "valuation_gap": 0.4645,
     "signal": "expensive",
     "gap_series_weekly": [
       {
@@ -10312,10 +10308,16 @@
         "gap": 0.4413
       },
       {
-        "date": "2026-11-23",
-        "price": 145.51,
+        "date": "2026-11-27",
+        "price": 140.54,
         "fair_value": 84.84,
-        "gap": 0.7151
+        "gap": 0.6565
+      },
+      {
+        "date": "2026-11-30",
+        "price": 144.93,
+        "fair_value": 84.84,
+        "gap": 0.7083
       }
     ],
     "qualitative": {

@@ -4,26 +4,6 @@
   "group": "자동차 / 모빌리티",
   "series": [
     {
-      "date": "2016-11-23",
-      "value": 28.08
-    },
-    {
-      "date": "2016-11-25",
-      "value": 28.41
-    },
-    {
-      "date": "2016-11-28",
-      "value": 28.24
-    },
-    {
-      "date": "2016-11-29",
-      "value": 28.67
-    },
-    {
-      "date": "2016-11-30",
-      "value": 28.64
-    },
-    {
       "date": "2016-12-01",
       "value": 30.21
     },
@@ -4249,7 +4229,7 @@
     },
     {
       "date": "2021-02-12",
-      "value": 51.37
+      "value": 51.38
     },
     {
       "date": "2021-02-16",
@@ -10053,19 +10033,35 @@
     },
     {
       "date": "2026-11-23",
-      "value": 82.0
+      "value": 81.64
+    },
+    {
+      "date": "2026-11-24",
+      "value": 82.32
+    },
+    {
+      "date": "2026-11-25",
+      "value": 83.99
+    },
+    {
+      "date": "2026-11-27",
+      "value": 85.2
+    },
+    {
+      "date": "2026-11-30",
+      "value": 84.43
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 69166841856.0,
-      "pe_ratio": 17.942013,
-      "forward_pe": 5.5731373,
+      "market_cap": 71220879360.0,
+      "pe_ratio": 18.474834,
+      "forward_pe": 5.729541,
       "eps_ttm": 4.57,
-      "dividend_yield": 0.91,
+      "dividend_yield": 0.85,
       "profit_margin": 0.021170001,
       "operating_margin": 0.0683,
-      "price_to_book": 1.1084001,
+      "price_to_book": 1.1413162,
       "return_on_equity": 0.06282
     },
     "quarterly": [
@@ -10114,8 +10110,8 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-23",
-    "current_price": 82.0,
+    "as_of": "2026-11-30",
+    "current_price": 84.43,
     "sector": "Consumer Discretionary",
     "methods": {
       "pe_benchmark": {
@@ -10124,7 +10120,7 @@
         "note": "EPS_TTM × 섹터 P/E (25)"
       },
       "forward_pe_benchmark": {
-        "fair_value": 294.27,
+        "fair_value": 294.72,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (20)"
       },
@@ -10134,8 +10130,8 @@
         "note": "sqrt(22.5 × EPS × 주당순자산)"
       }
     },
-    "fair_value": 162.85,
-    "valuation_gap": -0.4965,
+    "fair_value": 162.99,
+    "valuation_gap": -0.482,
     "signal": "deep_value",
     "gap_series_weekly": [
       {
@@ -10265,10 +10261,16 @@
         "gap": -0.6618
       },
       {
-        "date": "2026-11-23",
-        "price": 82.0,
+        "date": "2026-11-27",
+        "price": 85.2,
         "fair_value": 232.75,
-        "gap": -0.6477
+        "gap": -0.6339
+      },
+      {
+        "date": "2026-11-30",
+        "price": 84.43,
+        "fair_value": 232.75,
+        "gap": -0.6373
       }
     ],
     "qualitative": {
