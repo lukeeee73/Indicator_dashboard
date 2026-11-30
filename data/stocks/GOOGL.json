@@ -10279,28 +10279,24 @@
       }
     ],
     "qualitative": {
-      "as_of": "2026-11-23",
-      "narrative_score": 0.05,
-      "summary_kr": "구글이 8세대 TPU 신규 2종을 공개하며 AI 칩 고객 기반을 100곳 가까이 넓히는 등 엔비디아 대항마로서의 입지를 강화했다. 다만 제미나이 개발 지연 관련 증권 집단소송의 리드원고 선임 시한(12/1)이 다가오며 법적 불확실성은 남아있다.",
+      "as_of": "2026-11-30",
+      "narrative_score": -0.1,
+      "summary_kr": "알파벳의 5년물 CDS(신용부도스와프)가 오라클·코어위브와 함께 사상 최고치를 기록하며 주가가 52주 신저가 근처(270달러대)까지 밀렸다. AI 투자금 회수에 대한 의심이 주식시장을 넘어 채권시장까지 번지고 있다는 뜻이다.",
       "key_events": [
-        "8세대 TPU 신규 2종 공개(보안 추론용·연산 2배), AI 칩 고객 100곳 육박",
-        "Stewart v. Alphabet 증권 집단소송 리드원고 선임 시한 12/1 확정"
+        "알파벳 5년물 CDS 사상 최고치 기록 (11/25)",
+        "주가 270달러대로 52주 신저가 근접",
+        "오라클·코어위브 CDS도 동반 최고치"
       ],
       "risks": [
-        "리드원고 선임 이후 소송이 본격화되면 제미나이 개발 지연 관련 추가 폭로 가능성",
-        "TPU 신규 고객 확보가 실제 매출로 이어지는 속도"
+        "AI 데이터센터 부채발 신용등급 강등 가능성",
+        "Stewart v. Alphabet 증권소송 리드원고 선임 시한(12/1) 도래"
       ],
-      "news_count": 2,
+      "news_count": 1,
       "competitor_context": [
         {
-          "ticker": "MSFT",
-          "headline": "Microsoft 365 suffers nearly 24-hour global outage",
-          "implication_for_target": "MS가 안정성 이슈로 신뢰도에 타격을 입는 동안, 구글은 TPU 신제품 공개로 AI 인프라 경쟁에서 긍정적 뉴스 사이클을 탐"
-        },
-        {
           "ticker": "AMZN",
-          "headline": "AWS advances new Washington state data center campuses amid local pushback",
-          "implication_for_target": "클라우드 3사 모두 인프라 확장을 이어가는 가운데, 구글은 자체 칩(TPU) 차별화로 엔비디아 의존도가 낮다는 점이 부각됨"
+          "headline": "Amazon stock jumps 4% on Black Friday sales beat and AWS re:Invent optimism",
+          "implication_for_target": "아마존의 소비자 수요 호재와 대비돼 구글의 AI 부채발 신용시장 우려가 상대적으로 더 부각된다."
         }
       ],
       "history": [
@@ -10327,6 +10323,10 @@
         {
           "date": "2026-11-23",
           "narrative_score": 0.05
+        },
+        {
+          "date": "2026-11-30",
+          "narrative_score": -0.1
         }
       ]
     }
