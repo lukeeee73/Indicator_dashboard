@@ -1,0 +1,54 @@
+{
+  "ticker": "AVGO",
+  "date": "2026-12-01",
+  "as_of_utc": "2026-12-01T06:00:00Z",
+  "news": [
+    {
+      "title": "AMD Tumbles 11%, Broadcom and Intel Slide 6% as Chip Rally Reverses",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/11/13/amd-tumbles-11-broadcom-and-intel-slide-6-as-chip-rally-reverses/",
+      "published": "2026-11-13T00:00:00Z",
+      "summary": "AI 랠리 되돌림 속 Broadcom도 섹터 동반 하락",
+      "impact": "-",
+      "category": "macro"
+    },
+    {
+      "title": "Broadcom Inc. to Announce Fourth Quarter and Fiscal Year 2026 Financial Results on Wednesday, December 9, 2026",
+      "source": "Broadcom IR",
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
+      "published": "2026-11-09T00:00:00Z",
+      "summary": "12월 9일 4분기·연간 실적 발표 예정 공식 공지",
+      "impact": "+",
+      "category": "earnings"
+    }
+  ],
+  "competitor_context": [
+    {
+      "ticker": "NVDA",
+      "headline": "엔비디아 CEO 사임·의회 조사로 경영 불확실성 지속",
+      "implication_for_target": "하이퍼스케일러들이 공급사를 다변화하려 할 때 Broadcom의 맞춤형 AI칩(ASIC) 사업이 대안으로 부각될 수 있어 유리"
+    },
+    {
+      "ticker": "INTC",
+      "headline": "Intel이 18A 파운드리 외부 고객 1곳 확보",
+      "implication_for_target": "TSMC 외 생산 대안이 생기면 공급망 리스크 완화에 장기적으로 도움"
+    }
+  ],
+  "scores": {
+    "earnings_outlook": 0.1,
+    "competitive_position": 0.2,
+    "regulatory_risk": 0.0,
+    "macro_sensitivity": -0.1
+  },
+  "narrative_score": 0.08,
+  "summary_kr": "Broadcom은 맞춤형 AI칩(ASIC) 사업에서 엔비디아의 대안으로 꼽히며 구조적으로 유리하지만, 최근 2주는 AI 밸류에이션 우려에 따른 섹터 전반 급락에 동반 영향을 받았다. 12/9 실적 발표가 다음 이벤트다.",
+  "key_events": [
+    "11/13 반도체 섹터 급락에 동반 하락",
+    "12/9 4분기·연간 실적 발표 예정 공식화"
+  ],
+  "risks": [
+    "AI 관련주 밸류에이션 우려 재발 시 섹터 동반 하락 반복 가능",
+    "커스텀 AI칩(ASIC) 매출 비중 확대시 이익률 저하 가능성"
+  ],
+  "wiki_url": "https://github.com/lukeeee73/luke_wiki/blob/claude/create-knowledge-repo-2LeNp/wiki/news/tickers/AVGO%20-%20Broadcom%20Inc.md"
+}

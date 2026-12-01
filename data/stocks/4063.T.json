@@ -9942,13 +9942,29 @@
     "signal": "expensive",
     "gap_series_weekly": [],
     "qualitative": {
-      "as_of": "2026-11-24",
+      "as_of": "2026-12-01",
       "narrative_score": 0.0,
-      "summary_kr": null,
-      "key_events": [],
-      "risks": [],
+      "summary_kr": "최근 24시간 내 신에츠화학 단독 뉴스는 확인되지 않음. 경쟁/인접 업체(이비덴, 도쿄일렉트론)의 AI 반도체 수요발 호실적 소식은 있으나 신에츠화학 자체의 새 소식은 없음.",
+      "key_events": [
+        "해당 기간 새 공시/보도 없음"
+      ],
+      "risks": [
+        "반도체 실리콘 웨이퍼 가격 협상력에 대한 불확실성",
+        "중국의 희토류 등 원자재 수출 규제 관련 리스크"
+      ],
       "news_count": 0,
-      "competitor_context": [],
+      "competitor_context": [
+        {
+          "ticker": "4062.T",
+          "headline": "이비덴(Ibiden)이 AI 서버용 반도체 패키지 기판 수요 호조로 2026 회계연도 실적 전망을 상향, 약 1,510억엔 규모의 추가 설비투자 승인 (2026-10-29)",
+          "implication_for_target": "AI 서버용 반도체 소재·기판 공급망 전반의 수요가 강하다는 신호"
+        },
+        {
+          "ticker": "TOELY",
+          "headline": "도쿄일렉트론이 AI 반도체 장비 수요 호조로 연간 순이익 전망을 약 50% 상향 (2026-11-02)",
+          "implication_for_target": "같은 일본 반도체 장비·소재 생태계에 속한 신에츠화학에도 업황 호조가 이어지고 있다는 간접적인 긍정 신호"
+        }
+      ],
       "history": [
         {
           "date": "2026-09-01",
@@ -9968,6 +9984,10 @@
         },
         {
           "date": "2026-11-24",
+          "narrative_score": 0.0
+        },
+        {
+          "date": "2026-12-01",
           "narrative_score": 0.0
         }
       ]
