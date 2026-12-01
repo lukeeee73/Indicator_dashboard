@@ -9942,13 +9942,29 @@
     "signal": "expensive",
     "gap_series_weekly": [],
     "qualitative": {
-      "as_of": "2026-11-24",
+      "as_of": "2026-12-01",
       "narrative_score": 0.0,
-      "summary_kr": null,
-      "key_events": [],
-      "risks": [],
+      "summary_kr": "최근 24시간 내 디스코 단독 뉴스는 확인되지 않음. 올해 초(3월) 레이저 쏘 누적 출하 4,000대 돌파 소식 이후 특별한 후속 보도는 없는 상태.",
+      "key_events": [
+        "해당 기간 새 공시/보도 없음"
+      ],
+      "risks": [
+        "주가가 최근 52주 저점 근처에서 거래되고 있다는 일부 집계 데이터",
+        "AI 서버/HBM 투자 사이클 둔화 시 다이싱·그라인딩 장비 수요 영향"
+      ],
       "news_count": 0,
-      "competitor_context": [],
+      "competitor_context": [
+        {
+          "ticker": "042700.KS",
+          "headline": "한미반도체 관련 특이 뉴스 없음 — 두 회사는 각각 HBM 패키징 공정의 다른 단계를 담당",
+          "implication_for_target": "보완 관계로, 한미반도체 쪽 수주 흐름이 완만하면 디스코의 다이싱·그라인딩 장비 수요도 함께 움직일 가능성"
+        },
+        {
+          "ticker": "BESI.AS",
+          "headline": "Applied Materials가 Besi 지분을 약 20%로 확대하는 계약 체결 (2026-10-26)",
+          "implication_for_target": "반도체 후공정 장비 생태계 전반에 대한 투자자 관심 증가"
+        }
+      ],
       "history": [
         {
           "date": "2026-09-01",
@@ -9968,6 +9984,10 @@
         },
         {
           "date": "2026-11-24",
+          "narrative_score": 0.0
+        },
+        {
+          "date": "2026-12-01",
           "narrative_score": 0.0
         }
       ]
