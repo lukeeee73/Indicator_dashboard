@@ -1,0 +1,41 @@
+{
+  "ticker": "TSLA",
+  "date": "2026-12-02",
+  "as_of_utc": "2026-12-02T09:00:00Z",
+  "news": [
+    {
+      "title": "테슬라-스페이스X 합병 기대 지속, 주가 2.2% 상승",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-tesla-stock-gaining-today-93CH-5059101",
+      "published": "2026-12-01T18:00:00Z",
+      "summary": "스페이스X 합병 기대·CLSA 상향에 주가 2.2% 상승, GLJ는 Sell 유지",
+      "impact": "+",
+      "category": "m&a"
+    },
+    {
+      "title": "EU, 12월 중 테슬라 '보조주행' 유럽 전역 승인 투표 예정",
+      "source": "Electrek / Automotive World",
+      "url": "https://electrek.co/2026/09/25/eu-delays-tesla-fsd-vote-december-tcmv-agenda/",
+      "published": "2026-09-25T00:00:00Z",
+      "summary": "EU 27개국 투표 12월로 연기, 독일 지지 여부가 관건",
+      "impact": "neutral",
+      "category": "regulation"
+    }
+  ],
+  "competitor_context": [
+    {"ticker": "F", "headline": "포드, 2028년 6월 쾰른 공장 승용차 생산 완전 종료 발표 (2026-12-01, 최대 $2.2B 특별손상)", "implication_for_target": "유럽 레거시 업체의 생산 축소는 테슬라 베를린 공장의 상대적 입지를 강화하는 요인"},
+    {"ticker": "NIO", "headline": "NIO 3분기 실적은 서프라이즈였으나 4분기 인도 가이던스(-17~19% YoY)에 주가 7.3% 급락 (2026-12-01)", "implication_for_target": "중국 EV 수요 둔화 신호는 테슬라의 중국 사업에도 리스크지만, 상대적으로 경쟁사 약세로 비칠 수 있음"}
+  ],
+  "scores": {"earnings_outlook": 0.15, "competitive_position": 0.10, "regulatory_risk": -0.05, "macro_sensitivity": 0.0},
+  "narrative_score": 0.08,
+  "summary_kr": "스페이스X 합병 기대감이 이어지며 주가가 올랐으나, 12월 EU 승인 투표라는 규제 변수가 남아있고 중국 경쟁사(NIO)의 수요 둔화 신호도 함께 나왔다.",
+  "key_events": [
+    "테슬라-스페이스X 합병 기대·CLSA 상향에 주가 +2.2% (12/1)",
+    "EU 보조주행 승인 투표, 12월 중 예정 (독일 지지 여부 관건)"
+  ],
+  "risks": [
+    "EU 투표에서 과반 확보 실패 시 유럽 사업 모멘텀 제한",
+    "합병이 또다시 공식화 없이 지연될 경우 반복된 실망 패턴 재현 가능"
+  ],
+  "wiki_url": "https://github.com/lukeeee73/luke_wiki/blob/claude/create-knowledge-repo-2LeNp/wiki/news/tickers/TSLA%20-%20Tesla%20Inc.md"
+}
