@@ -1,7 +1,7 @@
 {
- "as_of": "2026-11-01",
- "month": "2026-11",
- "generated_utc": "2026-11-01T16:32:36Z",
+ "as_of": "2026-12-02",
+ "month": "2026-12",
+ "generated_utc": "2026-12-02T07:29:20Z",
  "criteria": [
   {
    "key": "roe",
@@ -27,45 +27,47 @@
  "passed": [
   "000660.KS",
   "005930.KS",
-  "267260.KS",
-  "329180.KS",
   "ADBE",
-  "CHTR",
+  "CRM",
   "MU",
   "NVO",
   "ORCL",
-  "TMUS",
-  "TOELY",
+  "QCOM",
+  "SHEL",
   "VZ"
  ],
  "near_miss": [
-  "012450.KS",
-  "042660.KS",
+  "010140.KS",
   "042700.KS",
   "2454.TW",
+  "267260.KS",
+  "329180.KS",
   "6146.T",
   "6857.T",
   "AAPL",
-  "AMAT",
   "AMT",
   "ANET",
   "ASML",
   "AVGO",
   "AXP",
   "AZN",
-  "BE",
   "BESI.AS",
+  "BRK-B",
+  "C",
   "CAT",
   "CDNS",
-  "CMCSA",
-  "CRM",
+  "CEG",
+  "COP",
   "EA",
   "ETN",
+  "FCX",
   "GE",
   "GOOGL",
+  "GS",
   "HON",
   "IBM",
   "JNJ",
+  "JPM",
   "KLAC",
   "KO",
   "LIN",
@@ -76,6 +78,7 @@
   "MO",
   "MPWR",
   "MRVL",
+  "MS",
   "MSFT",
   "NEM",
   "NFLX",
@@ -86,11 +89,13 @@
   "PSA",
   "SPG",
   "T",
-  "TER",
+  "TMUS",
+  "TOELY",
   "TSM",
   "V",
   "VICI",
-  "VRT"
+  "VRT",
+  "VST"
  ],
  "results": {
   "000270.KS": {
@@ -99,11 +104,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.116
+     "value": 0.1143
     },
     "margin": {
      "ok": false,
-     "value": 0.0796
+     "value": 0.0695
     },
     "profit": {
      "ok": true,
@@ -111,7 +116,7 @@
     },
     "discount": {
      "ok": true,
-     "value": -0.764
+     "value": -0.7402
     }
    },
    "passed_count": 2,
@@ -123,11 +128,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.9268
+     "value": 0.9254
     },
     "margin": {
      "ok": true,
-     "value": 0.7633
+     "value": 0.745
     },
     "profit": {
      "ok": true,
@@ -135,7 +140,7 @@
     },
     "discount": {
      "ok": true,
-     "value": -0.8761
+     "value": -0.8956
     }
    },
    "passed_count": 4,
@@ -147,11 +152,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.0717
+     "value": 0.0676
     },
     "margin": {
      "ok": false,
-     "value": 0.0579
+     "value": 0.052
     },
     "profit": {
      "ok": true,
@@ -159,7 +164,7 @@
     },
     "discount": {
      "ok": true,
-     "value": -0.6831
+     "value": -0.6561
     }
    },
    "passed_count": 2,
@@ -171,11 +176,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.3079
+     "value": 0.4158
     },
     "margin": {
      "ok": true,
-     "value": 0.5218
+     "value": 0.4613
     },
     "profit": {
      "ok": true,
@@ -183,7 +188,7 @@
     },
     "discount": {
      "ok": true,
-     "value": -0.8661
+     "value": -0.8874
     }
    },
    "passed_count": 4,
@@ -195,11 +200,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.1845
+     "value": 0.1992
     },
     "margin": {
      "ok": false,
-     "value": 0.1132
+     "value": 0.105
     },
     "profit": {
      "ok": true,
@@ -207,7 +212,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.6777
+     "value": 0.4125
     }
    },
    "passed_count": 2,
@@ -218,12 +223,12 @@
    "group": "조선 (한국)",
    "checks": {
     "roe": {
-     "ok": false,
-     "value": 0.1337
+     "ok": true,
+     "value": 0.2197
     },
     "margin": {
      "ok": false,
-     "value": 0.1006
+     "value": 0.1017
     },
     "profit": {
      "ok": true,
@@ -231,10 +236,10 @@
     },
     "discount": {
      "ok": true,
-     "value": -0.433
+     "value": -0.4808
     }
    },
-   "passed_count": 2,
+   "passed_count": 3,
    "pass": false
   },
   "012450.KS": {
@@ -242,23 +247,23 @@
    "group": "산업재 / 방산",
    "checks": {
     "roe": {
-     "ok": true,
-     "value": 0.2081
+     "ok": false,
+     "value": 0.1499
     },
     "margin": {
      "ok": false,
-     "value": 0.1469
+     "value": 0.1121
     },
     "profit": {
-     "ok": true,
-     "value": 4
+     "ok": false,
+     "value": 3
     },
     "discount": {
      "ok": true,
-     "value": -0.2265
+     "value": -0.2424
     }
    },
-   "passed_count": 3,
+   "passed_count": 1,
    "pass": false
   },
   "034020.KS": {
@@ -267,11 +272,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.0259
+     "value": 0.0303
     },
     "margin": {
      "ok": false,
-     "value": 0.0658
+     "value": 0.0529
     },
     "profit": {
      "ok": false,
@@ -279,7 +284,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 2.2716
+     "value": 1.8616
     }
    },
    "passed_count": 0,
@@ -291,22 +296,22 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.3253
+     "value": 0.3021
     },
     "margin": {
      "ok": false,
-     "value": 0.1352
+     "value": 0.1241
     },
     "profit": {
-     "ok": true,
-     "value": 4
+     "ok": false,
+     "value": null
     },
     "discount": {
      "ok": true,
-     "value": -0.4957
+     "value": -0.5213
     }
    },
-   "passed_count": 3,
+   "passed_count": 2,
    "pass": false
   },
   "042700.KS": {
@@ -315,11 +320,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.3324
+     "value": 0.266
     },
     "margin": {
      "ok": true,
-     "value": 0.519
+     "value": 0.4544
     },
     "profit": {
      "ok": true,
@@ -327,7 +332,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.774
+     "value": 0.6806
     }
    },
    "passed_count": 3,
@@ -338,23 +343,23 @@
    "group": "산업재 / 방산",
    "checks": {
     "roe": {
-     "ok": true,
-     "value": 0.1764
+     "ok": false,
+     "value": 0.1337
     },
     "margin": {
      "ok": false,
-     "value": 0.0952
+     "value": 0.0807
     },
     "profit": {
-     "ok": true,
-     "value": 4
+     "ok": false,
+     "value": 3
     },
     "discount": {
      "ok": false,
-     "value": 0.0632
+     "value": 0.2058
     }
    },
-   "passed_count": 2,
+   "passed_count": 0,
    "pass": false
   },
   "2454.TW": {
@@ -363,11 +368,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.2386
+     "value": 0.2221
     },
     "margin": {
      "ok": true,
-     "value": 0.1503
+     "value": 0.1529
     },
     "profit": {
      "ok": true,
@@ -375,7 +380,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 1.0525
+     "value": 0.9787
     }
    },
    "passed_count": 3,
@@ -387,23 +392,23 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.4359
+     "value": 0.4121
     },
     "margin": {
      "ok": true,
-     "value": 0.2514
+     "value": 0.2545
     },
     "profit": {
      "ok": true,
      "value": 4
     },
     "discount": {
-     "ok": true,
-     "value": -0.2057
+     "ok": false,
+     "value": -0.1649
     }
    },
-   "passed_count": 4,
-   "pass": true
+   "passed_count": 3,
+   "pass": false
   },
   "298040.KS": {
    "name": "Hyosung Heavy Industries",
@@ -411,11 +416,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.2345
+     "value": 0.2509
     },
     "margin": {
      "ok": false,
-     "value": 0.1447
+     "value": 0.1315
     },
     "profit": {
      "ok": true,
@@ -423,7 +428,7 @@
     },
     "discount": {
      "ok": false,
-     "value": -0.1013
+     "value": -0.0593
     }
    },
    "passed_count": 2,
@@ -435,11 +440,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.3009
+     "value": 0.2925
     },
     "margin": {
-     "ok": true,
-     "value": 0.1642
+     "ok": false,
+     "value": 0.1474
     },
     "profit": {
      "ok": true,
@@ -447,11 +452,11 @@
     },
     "discount": {
      "ok": true,
-     "value": -0.5107
+     "value": -0.5517
     }
    },
-   "passed_count": 4,
-   "pass": true
+   "passed_count": 3,
+   "pass": false
   },
   "4062.T": {
    "name": "Ibiden Co., Ltd.",
@@ -459,11 +464,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.1265
+     "value": 0.1412
     },
     "margin": {
      "ok": true,
-     "value": 0.2114
+     "value": 0.1779
     },
     "profit": {
      "ok": true,
@@ -471,7 +476,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 1.0935
+     "value": 0.3037
     }
    },
    "passed_count": 2,
@@ -483,11 +488,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.1123
+     "value": 0.1175
     },
     "margin": {
      "ok": true,
-     "value": 0.2624
+     "value": 0.2536
     },
     "profit": {
      "ok": true,
@@ -495,7 +500,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.3991
+     "value": 0.3749
     }
    },
    "passed_count": 2,
@@ -511,7 +516,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.4519
+     "value": 0.4441
     },
     "profit": {
      "ok": true,
@@ -519,7 +524,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.5153
+     "value": 0.3937
     }
    },
    "passed_count": 3,
@@ -531,11 +536,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.0371
+     "value": 0.0534
     },
     "margin": {
      "ok": false,
-     "value": 0.1104
+     "value": 0.093
     },
     "profit": {
      "ok": false,
@@ -543,7 +548,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 6.5142
+     "value": 3.188
     }
    },
    "passed_count": 0,
@@ -555,11 +560,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.5689
+     "value": 0.6535
     },
     "margin": {
      "ok": true,
-     "value": 0.517
+     "value": 0.5
     },
     "profit": {
      "ok": true,
@@ -567,7 +572,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 1.8416
+     "value": 1.0629
     }
    },
    "passed_count": 3,
@@ -583,7 +588,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.2603
+     "value": 0.2321
     },
     "profit": {
      "ok": true,
@@ -591,7 +596,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.6473
+     "value": 0.5034
     }
    },
    "passed_count": 2,
@@ -603,11 +608,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 1.4875
+     "value": 1.4226
     },
     "margin": {
      "ok": true,
-     "value": 0.3262
+     "value": 0.3301
     },
     "profit": {
      "ok": true,
@@ -615,7 +620,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.7921
+     "value": 0.7318
     }
    },
    "passed_count": 3,
@@ -631,7 +636,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.4003
+     "value": 0.3664
     },
     "profit": {
      "ok": true,
@@ -639,7 +644,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 1.0935
+     "value": 0.7883
     }
    },
    "passed_count": 2,
@@ -651,11 +656,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": null
+     "value": 0.0914
     },
     "margin": {
-     "ok": false,
-     "value": 0.1134
+     "ok": true,
+     "value": 0.1565
     },
     "profit": {
      "ok": false,
@@ -663,10 +668,10 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.7137
+     "value": 0.7411
     }
    },
-   "passed_count": 0,
+   "passed_count": 1,
    "pass": false
   },
   "ADBE": {
@@ -679,7 +684,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.3482
+     "value": 0.3632
     },
     "profit": {
      "ok": true,
@@ -687,7 +692,7 @@
     },
     "discount": {
      "ok": true,
-     "value": -0.4324
+     "value": -0.5033
     }
    },
    "passed_count": 4,
@@ -699,11 +704,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.1013
+     "value": 0.106
     },
     "margin": {
      "ok": true,
-     "value": 0.2325
+     "value": 0.2433
     },
     "profit": {
      "ok": true,
@@ -711,7 +716,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.3723
+     "value": 0.2932
     }
    },
    "passed_count": 2,
@@ -723,22 +728,22 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.4107
+     "value": 0.4337
     },
     "margin": {
      "ok": true,
-     "value": 0.3374
+     "value": 0.3294
     },
     "profit": {
-     "ok": true,
-     "value": 4
+     "ok": false,
+     "value": null
     },
     "discount": {
      "ok": false,
-     "value": 0.2922
+     "value": -0.094
     }
    },
-   "passed_count": 3,
+   "passed_count": 2,
    "pass": false
   },
   "AMD": {
@@ -747,11 +752,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.102
+     "value": 0.1196
     },
     "margin": {
      "ok": true,
-     "value": 0.1725
+     "value": 0.1782
     },
     "profit": {
      "ok": true,
@@ -759,7 +764,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 2.106
+     "value": 1.1917
     }
    },
    "passed_count": 2,
@@ -771,11 +776,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.1251
+     "value": 0.1356
     },
     "margin": {
      "ok": false,
-     "value": 0.1053
+     "value": 0.0951
     },
     "profit": {
      "ok": true,
@@ -783,7 +788,7 @@
     },
     "discount": {
      "ok": true,
-     "value": -0.3128
+     "value": -0.4285
     }
    },
    "passed_count": 2,
@@ -795,11 +800,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.3391
+     "value": 0.3296
     },
     "margin": {
      "ok": true,
-     "value": 0.4541
+     "value": 0.4549
     },
     "profit": {
      "ok": true,
@@ -807,7 +812,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.7953
+     "value": 0.767
     }
    },
    "passed_count": 3,
@@ -819,11 +824,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.3056
+     "value": 0.2742
     },
     "margin": {
      "ok": false,
-     "value": 0.1369
+     "value": 0.1309
     },
     "profit": {
      "ok": false,
@@ -831,7 +836,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.0314
+     "value": 0.0547
     }
    },
    "passed_count": 1,
@@ -843,11 +848,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.3148
+     "value": 0.3352
     },
     "margin": {
      "ok": true,
-     "value": 0.4539
+     "value": 0.4383
     },
     "profit": {
      "ok": true,
@@ -855,7 +860,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 1.1053
+     "value": 0.8458
     }
    },
    "passed_count": 3,
@@ -867,11 +872,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.0002
+     "value": 0.0319
     },
     "margin": {
      "ok": true,
-     "value": 0.2554
+     "value": 0.2433
     },
     "profit": {
      "ok": false,
@@ -879,7 +884,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.5224
+     "value": 2.2959
     }
    },
    "passed_count": 1,
@@ -891,11 +896,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.1335
+     "value": 0.1135
     },
     "margin": {
-     "ok": false,
-     "value": 0.076
+     "ok": true,
+     "value": 0.1702
     },
     "profit": {
      "ok": true,
@@ -903,10 +908,10 @@
     },
     "discount": {
      "ok": false,
-     "value": 5.0687
+     "value": 3.8766
     }
    },
-   "passed_count": 1,
+   "passed_count": 2,
    "pass": false
   },
   "ASML": {
@@ -919,7 +924,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.4436
+     "value": 0.3855
     },
     "profit": {
      "ok": true,
@@ -927,7 +932,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.6211
+     "value": 0.3061
     }
    },
    "passed_count": 3,
@@ -943,7 +948,7 @@
     },
     "margin": {
      "ok": false,
-     "value": -0.0227
+     "value": -0.006
     },
     "profit": {
      "ok": false,
@@ -951,7 +956,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.6728
+     "value": 0.3379
     }
    },
    "passed_count": 0,
@@ -967,7 +972,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.5431
+     "value": 0.4881
     },
     "profit": {
      "ok": true,
@@ -975,7 +980,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.3258
+     "value": 0.3008
     }
    },
    "passed_count": 3,
@@ -991,7 +996,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.1843
+     "value": 0.1936
     },
     "profit": {
      "ok": true,
@@ -999,7 +1004,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.4537
+     "value": 0.3962
     }
    },
    "passed_count": 3,
@@ -1011,11 +1016,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.2197
+     "value": 0.2257
     },
     "margin": {
      "ok": true,
-     "value": 0.2346
+     "value": 0.258
     },
     "profit": {
      "ok": true,
@@ -1023,7 +1028,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.331
+     "value": 0.3744
     }
    },
    "passed_count": 3,
@@ -1034,12 +1039,12 @@
    "group": "산업재 / 방산",
    "checks": {
     "roe": {
-     "ok": true,
-     "value": 1.7354
+     "ok": false,
+     "value": null
     },
     "margin": {
      "ok": false,
-     "value": 0.0
+     "value": -0.0029
     },
     "profit": {
      "ok": false,
@@ -1047,10 +1052,10 @@
     },
     "discount": {
      "ok": false,
-     "value": 2.6571
+     "value": 0.4541
     }
    },
-   "passed_count": 1,
+   "passed_count": 0,
    "pass": false
   },
   "BAC": {
@@ -1063,7 +1068,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.3126
+     "value": 0.3531
     },
     "profit": {
      "ok": false,
@@ -1071,7 +1076,7 @@
     },
     "discount": {
      "ok": false,
-     "value": -0.1525
+     "value": -0.1969
     }
    },
    "passed_count": 1,
@@ -1086,8 +1091,8 @@
      "value": 0.3961
     },
     "margin": {
-     "ok": true,
-     "value": 0.1849
+     "ok": false,
+     "value": 0.1433
     },
     "profit": {
      "ok": true,
@@ -1095,10 +1100,10 @@
     },
     "discount": {
      "ok": false,
-     "value": 3.4795
+     "value": 3.1008
     }
    },
-   "passed_count": 3,
+   "passed_count": 2,
    "pass": false
   },
   "BESI.AS": {
@@ -1111,7 +1116,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.4576
+     "value": 0.4054
     },
     "profit": {
      "ok": true,
@@ -1119,7 +1124,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.4924
+     "value": 0.4453
     }
    },
    "passed_count": 3,
@@ -1131,22 +1136,22 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.1212
+     "value": 0.1057
     },
     "margin": {
      "ok": true,
-     "value": 0.3256
+     "value": 0.266
     },
     "profit": {
-     "ok": false,
-     "value": null
+     "ok": true,
+     "value": 4
     },
     "discount": {
      "ok": true,
-     "value": -0.8836
+     "value": -0.8722
     }
    },
-   "passed_count": 2,
+   "passed_count": 3,
    "pass": false
   },
   "C": {
@@ -1159,18 +1164,18 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.3411
+     "value": 0.3199
     },
     "profit": {
-     "ok": false,
-     "value": null
+     "ok": true,
+     "value": 4
     },
     "discount": {
-     "ok": false,
-     "value": -0.1939
+     "ok": true,
+     "value": -0.2357
     }
    },
-   "passed_count": 1,
+   "passed_count": 3,
    "pass": false
   },
   "CAT": {
@@ -1179,11 +1184,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.5697
+     "value": 0.5614
     },
     "margin": {
      "ok": true,
-     "value": 0.2218
+     "value": 0.1876
     },
     "profit": {
      "ok": true,
@@ -1191,7 +1196,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.6152
+     "value": 0.242
     }
    },
    "passed_count": 3,
@@ -1207,18 +1212,18 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.4744
+     "value": 0.4782
     },
     "profit": {
-     "ok": false,
-     "value": null
+     "ok": true,
+     "value": 4
     },
     "discount": {
      "ok": false,
-     "value": 0.9338
+     "value": 0.8569
     }
    },
-   "passed_count": 1,
+   "passed_count": 2,
    "pass": false
   },
   "CDNS": {
@@ -1227,11 +1232,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.2323
+     "value": 0.2287
     },
     "margin": {
      "ok": true,
-     "value": 0.2858
+     "value": 0.2994
     },
     "profit": {
      "ok": true,
@@ -1239,7 +1244,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 1.2903
+     "value": 1.0695
     }
    },
    "passed_count": 3,
@@ -1251,11 +1256,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.1506
+     "value": 0.1834
     },
     "margin": {
-     "ok": false,
-     "value": 0.0866
+     "ok": true,
+     "value": 0.1794
     },
     "profit": {
      "ok": true,
@@ -1263,10 +1268,10 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.4879
+     "value": 0.2478
     }
    },
-   "passed_count": 2,
+   "passed_count": 3,
    "pass": false
   },
   "CHTR": {
@@ -1274,24 +1279,24 @@
    "group": "통신 / 미디어",
    "checks": {
     "roe": {
-     "ok": true,
-     "value": 0.272
+     "ok": false,
+     "value": 0.0702
     },
     "margin": {
      "ok": true,
-     "value": 0.235
+     "value": 0.2339
     },
     "profit": {
-     "ok": true,
-     "value": 4
+     "ok": false,
+     "value": 3
     },
     "discount": {
      "ok": true,
-     "value": -0.8484
+     "value": -0.5931
     }
    },
-   "passed_count": 4,
-   "pass": true
+   "passed_count": 2,
+   "pass": false
   },
   "CMCSA": {
    "name": "Comcast Corporation",
@@ -1302,8 +1307,8 @@
      "value": 0.1143
     },
     "margin": {
-     "ok": true,
-     "value": 0.1816
+     "ok": false,
+     "value": 0.1472
     },
     "profit": {
      "ok": true,
@@ -1311,10 +1316,10 @@
     },
     "discount": {
      "ok": true,
-     "value": -0.6183
+     "value": -0.5633
     }
    },
-   "passed_count": 3,
+   "passed_count": 2,
    "pass": false
   },
   "COHR": {
@@ -1323,11 +1328,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.0798
+     "value": 0.0927
     },
     "margin": {
      "ok": false,
-     "value": 0.1183
+     "value": 0.1411
     },
     "profit": {
      "ok": true,
@@ -1335,7 +1340,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.3478
+     "value": 0.2255
     }
    },
    "passed_count": 1,
@@ -1346,12 +1351,12 @@
    "group": "에너지 / 원자재",
    "checks": {
     "roe": {
-     "ok": false,
-     "value": 0.1418
+     "ok": true,
+     "value": 0.1766
     },
     "margin": {
      "ok": true,
-     "value": 0.3151
+     "value": 0.2588
     },
     "profit": {
      "ok": true,
@@ -1359,10 +1364,10 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.5076
+     "value": 0.1866
     }
    },
-   "passed_count": 2,
+   "passed_count": 3,
    "pass": false
   },
   "COST": {
@@ -1375,7 +1380,7 @@
     },
     "margin": {
      "ok": false,
-     "value": 0.0379
+     "value": 0.038
     },
     "profit": {
      "ok": true,
@@ -1383,7 +1388,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 1.4972
+     "value": 1.6829
     }
    },
    "passed_count": 2,
@@ -1399,19 +1404,19 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.2137
+     "value": 0.2152
     },
     "profit": {
      "ok": true,
      "value": 4
     },
     "discount": {
-     "ok": false,
-     "value": -0.1225
+     "ok": true,
+     "value": -0.3093
     }
    },
-   "passed_count": 3,
-   "pass": false
+   "passed_count": 4,
+   "pass": true
   },
   "CRWV": {
    "name": "CoreWeave, Inc.",
@@ -1419,11 +1424,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": -0.436
+     "value": -0.6395
     },
     "margin": {
      "ok": false,
-     "value": -0.019
+     "value": -0.0047
     },
     "profit": {
      "ok": false,
@@ -1443,11 +1448,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.1223
+     "value": 0.1385
     },
     "margin": {
      "ok": true,
-     "value": 0.2187
+     "value": 0.151
     },
     "profit": {
      "ok": true,
@@ -1455,7 +1460,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.6104
+     "value": 0.2395
     }
    },
    "passed_count": 2,
@@ -1467,11 +1472,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.0828
+     "value": 0.0882
     },
     "margin": {
      "ok": true,
-     "value": 0.2922
+     "value": 0.3123
     },
     "profit": {
      "ok": true,
@@ -1479,7 +1484,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.3223
+     "value": 0.3404
     }
    },
    "passed_count": 2,
@@ -1491,11 +1496,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.1824
+     "value": 0.1789
     },
     "margin": {
      "ok": false,
-     "value": 0.1337
+     "value": 0.1383
     },
     "profit": {
      "ok": true,
@@ -1503,7 +1508,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.8837
+     "value": 0.9511
     }
    },
    "passed_count": 2,
@@ -1515,11 +1520,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.0801
+     "value": 0.0913
     },
     "margin": {
      "ok": true,
-     "value": 0.193
+     "value": 0.1657
     },
     "profit": {
      "ok": true,
@@ -1527,7 +1532,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.0701
+     "value": 0.0826
     }
    },
    "passed_count": 2,
@@ -1539,11 +1544,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.0291
+     "value": 0.0334
     },
     "margin": {
      "ok": true,
-     "value": 0.2588
+     "value": 0.1885
     },
     "profit": {
      "ok": false,
@@ -1551,7 +1556,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 2.9894
+     "value": 2.4318
     }
    },
    "passed_count": 1,
@@ -1563,11 +1568,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.0986
+     "value": 0.101
     },
     "margin": {
      "ok": true,
-     "value": 0.275
+     "value": 0.2777
     },
     "profit": {
      "ok": true,
@@ -1575,7 +1580,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.1777
+     "value": 0.2175
     }
    },
    "passed_count": 2,
@@ -1611,11 +1616,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.0896
+     "value": 0.091
     },
     "margin": {
      "ok": true,
-     "value": 0.1654
+     "value": 0.2199
     },
     "profit": {
      "ok": true,
@@ -1623,7 +1628,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.1819
+     "value": 0.2036
     }
    },
    "passed_count": 2,
@@ -1635,11 +1640,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.1074
+     "value": 0.1145
     },
     "margin": {
      "ok": true,
-     "value": 0.2702
+     "value": 0.2454
     },
     "profit": {
      "ok": true,
@@ -1647,7 +1652,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 2.5179
+     "value": 2.3209
     }
    },
    "passed_count": 2,
@@ -1659,11 +1664,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.1968
+     "value": 0.1955
     },
     "margin": {
      "ok": true,
-     "value": 0.1656
+     "value": 0.1772
     },
     "profit": {
      "ok": true,
@@ -1671,7 +1676,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.8405
+     "value": 0.58
     }
    },
    "passed_count": 3,
@@ -1683,11 +1688,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.0971
+     "value": 0.0906
     },
     "margin": {
      "ok": true,
-     "value": 0.1659
+     "value": 0.198
     },
     "profit": {
      "ok": true,
@@ -1695,7 +1700,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.0152
+     "value": 0.0841
     }
    },
    "passed_count": 2,
@@ -1707,11 +1712,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": -0.1825
+     "value": -0.1843
     },
     "margin": {
      "ok": false,
-     "value": 0.0188
+     "value": 0.0093
     },
     "profit": {
      "ok": false,
@@ -1719,7 +1724,7 @@
     },
     "discount": {
      "ok": true,
-     "value": -0.696
+     "value": -0.6701
     }
    },
    "passed_count": 1,
@@ -1730,12 +1735,12 @@
    "group": "에너지 / 원자재",
    "checks": {
     "roe": {
-     "ok": false,
-     "value": 0.1475
+     "ok": true,
+     "value": 0.1572
     },
     "margin": {
      "ok": true,
-     "value": 0.334
+     "value": 0.286
     },
     "profit": {
      "ok": true,
@@ -1743,10 +1748,10 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.652
+     "value": 0.1728
     }
    },
-   "passed_count": 2,
+   "passed_count": 3,
    "pass": false
   },
   "FDX": {
@@ -1759,18 +1764,18 @@
     },
     "margin": {
      "ok": false,
-     "value": 0.1113
+     "value": 0.0789
     },
     "profit": {
-     "ok": true,
-     "value": 4
+     "ok": false,
+     "value": null
     },
     "discount": {
      "ok": false,
-     "value": -0.1104
+     "value": -0.0806
     }
    },
-   "passed_count": 1,
+   "passed_count": 0,
    "pass": false
   },
   "GE": {
@@ -1783,7 +1788,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.1849
+     "value": 0.1968
     },
     "profit": {
      "ok": true,
@@ -1791,7 +1796,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.9774
+     "value": 1.2333
     }
    },
    "passed_count": 3,
@@ -1803,11 +1808,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.8258
+     "value": 0.9304
     },
     "margin": {
      "ok": false,
-     "value": 0.0747
+     "value": 0.0822
     },
     "profit": {
      "ok": true,
@@ -1815,7 +1820,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.6549
+     "value": 0.4035
     }
    },
    "passed_count": 2,
@@ -1831,7 +1836,7 @@
     },
     "margin": {
      "ok": false,
-     "value": 0.0733
+     "value": 0.0683
     },
     "profit": {
      "ok": false,
@@ -1839,7 +1844,7 @@
     },
     "discount": {
      "ok": true,
-     "value": -0.5309
+     "value": -0.482
     }
    },
    "passed_count": 1,
@@ -1851,11 +1856,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.4868
+     "value": 0.4429
     },
     "margin": {
      "ok": true,
-     "value": 0.3403
+     "value": 0.3332
     },
     "profit": {
      "ok": true,
@@ -1863,7 +1868,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.0406
+     "value": -0.0159
     }
    },
    "passed_count": 3,
@@ -1875,22 +1880,22 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.1775
+     "value": 0.1771
     },
     "margin": {
      "ok": true,
-     "value": 0.3824
+     "value": 0.395
     },
     "profit": {
-     "ok": false,
-     "value": null
+     "ok": true,
+     "value": 4
     },
     "discount": {
      "ok": false,
-     "value": -0.0119
+     "value": -0.0834
     }
    },
-   "passed_count": 2,
+   "passed_count": 3,
    "pass": false
   },
   "HD": {
@@ -1899,11 +1904,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 1.043
+     "value": 0.948
     },
     "margin": {
      "ok": false,
-     "value": 0.1286
+     "value": 0.1192
     },
     "profit": {
      "ok": true,
@@ -1911,7 +1916,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.1006
+     "value": 0.2254
     }
    },
    "passed_count": 2,
@@ -1923,11 +1928,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": -0.0076
+     "value": -0.0115
     },
     "margin": {
      "ok": false,
-     "value": 0.0876
+     "value": -0.0067
     },
     "profit": {
      "ok": false,
@@ -1951,7 +1956,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.1692
+     "value": 0.2026
     },
     "profit": {
      "ok": false,
@@ -1959,7 +1964,7 @@
     },
     "discount": {
      "ok": true,
-     "value": -0.2335
+     "value": -0.2163
     }
    },
    "passed_count": 3,
@@ -1971,11 +1976,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.0749
+     "value": 0.0362
     },
     "margin": {
      "ok": false,
-     "value": 0.0025
+     "value": -0.009
     },
     "profit": {
      "ok": true,
@@ -1983,7 +1988,7 @@
     },
     "discount": {
      "ok": false,
-     "value": -0.0016
+     "value": 0.2611
     }
    },
    "passed_count": 1,
@@ -1999,7 +2004,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.1697
+     "value": 0.1838
     },
     "profit": {
      "ok": true,
@@ -2007,7 +2012,7 @@
     },
     "discount": {
      "ok": false,
-     "value": -0.0604
+     "value": -0.1071
     }
    },
    "passed_count": 3,
@@ -2019,11 +2024,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": -0.1071
+     "value": -0.0962
     },
     "margin": {
      "ok": false,
-     "value": 0.1219
+     "value": 0.1032
     },
     "profit": {
      "ok": false,
@@ -2031,7 +2036,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.9399
+     "value": 0.5048
     }
    },
    "passed_count": 0,
@@ -2047,7 +2052,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.2574
+     "value": 0.2659
     },
     "profit": {
      "ok": true,
@@ -2055,7 +2060,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 1.057
+     "value": 1.0906
     }
    },
    "passed_count": 3,
@@ -2071,18 +2076,18 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.4258
+     "value": 0.4479
     },
     "profit": {
-     "ok": false,
-     "value": null
+     "ok": true,
+     "value": 4
     },
     "discount": {
      "ok": false,
-     "value": 0.072
+     "value": 0.0199
     }
    },
-   "passed_count": 2,
+   "passed_count": 3,
    "pass": false
   },
   "KLAC": {
@@ -2091,11 +2096,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.875
+     "value": 0.9138
     },
     "margin": {
      "ok": true,
-     "value": 0.4249
+     "value": 0.4264
     },
     "profit": {
      "ok": true,
@@ -2103,7 +2108,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.5149
+     "value": 0.2628
     }
    },
    "passed_count": 3,
@@ -2115,11 +2120,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.4205
+     "value": 0.4059
     },
     "margin": {
      "ok": true,
-     "value": 0.3487
+     "value": 0.3217
     },
     "profit": {
      "ok": true,
@@ -2127,7 +2132,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.5183
+     "value": 0.5595
     }
    },
    "passed_count": 3,
@@ -2139,22 +2144,22 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.0115
+     "value": 0.0081
     },
     "margin": {
      "ok": false,
-     "value": -0.0017
+     "value": 0.0079
     },
     "profit": {
-     "ok": true,
-     "value": 4
+     "ok": false,
+     "value": 3
     },
     "discount": {
      "ok": false,
-     "value": 3.3854
+     "value": 2.6353
     }
    },
-   "passed_count": 1,
+   "passed_count": 0,
    "pass": false
   },
   "LIN": {
@@ -2163,11 +2168,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.184
+     "value": 0.1772
     },
     "margin": {
      "ok": true,
-     "value": 0.2812
+     "value": 0.2757
     },
     "profit": {
      "ok": true,
@@ -2175,7 +2180,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 1.1208
+     "value": 1.2201
     }
    },
    "passed_count": 3,
@@ -2187,11 +2192,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 1.0229
+     "value": 0.8602
     },
     "margin": {
      "ok": true,
-     "value": 0.5422
+     "value": 0.5125
     },
     "profit": {
      "ok": true,
@@ -2199,7 +2204,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 1.4216
+     "value": 1.4994
     }
    },
    "passed_count": 3,
@@ -2215,7 +2220,7 @@
     },
     "margin": {
      "ok": false,
-     "value": 0.114
+     "value": 0.1083
     },
     "profit": {
      "ok": true,
@@ -2223,7 +2228,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.2901
+     "value": 0.2509
     }
    },
    "passed_count": 2,
@@ -2239,7 +2244,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.3995
+     "value": 0.3695
     },
     "profit": {
      "ok": true,
@@ -2247,7 +2252,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.3166
+     "value": 0.0816
     }
    },
    "passed_count": 3,
@@ -2259,11 +2264,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 2.412
+     "value": 2.3137
     },
     "margin": {
      "ok": true,
-     "value": 0.6111
+     "value": 0.6007
     },
     "profit": {
      "ok": true,
@@ -2271,7 +2276,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 1.7827
+     "value": 1.9025
     }
    },
    "passed_count": 3,
@@ -2283,11 +2288,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": -0.4007
+     "value": -0.4
     },
     "margin": {
      "ok": false,
-     "value": -0.0591
+     "value": -0.1796
     },
     "profit": {
      "ok": false,
@@ -2295,7 +2300,7 @@
     },
     "discount": {
      "ok": true,
-     "value": -0.3796
+     "value": -0.5725
     }
    },
    "passed_count": 1,
@@ -2311,7 +2316,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.4648
+     "value": 0.4608
     },
     "profit": {
      "ok": true,
@@ -2319,7 +2324,7 @@
     },
     "discount": {
      "ok": false,
-     "value": -0.1535
+     "value": -0.0697
     }
    },
    "passed_count": 2,
@@ -2335,7 +2340,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.3541
+     "value": 0.3778
     },
     "profit": {
      "ok": true,
@@ -2343,7 +2348,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.2271
+     "value": 0.1767
     }
    },
    "passed_count": 3,
@@ -2359,7 +2364,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.6171
+     "value": 0.6124
     },
     "profit": {
      "ok": true,
@@ -2367,7 +2372,7 @@
     },
     "discount": {
      "ok": true,
-     "value": -0.2997
+     "value": -0.2877
     }
    },
    "passed_count": 3,
@@ -2379,11 +2384,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": -0.0358
+     "value": -0.0167
     },
     "margin": {
      "ok": false,
-     "value": -0.1472
+     "value": -0.1272
     },
     "profit": {
      "ok": false,
@@ -2391,7 +2396,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 2.4968
+     "value": 7.3837
     }
    },
    "passed_count": 0,
@@ -2403,11 +2408,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.2198
+     "value": 0.2447
     },
     "margin": {
      "ok": true,
-     "value": 0.3099
+     "value": 0.295
     },
     "profit": {
      "ok": true,
@@ -2415,7 +2420,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 1.3468
+     "value": 1.1979
     }
    },
    "passed_count": 3,
@@ -2427,11 +2432,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.0696
+     "value": 0.0506
     },
     "margin": {
-     "ok": false,
-     "value": -0.0024
+     "ok": true,
+     "value": 0.3516
     },
     "profit": {
      "ok": false,
@@ -2439,10 +2444,10 @@
     },
     "discount": {
      "ok": false,
-     "value": 1.3685
+     "value": 1.54
     }
    },
-   "passed_count": 0,
+   "passed_count": 1,
    "pass": false
   },
   "MRVL": {
@@ -2455,7 +2460,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.1668
+     "value": 0.1681
     },
     "profit": {
      "ok": true,
@@ -2463,7 +2468,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 1.3779
+     "value": 0.4645
     }
    },
    "passed_count": 3,
@@ -2474,23 +2479,23 @@
    "group": "금융",
    "checks": {
     "roe": {
-     "ok": false,
-     "value": null
+     "ok": true,
+     "value": 0.1804
     },
     "margin": {
      "ok": true,
-     "value": 0.3989
+     "value": 0.402
     },
     "profit": {
-     "ok": false,
-     "value": null
+     "ok": true,
+     "value": 4
     },
     "discount": {
      "ok": false,
-     "value": 0.1175
+     "value": 0.0415
     }
    },
-   "passed_count": 1,
+   "passed_count": 3,
    "pass": false
   },
   "MSFT": {
@@ -2499,11 +2504,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.3404
+     "value": 0.3422
     },
     "margin": {
      "ok": true,
-     "value": 0.4511
+     "value": 0.471
     },
     "profit": {
      "ok": true,
@@ -2511,7 +2516,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.2078
+     "value": 0.0564
     }
    },
    "passed_count": 3,
@@ -2527,7 +2532,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.8068
+     "value": 0.7459
     },
     "profit": {
      "ok": true,
@@ -2535,7 +2540,7 @@
     },
     "discount": {
      "ok": true,
-     "value": -0.6357
+     "value": -0.7303
     }
    },
    "passed_count": 4,
@@ -2547,11 +2552,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.006
+     "value": 0.0146
     },
     "margin": {
      "ok": false,
-     "value": -0.0022
+     "value": -0.1867
     },
     "profit": {
      "ok": false,
@@ -2559,7 +2564,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 3.6751
+     "value": null
     }
    },
    "passed_count": 0,
@@ -2575,7 +2580,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.33
+     "value": 0.3003
     },
     "profit": {
      "ok": true,
@@ -2583,7 +2588,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.0784
+     "value": 0.1155
     }
    },
    "passed_count": 2,
@@ -2599,7 +2604,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.4999
+     "value": 0.5556
     },
     "profit": {
      "ok": true,
@@ -2607,7 +2612,7 @@
     },
     "discount": {
      "ok": false,
-     "value": -0.1401
+     "value": -0.1687
     }
    },
    "passed_count": 3,
@@ -2623,7 +2628,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.3463
+     "value": 0.313
     },
     "profit": {
      "ok": true,
@@ -2631,7 +2636,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.0896
+     "value": 0.035
     }
    },
    "passed_count": 3,
@@ -2647,7 +2652,7 @@
     },
     "margin": {
      "ok": false,
-     "value": -0.0108
+     "value": -0.0334
     },
     "profit": {
      "ok": false,
@@ -2655,7 +2660,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.3333
+     "value": 0.4596
     }
    },
    "passed_count": 0,
@@ -2671,7 +2676,7 @@
     },
     "margin": {
      "ok": false,
-     "value": 0.0792
+     "value": 0.0903
     },
     "profit": {
      "ok": true,
@@ -2679,7 +2684,7 @@
     },
     "discount": {
      "ok": false,
-     "value": -0.05
+     "value": -0.0605
     }
    },
    "passed_count": 2,
@@ -2695,7 +2700,7 @@
     },
     "margin": {
      "ok": false,
-     "value": 0.1291
+     "value": 0.1328
     },
     "profit": {
      "ok": true,
@@ -2703,7 +2708,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.0541
+     "value": 0.0525
     }
    },
    "passed_count": 2,
@@ -2715,19 +2720,19 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 1.1721
+     "value": 1.1736
     },
     "margin": {
      "ok": true,
-     "value": 0.6624
+     "value": 0.6608
     },
     "profit": {
-     "ok": true,
-     "value": 4
+     "ok": false,
+     "value": null
     },
     "discount": {
-     "ok": false,
-     "value": -0.0346
+     "ok": true,
+     "value": -0.3912
     }
    },
    "passed_count": 3,
@@ -2739,11 +2744,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.5981
+     "value": 0.5838
     },
     "margin": {
      "ok": true,
-     "value": 0.4254
+     "value": 0.5078
     },
     "profit": {
      "ok": true,
@@ -2751,7 +2756,7 @@
     },
     "discount": {
      "ok": true,
-     "value": -0.3381
+     "value": -0.2863
     }
    },
    "passed_count": 4,
@@ -2763,11 +2768,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.0323
+     "value": 0.0348
     },
     "margin": {
      "ok": true,
-     "value": 0.4697
+     "value": 0.4678
     },
     "profit": {
      "ok": true,
@@ -2775,7 +2780,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 1.1052
+     "value": 1.1306
     }
    },
    "passed_count": 2,
@@ -2787,11 +2792,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": -0.077
+     "value": -0.0679
     },
     "margin": {
      "ok": false,
-     "value": -60.4876
+     "value": -85.8707
     },
     "profit": {
      "ok": false,
@@ -2815,7 +2820,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.3563
+     "value": 0.3427
     },
     "profit": {
      "ok": true,
@@ -2823,7 +2828,7 @@
     },
     "discount": {
      "ok": true,
-     "value": -0.2649
+     "value": -0.3729
     }
    },
    "passed_count": 4,
@@ -2835,11 +2840,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.1063
+     "value": 0.1318
     },
     "margin": {
      "ok": true,
-     "value": 0.4544
+     "value": 0.2931
     },
     "profit": {
      "ok": true,
@@ -2847,7 +2852,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.3347
+     "value": -0.019
     }
    },
    "passed_count": 2,
@@ -2863,7 +2868,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.1688
+     "value": 0.1605
     },
     "profit": {
      "ok": true,
@@ -2871,7 +2876,7 @@
     },
     "discount": {
      "ok": false,
-     "value": -0.0612
+     "value": -0.0203
     }
    },
    "passed_count": 3,
@@ -2883,11 +2888,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.0501
+     "value": 0.0447
     },
     "margin": {
      "ok": true,
-     "value": 0.2788
+     "value": 0.2907
     },
     "profit": {
      "ok": false,
@@ -2895,7 +2900,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.2482
+     "value": 0.2106
     }
    },
    "passed_count": 1,
@@ -2911,7 +2916,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.2706
+     "value": 0.2488
     },
     "profit": {
      "ok": true,
@@ -2919,7 +2924,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.2809
+     "value": 0.3852
     }
    },
    "passed_count": 3,
@@ -2935,18 +2940,18 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.4295
+     "value": 0.415
     },
     "profit": {
-     "ok": false,
-     "value": null
+     "ok": true,
+     "value": 4
     },
     "discount": {
      "ok": false,
-     "value": 0.7741
+     "value": 0.7201
     }
    },
-   "passed_count": 1,
+   "passed_count": 2,
    "pass": false
   },
   "PLTR": {
@@ -2955,11 +2960,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.381
+     "value": 0.4091
     },
     "margin": {
      "ok": true,
-     "value": 0.4712
+     "value": 0.4564
     },
     "profit": {
      "ok": true,
@@ -2967,7 +2972,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 4.868
+     "value": 3.1933
     }
    },
    "passed_count": 3,
@@ -2979,11 +2984,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.2193
+     "value": 0.156
     },
     "margin": {
      "ok": true,
-     "value": 0.457
+     "value": 0.4437
     },
     "profit": {
      "ok": true,
@@ -2991,7 +2996,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.9477
+     "value": 1.2311
     }
    },
    "passed_count": 3,
@@ -3003,11 +3008,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.1534
+     "value": 0.1802
     },
     "margin": {
      "ok": false,
-     "value": 0.0722
+     "value": 0.0707
     },
     "profit": {
      "ok": true,
@@ -3015,7 +3020,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 1.6994
+     "value": 1.4038
     }
    },
    "passed_count": 2,
@@ -3027,23 +3032,23 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.3375
+     "value": 0.5281
     },
     "margin": {
      "ok": true,
-     "value": 0.1853
+     "value": 0.2085
     },
     "profit": {
-     "ok": false,
-     "value": 3
+     "ok": true,
+     "value": 4
     },
     "discount": {
-     "ok": false,
-     "value": -0.1087
+     "ok": true,
+     "value": -0.3819
     }
    },
-   "passed_count": 2,
-   "pass": false
+   "passed_count": 4,
+   "pass": true
   },
   "RIVN": {
    "name": "Rivian Automotive, Inc.",
@@ -3051,11 +3056,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": -0.5752
+     "value": -0.5488
     },
     "margin": {
      "ok": false,
-     "value": -0.5042
+     "value": -0.5295
     },
     "profit": {
      "ok": false,
@@ -3078,8 +3083,8 @@
      "value": 0.1285
     },
     "margin": {
-     "ok": true,
-     "value": 0.1554
+     "ok": false,
+     "value": 0.1311
     },
     "profit": {
      "ok": true,
@@ -3087,10 +3092,10 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.6361
+     "value": 0.6637
     }
    },
-   "passed_count": 2,
+   "passed_count": 1,
    "pass": false
   },
   "SBUX": {
@@ -3103,7 +3108,7 @@
     },
     "margin": {
      "ok": false,
-     "value": 0.1292
+     "value": 0.1095
     },
     "profit": {
      "ok": true,
@@ -3111,7 +3116,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 1.029
+     "value": 0.7403
     }
    },
    "passed_count": 1,
@@ -3122,24 +3127,24 @@
    "group": "에너지 / 원자재",
    "checks": {
     "roe": {
-     "ok": false,
-     "value": 0.1434
+     "ok": true,
+     "value": 0.1743
     },
     "margin": {
      "ok": true,
-     "value": 0.1669
+     "value": 0.1525
     },
     "profit": {
      "ok": true,
      "value": 4
     },
     "discount": {
-     "ok": false,
-     "value": -0.0565
+     "ok": true,
+     "value": -0.2793
     }
    },
-   "passed_count": 2,
-   "pass": false
+   "passed_count": 4,
+   "pass": true
   },
   "SLB": {
    "name": "Schlumberger Limited",
@@ -3151,7 +3156,7 @@
     },
     "margin": {
      "ok": false,
-     "value": 0.1205
+     "value": 0.1381
     },
     "profit": {
      "ok": true,
@@ -3159,7 +3164,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.8176
+     "value": 0.7501
     }
    },
    "passed_count": 1,
@@ -3175,7 +3180,7 @@
     },
     "margin": {
      "ok": false,
-     "value": 0.1452
+     "value": 0.1103
     },
     "profit": {
      "ok": true,
@@ -3183,7 +3188,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.9612
+     "value": 0.819
     }
    },
    "passed_count": 1,
@@ -3195,11 +3200,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.1148
+     "value": 0.119
     },
     "margin": {
      "ok": true,
-     "value": 0.2961
+     "value": 0.2738
     },
     "profit": {
      "ok": true,
@@ -3207,7 +3212,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.3874
+     "value": 0.3645
     }
    },
    "passed_count": 2,
@@ -3219,11 +3224,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 1.2051
+     "value": 1.252
     },
     "margin": {
      "ok": true,
-     "value": 0.4602
+     "value": 0.4587
     },
     "profit": {
      "ok": true,
@@ -3231,7 +3236,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.229
+     "value": 0.3683
     }
    },
    "passed_count": 3,
@@ -3247,7 +3252,7 @@
     },
     "margin": {
      "ok": false,
-     "value": 0.1352
+     "value": 0.1458
     },
     "profit": {
      "ok": true,
@@ -3255,7 +3260,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 1.0472
+     "value": 1.2311
     }
    },
    "passed_count": 2,
@@ -3267,11 +3272,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.0668
+     "value": 0.0873
     },
     "margin": {
      "ok": true,
-     "value": 0.2833
+     "value": 0.2638
     },
     "profit": {
      "ok": true,
@@ -3279,7 +3284,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.2968
+     "value": 0.0267
     }
    },
    "passed_count": 2,
@@ -3291,11 +3296,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": -0.2869
+     "value": -0.2648
     },
     "margin": {
      "ok": false,
-     "value": 0.0224
+     "value": -0.0077
     },
     "profit": {
      "ok": false,
@@ -3303,7 +3308,7 @@
     },
     "discount": {
      "ok": true,
-     "value": -0.8273
+     "value": -0.8462
     }
    },
    "passed_count": 1,
@@ -3319,7 +3324,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.2465
+     "value": 0.2259
     },
     "profit": {
      "ok": true,
@@ -3327,7 +3332,7 @@
     },
     "discount": {
      "ok": true,
-     "value": -0.4318
+     "value": -0.381
     }
    },
    "passed_count": 3,
@@ -3339,22 +3344,22 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.3646
+     "value": 0.4272
     },
     "margin": {
      "ok": true,
-     "value": 0.3316
+     "value": 0.3251
     },
     "profit": {
-     "ok": true,
-     "value": 4
+     "ok": false,
+     "value": null
     },
     "discount": {
      "ok": false,
-     "value": 0.6773
+     "value": 0.0971
     }
    },
-   "passed_count": 3,
+   "passed_count": 2,
    "pass": false
   },
   "TM": {
@@ -3363,11 +3368,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.124
+     "value": 0.1158
     },
     "margin": {
      "ok": false,
-     "value": 0.0786
+     "value": 0.0746
     },
     "profit": {
      "ok": true,
@@ -3375,7 +3380,7 @@
     },
     "discount": {
      "ok": true,
-     "value": -0.4971
+     "value": -0.4459
     }
    },
    "passed_count": 2,
@@ -3391,7 +3396,7 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.2019
+     "value": 0.1906
     },
     "profit": {
      "ok": true,
@@ -3399,7 +3404,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.9229
+     "value": 0.9419
     }
    },
    "passed_count": 2,
@@ -3411,23 +3416,23 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.1799
+     "value": 0.1935
     },
     "margin": {
      "ok": true,
-     "value": 0.2522
+     "value": 0.2273
     },
     "profit": {
      "ok": true,
      "value": 4
     },
     "discount": {
-     "ok": true,
-     "value": -0.2313
+     "ok": false,
+     "value": -0.1487
     }
    },
-   "passed_count": 4,
-   "pass": true
+   "passed_count": 3,
+   "pass": false
   },
   "TOELY": {
    "name": "Tokyo Electron Limited",
@@ -3446,12 +3451,12 @@
      "value": 4
     },
     "discount": {
-     "ok": true,
-     "value": -0.534
+     "ok": false,
+     "value": 0.8822
     }
    },
-   "passed_count": 4,
-   "pass": true
+   "passed_count": 3,
+   "pass": false
   },
   "TSLA": {
    "name": "Tesla Inc.",
@@ -3463,7 +3468,7 @@
     },
     "margin": {
      "ok": false,
-     "value": 0.0256
+     "value": 0.034
     },
     "profit": {
      "ok": true,
@@ -3471,7 +3476,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 12.7519
+     "value": 13.4504
     }
    },
    "passed_count": 1,
@@ -3483,11 +3488,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.4185
+     "value": 0.4186
     },
     "margin": {
      "ok": true,
-     "value": 0.5866
+     "value": 0.5796
     },
     "profit": {
      "ok": true,
@@ -3495,7 +3500,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.1294
+     "value": -0.0539
     }
    },
    "passed_count": 3,
@@ -3507,11 +3512,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": -0.0904
+     "value": -0.0677
     },
     "margin": {
      "ok": false,
-     "value": 0.0051
+     "value": -0.0175
     },
     "profit": {
      "ok": false,
@@ -3519,7 +3524,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.1484
+     "value": 0.3853
     }
    },
    "passed_count": 0,
@@ -3535,7 +3540,7 @@
     },
     "margin": {
      "ok": false,
-     "value": 0.0582
+     "value": 0.0585
     },
     "profit": {
      "ok": true,
@@ -3543,7 +3548,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.4123
+     "value": 0.1291
     }
    },
    "passed_count": 2,
@@ -3555,11 +3560,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.296
+     "value": 0.2864
     },
     "margin": {
      "ok": false,
-     "value": 0.0905
+     "value": 0.0912
     },
     "profit": {
      "ok": true,
@@ -3567,7 +3572,7 @@
     },
     "discount": {
      "ok": false,
-     "value": -0.0368
+     "value": 0.1047
     }
    },
    "passed_count": 2,
@@ -3579,11 +3584,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.6119
+     "value": 0.6351
     },
     "margin": {
      "ok": true,
-     "value": 0.6613
+     "value": 0.6631
     },
     "profit": {
      "ok": true,
@@ -3591,7 +3596,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 1.6832
+     "value": 1.6381
     }
    },
    "passed_count": 3,
@@ -3603,11 +3608,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.0985
+     "value": 0.0828
     },
     "margin": {
      "ok": true,
-     "value": 0.7018
+     "value": 0.7735
     },
     "profit": {
      "ok": true,
@@ -3615,7 +3620,7 @@
     },
     "discount": {
      "ok": true,
-     "value": -0.473
+     "value": -0.3981
     }
    },
    "passed_count": 3,
@@ -3627,11 +3632,11 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.4394
+     "value": 0.4657
     },
     "margin": {
      "ok": true,
-     "value": 0.2036
+     "value": 0.2111
     },
     "profit": {
      "ok": true,
@@ -3639,7 +3644,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 1.041
+     "value": 0.674
     }
    },
    "passed_count": 3,
@@ -3651,31 +3656,7 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.4296
-    },
-    "margin": {
-     "ok": false,
-     "value": 0.1377
-    },
-    "profit": {
-     "ok": true,
-     "value": 4
-    },
-    "discount": {
-     "ok": false,
-     "value": 0.4142
-    }
-   },
-   "passed_count": 2,
-   "pass": false
-  },
-  "VZ": {
-   "name": "Verizon Communications",
-   "group": "통신 / 미디어",
-   "checks": {
-    "roe": {
-     "ok": true,
-     "value": 0.1584
+     "value": 0.4633
     },
     "margin": {
      "ok": true,
@@ -3686,8 +3667,32 @@
      "value": 4
     },
     "discount": {
+     "ok": false,
+     "value": 0.1276
+    }
+   },
+   "passed_count": 3,
+   "pass": false
+  },
+  "VZ": {
+   "name": "Verizon Communications",
+   "group": "통신 / 미디어",
+   "checks": {
+    "roe": {
      "ok": true,
-     "value": -0.4161
+     "value": 0.1579
+    },
+    "margin": {
+     "ok": true,
+     "value": 0.2336
+    },
+    "profit": {
+     "ok": true,
+     "value": 4
+    },
+    "discount": {
+     "ok": true,
+     "value": -0.3763
     }
    },
    "passed_count": 4,
@@ -3699,11 +3704,11 @@
    "checks": {
     "roe": {
      "ok": false,
-     "value": 0.0384
+     "value": 0.0392
     },
     "margin": {
-     "ok": true,
-     "value": 0.1656
+     "ok": false,
+     "value": 0.0718
     },
     "profit": {
      "ok": false,
@@ -3711,10 +3716,10 @@
     },
     "discount": {
      "ok": false,
-     "value": 4.0985
+     "value": 4.177
     }
    },
-   "passed_count": 1,
+   "passed_count": 0,
    "pass": false
   },
   "WFC": {
@@ -3727,18 +3732,18 @@
     },
     "margin": {
      "ok": true,
-     "value": 0.3406
+     "value": 0.3291
     },
     "profit": {
-     "ok": false,
-     "value": null
+     "ok": true,
+     "value": 4
     },
     "discount": {
      "ok": false,
-     "value": -0.1398
+     "value": -0.1676
     }
    },
-   "passed_count": 1,
+   "passed_count": 2,
    "pass": false
   },
   "WMT": {
@@ -3747,22 +3752,22 @@
    "checks": {
     "roe": {
      "ok": true,
-     "value": 0.2231
+     "value": 0.2055
     },
     "margin": {
      "ok": false,
-     "value": 0.0345
+     "value": 0.0445
     },
     "profit": {
-     "ok": true,
-     "value": 4
+     "ok": false,
+     "value": null
     },
     "discount": {
      "ok": false,
-     "value": 1.2591
+     "value": 1.438
     }
    },
-   "passed_count": 2,
+   "passed_count": 1,
    "pass": false
   },
   "XOM": {
@@ -3770,12 +3775,12 @@
    "group": "에너지 / 원자재",
    "checks": {
     "roe": {
-     "ok": false,
-     "value": 0.1258
+     "ok": true,
+     "value": 0.1553
     },
     "margin": {
-     "ok": true,
-     "value": 0.1586
+     "ok": false,
+     "value": 0.1288
     },
     "profit": {
      "ok": true,
@@ -3783,7 +3788,7 @@
     },
     "discount": {
      "ok": false,
-     "value": 0.6931
+     "value": 0.2989
     }
    },
    "passed_count": 2,
