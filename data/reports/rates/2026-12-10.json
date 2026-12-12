@@ -1,0 +1,260 @@
+{
+  "decision_date": "2026-12-09",
+  "headline": "연준 0.25%p 인상(4.00–4.25%), 내년 추가 인상 시사에 위험자산 약세",
+  "summary": "연준은 12월 9일 FOMC에서 기준금리 목표범위를 3.75–4.00%에서 4.00–4.25%로 0.25%p 올렸고, 결정은 12대 0 만장일치였다. 성명은 물가가 여전히 높다며 이번 조치가 2% 목표로의 적시 복귀를 돕는다고 밝혔고, 점도표에서는 위원 다수가 2027년 2~3차례 추가 인상을 예상했다. FRED 스냅샷(2026-12-12 13:36 UTC 조회, 결정 전 기준일 2026-12-08)으로 보면 결정 후 미 국채 2년·10년 금리는 오히려 내려갔고 10년-2년 금리차와 10년 기대인플레이션도 축소돼, 시장은 긴축이 물가를 누를 것이라는 쪽에 무게를 둔 모습이다. 반면 다음 날 S&P 500이 급락하고 VIX와 하이일드 스프레드가 뛰는 등 위험자산은 약세였다. 달러 광의 지수와 원/달러 환율은 FRED 데이터가 12월 4일에서 멈춰 결정 이후 반응을 아직 확인할 수 없다.",
+  "decision": {
+    "previous_range": "3.75–4.00%",
+    "new_range": "4.00–4.25%",
+    "change_bp": 25,
+    "vote": "12대 0 만장일치"
+  },
+  "verdict": {
+    "stance": "hawkish",
+    "conclusion": "연준 긴축 지속, 2027년 추가 인상 경로가 더 강해짐",
+    "confidence": 0.75,
+    "key_metrics": [
+      {
+        "label": "미 국채 2년",
+        "value": 4.78,
+        "unit": "%",
+        "change": -0.05
+      },
+      {
+        "label": "미 국채 10년",
+        "value": 4.93,
+        "unit": "%",
+        "change": -0.08
+      },
+      {
+        "label": "S&P 500",
+        "value": 7066.17,
+        "unit": "index",
+        "change": -190.91
+      },
+      {
+        "label": "VIX",
+        "value": 26.23,
+        "unit": "index",
+        "change": 4.4
+      },
+      {
+        "label": "미 하이일드 스프레드",
+        "value": 3.76,
+        "unit": "%",
+        "change": 0.16
+      }
+    ],
+    "vs_previous": {
+      "stance_changed": false,
+      "delta": "매파 판단은 그대로지만, 9월 점도표의 '내년 동결 또는 1회 인상'에서 이번에는 '2~3회 인상' 쪽으로 다수가 이동해 긴축 경로가 더 길어졌다."
+    }
+  },
+  "sections": [
+    {
+      "title": "결정과 연준의 설명",
+      "body": "FOMC는 12월 9일 기준금리 목표범위를 0.25%p 올린 4.00–4.25%로 결정했다(12대 0). 9월에 이은 이번 긴축 국면의 두 번째 인상이다. 성명은 경제활동이 강한 속도로 확장하고 있고 내수가 견조하며 생산성과 설비투자도 강하다고 평가했고, 고용 증가는 노동력 증가와 보조를 맞추고 실업률은 큰 변화가 없다고 적었다. 물가에 대해서는 \"Inflation remains elevated\"라고 짚고, 이번 조치가 2% 목표로의 적시 복귀를 돕는다고 밝혔다. 워시 의장은 기자회견에서 강하고 완전고용에 가까운 경제에서 인플레이션을 낮추려는 조치라고 설명했다. 트럼프 대통령의 금리 인하 요구 속에서 내려진 결정이라는 점도 보도됐다."
+    },
+    {
+      "title": "점도표와 향후 금리 경로",
+      "body": "Yahoo Finance 보도에 따르면 2027년에 대해 9명이 2회, 8명이 3회 인상을 예상했고 1명은 2회 인하를 예상했다. 9월에는 절반이 내년 1회 인상, 나머지 절반이 동결을 예상했던 것에 비하면 더 매파적이다. 2027년 근원 인플레이션 전망은 2.5%에서 2.7%로 높아졌고, 2028년에는 두 차례 인하를 예상했다. 경로를 놓고는 해석이 갈린다. Investing.com은 시장이 1월 추가 인상 확률을 75%로 반영하고 있다고 전했지만, 골드만삭스의 메리클은 연준이 회의 한 번 걸러 한 번씩만 움직일 수 있고 물가가 둔화되면 추가 인상이 필요 없어질 수 있다고 봤다. 워시 의장은 점도표 발표 관행을 2027년에 바꿀 수 있다는 뜻도 내비쳤다."
+    },
+    {
+      "title": "시장 반응: 금리·물가기대·위험자산",
+      "body": "FRED 기준 미 국채 2년 금리는 결정 전날 4.83%에서 4.78%로, 10년 금리는 5.01%에서 4.93%로 내려왔다. 10년-2년 금리차는 0.18%p에서 0.14%p로 좁아졌고, 10년 기대인플레이션은 2.13%에서 2.09%로 낮아졌다. 장기금리와 기대인플레이션이 함께 내린 것은 시장이 긴축의 물가 억제 효과를 믿는 쪽으로 읽힐 수 있다. 다만 12월 10일 주가 급락 때 안전자산 수요가 국채로 몰렸다는 보도도 있어 두 요인이 섞여 있다. S&P 500은 결정 당일 보합이었지만 다음 날 7046.57로 떨어졌고(MarketWatch 보도 기준 하루 2.9% 하락), VIX는 21.83에서 26.23으로, 하이일드 스프레드는 3.60%에서 3.76%로 확대됐다. 해석도 갈린다. MarketWatch는 AI 관련 회사채 스프레드 확대와 정크본드 약세를 들어 연준이 과도하게 조였을 수 있다는 시각을 소개했고, 같은 매체의 마크 헐버트는 역사적으로 인상 사이클 초기에는 증시가 대체로 상승했다며 이번 인상이 강세장을 끝낼 가능성은 낮다고 봤다."
+    },
+    {
+      "title": "달러",
+      "body": "FRED의 달러 광의 지수는 12월 4일(124.5892)이 마지막 관측치라 결정 이후 반응은 아직 데이터로 확인할 수 없다. 보도로 보면, 로이터는 결정 직후 달러가 유로·엔·스위스프랑 대비 올랐다가 워시 의장 회견 중 일부 되돌렸다고 전했다. Investing.com은 12월 10일 글로벌 주가 급락과 인플레이션 우려, 추가 인상 기대로 달러가 주요 통화 대비 1% 넘게 올라 올해 최대 일간 상승폭을 기록했고, 주간으로는 7주 연속 상승을 앞두고 있다고 보도했다. 11월 미국 소비자물가는 전년 대비 3.7%로 예상에 부합했다."
+    },
+    {
+      "title": "원화·한국 영향",
+      "body": "FRED의 원/달러 환율은 12월 4일 1,317.46원이 마지막 관측치라 결정 이후 반응은 FRED로는 아직 확인할 수 없다. 보도에 따르면 원화는 결정 다음 날인 12월 10일 아시아 시장에서 1,318.19원으로 거의 변화가 없었으나, 12월 11일에는 1,332.20원으로 0.3% 약세를 보이며 주간 약 0.7% 하락했다. 연합뉴스를 인용한 보도에 따르면 외국인은 결정 다음 날 한국 주식을 3,314억 원 순매도했다. 원화는 반도체 수출 호조와 수출업체 달러 환전에 힘입어 12월 초 2년여 만의 최고 수준까지 올랐는데, S&P 글로벌의 루이스 쿠이스는 경상수지만 보면 원화가 크게 저평가돼 있지만 미국으로의 자본 유출과 미국의 추가 금리 인상이 그 효과를 오래 상쇄할 수 있다고 봤다. 한국은행은 11월 26일 기준금리를 3.25%로 올렸고, 이번 인상으로 한미 정책금리 상단 격차는 1.00%p가 됐다. 정리하면 원화 강세 요인(경상수지, 수출업체 환전)과 약세 요인(미국 추가 인상 기대, 위험회피에 따른 달러 강세, 외국인 주식 매도)이 맞서는 구도이고, 어느 쪽이 우세한지는 FRED 데이터가 갱신된 뒤 확인이 필요하다."
+    }
+  ],
+  "market_reaction": [
+    {
+      "series": "DGS2",
+      "label": "미 국채 2년",
+      "before": 4.83,
+      "after": 4.78,
+      "unit": "%",
+      "note": "FRED DGS2, 2026-12-08 대비 2026-12-10(최신). 결정 당일(12-09) 4.78로 하락 후 12-10에도 4.78 유지",
+      "change": -0.05
+    },
+    {
+      "series": "DGS10",
+      "label": "미 국채 10년",
+      "before": 5.01,
+      "after": 4.93,
+      "unit": "%",
+      "note": "FRED DGS10, 2026-12-08 대비 2026-12-10(최신). 결정 당일(12-09) 4.92, 12-10 4.93",
+      "change": -0.08
+    },
+    {
+      "series": "T10Y2Y",
+      "label": "10년-2년 금리차",
+      "before": 0.18,
+      "after": 0.14,
+      "unit": "%p",
+      "note": "FRED T10Y2Y, 2026-12-08 대비 2026-12-11(최신). 12-09 0.14, 12-10 0.15, 12-11 0.14로 평탄화",
+      "change": -0.04
+    },
+    {
+      "series": "T10YIE",
+      "label": "10년 기대인플레이션(BEI)",
+      "before": 2.13,
+      "after": 2.09,
+      "unit": "%",
+      "note": "FRED T10YIE, 2026-12-08 대비 2026-12-11(최신). 12-09 2.11, 12-10 2.13, 12-11 2.09",
+      "change": -0.04
+    },
+    {
+      "series": "SP500",
+      "label": "S&P 500",
+      "before": 7257.08,
+      "after": 7066.17,
+      "unit": "index",
+      "note": "FRED SP500, 2026-12-08 대비 2026-12-11(최신). 결정 당일(12-09) 7258.07로 보합, 12-10 7046.57로 급락, 12-11 7066.17",
+      "change": -190.91
+    },
+    {
+      "series": "VIXCLS",
+      "label": "VIX",
+      "before": 21.83,
+      "after": 26.23,
+      "unit": "index",
+      "note": "FRED VIXCLS, 2026-12-08 대비 2026-12-10(최신). 결정 당일(12-09) 20.73으로 하락 후 12-10 26.23으로 급등",
+      "change": 4.4
+    },
+    {
+      "series": "BAMLH0A0HYM2",
+      "label": "미 하이일드 스프레드",
+      "before": 3.6,
+      "after": 3.76,
+      "unit": "%",
+      "note": "FRED BAMLH0A0HYM2, 2026-12-08 대비 2026-12-10(최신). 12-09 3.65, 12-10 3.76으로 이틀 연속 확대",
+      "change": 0.16
+    },
+    {
+      "series": "DTWEXBGS",
+      "label": "달러 광의 지수",
+      "before": 124.5892,
+      "after": null,
+      "change": null,
+      "unit": "index",
+      "note": "FRED DTWEXBGS 마지막 관측치가 2026-12-04(124.5892)로 결정일 이전이어서 결정 이후 반응 데이터는 아직 없음"
+    },
+    {
+      "series": "DEXKOUS",
+      "label": "원/달러 환율",
+      "before": 1317.46,
+      "after": null,
+      "change": null,
+      "unit": "KRW",
+      "note": "FRED DEXKOUS 마지막 관측치가 2026-12-04(1317.46)로 결정일 이전이어서 결정 이후 반응 데이터는 아직 없음"
+    }
+  ],
+  "watch_next": [
+    "FRED 달러 광의 지수(DTWEXBGS)·원/달러(DEXKOUS) 갱신: 결정 이후 반응 확인",
+    "일본은행 12월 17~18일 회의: 0.25%p 인상 예상, 엔화와 아시아 통화 흐름",
+    "2027년 1월 FOMC: 시장은 추가 인상 확률 약 75% 반영",
+    "다음 두 차례 미국 소비자물가 발표: 골드만삭스 전망도 여기에 좌우",
+    "외국인의 한국 주식 매매 동향과 한국은행의 다음 통화정책 결정",
+    "하이일드 스프레드와 AI 관련 회사채 스프레드: 신용시장 스트레스 여부"
+  ],
+  "sources": [
+    {
+      "title": "Federal Reserve issues FOMC statement (2026-12-09)",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "title": "Yahoo Finance: Fed raises interest rates by quarter percentage point, projects at least 2 more hikes next year",
+      "url": "https://finance.yahoo.com/economy/policy/article/fed-raises-interest-rates-by-quarter-percentage-point-projects-at-least-2-more-hikes-next-year-205600290.html"
+    },
+    {
+      "title": "Yahoo Finance (TheStreet): Goldman Sachs sees a troubling signal in the Fed's latest decision",
+      "url": "https://finance.yahoo.com/economy/policy/articles/goldman-sachs-sees-troubling-signal-024700074.html"
+    },
+    {
+      "title": "Yahoo Finance (MarketWatch): Did the Fed just go too far in hiking rates?",
+      "url": "https://finance.yahoo.com/economy/policy/articles/did-fed-just-too-far-115100064.html"
+    },
+    {
+      "title": "Yahoo Finance (MarketWatch): Why the bull market is likely to survive the Fed's latest interest-rate hike",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-bull-market-likely-survive-211800766.html"
+    },
+    {
+      "title": "Yahoo Finance (Reuters): US dollar jumps against yen after Fed delivers hawkish rate hike",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-21-month-peak-fed-052642363.html"
+    },
+    {
+      "title": "Yahoo Finance (Investing.com): Asia FX: Yen hovers near intervention zone as dollar firms after Fed hike",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-yen-hovers-near-043506131.html"
+    },
+    {
+      "title": "Yahoo Finance (Investing.com): Asian currencies slide as dollar eyes seventh weekly gain",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/asian-currencies-slide-dollar-eyes-042125371.html"
+    },
+    {
+      "title": "Yahoo Finance (Reuters): South Korean won remains undervalued despite rally to a two-year high, S&P economist says",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/south-korean-won-remains-undervalued-235241944.html"
+    },
+    {
+      "title": "FRED DGS2 (St. Louis Fed)",
+      "url": "https://fred.stlouisfed.org/series/DGS2"
+    },
+    {
+      "title": "FRED DGS10 (St. Louis Fed)",
+      "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+      "title": "FRED T10Y2Y (St. Louis Fed)",
+      "url": "https://fred.stlouisfed.org/series/t10y2y"
+    },
+    {
+      "title": "FRED T10YIE (St. Louis Fed)",
+      "url": "https://fred.stlouisfed.org/series/t10yie"
+    },
+    {
+      "title": "FRED DTWEXBGS (St. Louis Fed)",
+      "url": "https://fred.stlouisfed.org/series/DTWEXBGS"
+    },
+    {
+      "title": "FRED DEXKOUS (St. Louis Fed)",
+      "url": "https://fred.stlouisfed.org/series/DEXKOUS"
+    },
+    {
+      "title": "FRED SP500 (St. Louis Fed)",
+      "url": "https://fred.stlouisfed.org/series/sp500"
+    },
+    {
+      "title": "FRED VIXCLS (St. Louis Fed)",
+      "url": "https://fred.stlouisfed.org/series/VIXCLS"
+    },
+    {
+      "title": "FRED BAMLH0A0HYM2 (St. Louis Fed)",
+      "url": "https://fred.stlouisfed.org/series/bamlh0a0hym2"
+    },
+    {
+      "title": "FRED DFEDTARL (St. Louis Fed)",
+      "url": "https://fred.stlouisfed.org/series/DFEDTARL"
+    },
+    {
+      "title": "FRED DFEDTARU (St. Louis Fed)",
+      "url": "https://fred.stlouisfed.org/series/dfedtaru"
+    }
+  ],
+  "session_id": "sesn_01MrFibd7tA5Da9tNbjU78L5",
+  "change": {
+    "date": "2026-12-10",
+    "previous": {
+      "lower": 3.75,
+      "upper": 4.0
+    },
+    "current": {
+      "lower": 4.0,
+      "upper": 4.25
+    },
+    "change_bp": 25
+  }
+}
