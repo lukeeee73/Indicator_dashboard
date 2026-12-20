@@ -3,11 +3,50 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Luke Dashboard — 통화 가치·환율·물가</title>
-  <meta name="description" content="한국과 미국의 통화 가치·환율·물가를 살펴보는 개인 대시보드">
+  <title>Luke Dashboard — 세계 경제 모니터</title>
+  <meta name="description" content="세계 각국의 성장률, 물가, 정책금리, 실업률과 한국·미국 지표를 비교합니다.">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="js/world.css">
 </head>
-<body>
+<body class="world-mode">
+<div id="world">
+  <div class="w-head"><div class="w-wrap">
+    <strong class="w-brand"><svg width="31" height="31" viewBox="0 0 32 32" fill="currentColor"><rect y="16" width="8" height="14" rx="2"/><rect x="11" y="9" width="8" height="21" rx="2"/><rect x="22" y="2" width="8" height="28" rx="2"/></svg>Luke Dashboard</strong>
+    <nav><a href="./" aria-current="page">세계 경제</a><a href="?tab=KR">한국</a><a href="?tab=US">미국</a><a href="?tab=STOCKS">주식</a></nav>
+    <button id="sources"><span aria-hidden="true">ⓘ</span> 데이터 출처</button>
+  </div></div>
+  <div class="w-wrap w-body">
+    <div class="w-row"><h1>세계 경제 모니터</h1><button id="export"><svg width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><path d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"/></svg> CSV 다운로드</button></div>
+    <p id="coverage" role="status">국가별 자료를 불러오는 중입니다…</p>
+    <div id="overview"></div>
+    <div id="workspace" hidden>
+      <div class="w-grid">
+        <section class="w-panel w-map">
+          <div class="w-row"><h2 id="map-title"></h2><select id="period" aria-label="지도와 비교표 기준 기간"></select></div>
+          <div id="atlas"><svg viewBox="0 0 1000 436" aria-label="세계 경제 지표 지도"></svg>
+            <div id="zoom"><button aria-label="확대">+</button><button aria-label="축소">−</button><button aria-label="지도 초기화">⟲</button></div>
+          </div>
+          <div id="legend"></div>
+        </section>
+        <section class="w-panel w-rank">
+          <div class="w-row"><h2>국가별 순위</h2><select id="group" aria-label="순위 국가 범위"><option>주요국</option><option>전체 상위</option><option>전체 하위</option><option>관심 국가</option></select></div>
+          <div id="ranking"></div>
+        </section>
+      </div>
+      <section class="w-panel w-table">
+        <div class="w-row"><h2>국가별 지표 비교 <small id="count"></small></h2>
+          <div class="w-tools"><button id="only" aria-pressed="false">☆ 관심 국가</button><select aria-label="지역" id="region"><option value="">전체 지역</option><option value="AS">아시아</option><option value="EU">유럽</option><option value="NA">북아메리카</option><option value="SA">남아메리카</option><option value="AF">아프리카</option><option value="OC">오세아니아</option></select><input type="search" id="find" placeholder="국가명 또는 코드 검색" aria-label="국가 검색"></div>
+        </div>
+        <div class="w-scroll"><table><thead></thead><tbody></tbody></table></div>
+        <p id="empty" hidden>조건에 맞는 국가가 없습니다.</p>
+        <button id="more">더 보기</button>
+      </section>
+    </div>
+  </div>
+  <dialog aria-labelledby="dialog-title"><div class="w-row"><h2 id="dialog-title"></h2><button aria-label="닫기" id="dismiss">✕</button></div><div id="detail"></div></dialog>
+  <div id="tip" hidden></div>
+</div>
+
   <!-- 사이드바가 닫혀 있을 때 다시 여는 플로팅 버튼 -->
   <button class="sidebar-open-btn" id="sidebar-open" aria-label="사이드바 열기" title="사이드바 열기" hidden>☰</button>
   <!-- 모바일 드로어 뒤 배경 (클릭 시 닫힘) -->
@@ -26,6 +65,7 @@
       </div>
 
       <nav class="sidebar-nav" aria-label="대시보드 섹션">
+        <a class="world-link" href="./">◎　세계 경제</a>
         <button class="tab-btn active" data-tab="KR">
           <span class="tab-icon">🇰🇷</span><span class="tab-label">한국</span>
         </button>
@@ -353,6 +393,7 @@
   <script src="js/stocks.js"></script>
   <script src="js/rate-reports.js"></script>
   <script src="js/dashboard.js"></script>
+  <script src="js/world.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

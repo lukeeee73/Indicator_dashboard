@@ -17,6 +17,7 @@ function fixture(t) {
     "style.css": "body {}",
     "vendor/chart.js": "/* library */",
     "vendor/chart-LICENSE.md": "library license",
+    "data/world/series.json": "{}",
     "data/wiki/graph.json": '{"nodes":[{"id":"note"}],"has_content":true}',
     "data/wiki/notes/0.json": '{"content":"required note body"}',
     "data/stocks/EXAMPLE.json": "source time series",
@@ -36,7 +37,7 @@ test("bundle keeps runtime assets and note bodies while preserving pipeline sour
   const root = fixture(t);
   const output = buildStatic(root);
   for (const relative of ["app.js", "js/metadata.js", "js/features/view.js", "style.css", "vendor/chart.js",
-    "vendor/chart-LICENSE.md", "data/wiki/graph.json", "data/wiki/notes/0.json"]) {
+    "vendor/chart-LICENSE.md", "data/world/series.json", "data/wiki/graph.json", "data/wiki/notes/0.json"]) {
     assert.deepEqual(fs.readFileSync(path.join(output, relative)), fs.readFileSync(path.join(root, relative)));
   }
   for (const relative of ["data/stocks/EXAMPLE.json", "data/news/EXAMPLE/2026-10-29.json",
@@ -123,7 +124,7 @@ test("current HTML and local fetch contracts are covered by the artifact inputs"
   }
   const localFetches = [...app.matchAll(/fetch\(\s*["'`]((?:\.\/)?data\/[^"'`]+)/g)].map((m) => m[1]);
   assert.ok(localFetches.length > 0);
-  for (const target of localFetches) assert.ok(target.startsWith("data/wiki/"), target);
+  for (const target of localFetches) assert.ok(target.startsWith("data/wiki/") || target.startsWith("data/world/"), target);
   const config = JSON.parse(fs.readFileSync(path.join(repo, "vercel.json"), "utf8"));
   assert.equal(config.buildCommand, "node scripts/build_static.js");
   assert.equal(config.outputDirectory, "dist");

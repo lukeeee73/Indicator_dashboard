@@ -12,16 +12,21 @@
 
 // index.html loads js/ foundations and feature scripts before this entry point.
 // Keep classic scripts in that order: inline handlers use the existing global functions.
-// Modules register behavior only; DOMContentLoaded opens Korea and starts the indicator data load.
+// Modules register behavior only; The world overview loads independently of the country dashboard.
 document.addEventListener("DOMContentLoaded", () => {
+  const tab = window.location ? new URLSearchParams(location.search).get("tab") : "KR";
+  if (!["KR", "US", "STOCKS"].includes(tab)) {
+    initWorld();
+    return;
+  }
+  document.body?.classList.remove("world-mode");
   // 탭 버튼 이벤트 연결 — 데이터 로드 실패와 무관하게 탭 전환은 항상 동작
   document.querySelectorAll(".tab-btn").forEach(btn => {
     btn.addEventListener("click", () => switchToTab(btn.dataset.tab));
   });
   initSidebar();
   wireEventsToggle();   // 체크박스는 데이터와 무관 — 먼저 연결한다
-  // 첫 화면은 한국의 원화 가치·환율
-  switchToTab("KR");
+  switchToTab(tab);
   loadDashboardData();
   renderRateReports();  // 정적 리포트 파일 — 지표 데이터 로드와 독립
 });

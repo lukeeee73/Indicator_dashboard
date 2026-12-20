@@ -8,6 +8,7 @@ Screenshots and the result JSON are written under --artifacts (default /tmp).
 import argparse
 import functools
 import json
+import os
 import threading
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -216,6 +217,32 @@ def run_viewport(browser, base_url, name, artifacts):
 
     try:
         page.goto(base_url, wait_until="networkidle")
+        expect(page.locator("#overview button")).to_have_count(4)
+        assert page.locator("#atlas path").count() > 150
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        page.screenshot(path=str(artifacts / f"{name}-world.png"))
+        page.locator("#overview [data-key=cpi]").click()
+        expect(page.locator("#map-title")).to_contain_text("소비자물가")
+        page.locator("#period").select_option(index=2)
+        page.locator("#ranking button").first.click()
+        page.locator("#detail select").last.select_option(index=1)
+        expect(page.locator("#detail canvas")).to_be_visible()
+        page.locator("#dismiss").click()
+        page.locator("#find").fill("대한민국")
+        expect(page.locator("#world tbody tr")).to_have_count(1)
+        page.locator("[data-star=KR]").click()
+        page.locator("#find").fill("")
+        page.locator("#only").click()
+        expect(page.locator("#world tbody tr")).to_have_count(1)
+        with page.expect_download() as download:
+            page.locator("#export").click()
+        csv = download.value.path().read_text(encoding="utf-8-sig").splitlines()
+        assert len(csv) == 2 and "대한민국,KR," in csv[1]
+        page.reload(wait_until="networkidle")
+        expect(page.locator("[data-star=KR]")).to_have_attribute("aria-pressed", "true")
+        assert not calls
+        page.locator('#world a[href="?tab=KR"]').click()
+        page.wait_for_load_state("networkidle")
         assert not stale_script_hits, "new HTML reused the obsolete startup script URL"
         expect(page.locator(".tab-btn")).to_have_count(3)
         assert page.locator(".tab-btn").evaluate_all("buttons => buttons.map(b => b.dataset.tab)") == ["KR", "US", "STOCKS"]
@@ -235,7 +262,12 @@ def run_viewport(browser, base_url, name, artifacts):
                 switch_tab("US")
             check_assessment(country)
             assert page.locator(f"#dollar-cards-{country} .card-code").first.inner_text() == code
-            assert page.locator(f"#panel-{country} .sector-btn").evaluate_all("buttons => buttons.map(b => b.dataset.sector)") == ["dollar", "inflation"]
+            # Additional sectors are created at runtime when the snapshot provides data.
+            sectors = page.locator(f"#panel-{country} .sector-btn").evaluate_all("buttons => buttons.map(b => b.dataset.sector)")
+            assert sectors[:2] == ["dollar", "inflation"]
+            assert len(sectors) == len(set(sectors))
+            for sector in sectors:
+                expect(page.locator(f'#panel-{country} .sector-panel[data-sector="{sector}"]')).to_have_count(1)
             page.locator(f'#panel-{country} .sector-btn[data-sector="inflation"]').click()
             visible_chart(f"#inflation-cards-{country} canvas")
             page.locator(f'#panel-{country} .sector-btn[data-sector="dollar"]').click()
@@ -345,7 +377,7 @@ def main():
     results = []
     try:
         with sync_playwright() as playwright:
-            browser = playwright.chromium.launch()
+            browser = playwright.chromium.launch(executable_path=os.getenv("CHROMIUM_PATH"))
             try:
                 for name in ("desktop", "mobile"):
                     result = run_viewport(browser, f"http://127.0.0.1:{server.server_port}/", name, args.artifacts)
