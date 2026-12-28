@@ -4,74 +4,6 @@
   "group": "통신 / 미디어",
   "series": [
     {
-      "date": "2016-12-01",
-      "value": 29.0
-    },
-    {
-      "date": "2016-12-02",
-      "value": 28.97
-    },
-    {
-      "date": "2016-12-05",
-      "value": 28.93
-    },
-    {
-      "date": "2016-12-06",
-      "value": 29.29
-    },
-    {
-      "date": "2016-12-07",
-      "value": 29.88
-    },
-    {
-      "date": "2016-12-08",
-      "value": 29.73
-    },
-    {
-      "date": "2016-12-09",
-      "value": 29.94
-    },
-    {
-      "date": "2016-12-12",
-      "value": 30.1
-    },
-    {
-      "date": "2016-12-13",
-      "value": 30.45
-    },
-    {
-      "date": "2016-12-14",
-      "value": 30.02
-    },
-    {
-      "date": "2016-12-15",
-      "value": 30.13
-    },
-    {
-      "date": "2016-12-16",
-      "value": 30.4
-    },
-    {
-      "date": "2016-12-19",
-      "value": 30.77
-    },
-    {
-      "date": "2016-12-20",
-      "value": 30.89
-    },
-    {
-      "date": "2016-12-21",
-      "value": 30.8
-    },
-    {
-      "date": "2016-12-22",
-      "value": 31.2
-    },
-    {
-      "date": "2016-12-23",
-      "value": 31.22
-    },
-    {
       "date": "2016-12-27",
       "value": 31.19
     },
@@ -10050,18 +9982,90 @@
     {
       "date": "2026-11-30",
       "value": 47.25
+    },
+    {
+      "date": "2026-12-01",
+      "value": 46.8
+    },
+    {
+      "date": "2026-12-02",
+      "value": 47.82
+    },
+    {
+      "date": "2026-12-03",
+      "value": 47.43
+    },
+    {
+      "date": "2026-12-04",
+      "value": 48.45
+    },
+    {
+      "date": "2026-12-07",
+      "value": 48.72
+    },
+    {
+      "date": "2026-12-08",
+      "value": 49.03
+    },
+    {
+      "date": "2026-12-09",
+      "value": 48.4
+    },
+    {
+      "date": "2026-12-10",
+      "value": 48.01
+    },
+    {
+      "date": "2026-12-11",
+      "value": 47.93
+    },
+    {
+      "date": "2026-12-14",
+      "value": 48.54
+    },
+    {
+      "date": "2026-12-15",
+      "value": 47.8
+    },
+    {
+      "date": "2026-12-16",
+      "value": 47.83
+    },
+    {
+      "date": "2026-12-17",
+      "value": 48.47
+    },
+    {
+      "date": "2026-12-18",
+      "value": 50.11
+    },
+    {
+      "date": "2026-12-21",
+      "value": 50.18
+    },
+    {
+      "date": "2026-12-22",
+      "value": 50.41
+    },
+    {
+      "date": "2026-12-23",
+      "value": 50.86
+    },
+    {
+      "date": "2026-12-24",
+      "value": 51.29
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 195832266752.0,
-      "pe_ratio": 12.053571,
-      "forward_pe": 8.904728,
-      "eps_ttm": 3.92,
-      "dividend_yield": 5.95,
+      "market_cap": 212576452608.0,
+      "pe_ratio": 13.017767,
+      "forward_pe": 9.659789,
+      "eps_ttm": 3.94,
+      "dividend_yield": 5.52,
       "profit_margin": 0.1178,
       "operating_margin": 0.23365,
-      "price_to_book": 1.8477241,
+      "price_to_book": 2.0057094,
       "return_on_equity": 0.15787
     },
     "quarterly": [
@@ -10103,28 +10107,28 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-30",
-    "current_price": 47.25,
+    "as_of": "2026-12-24",
+    "current_price": 51.29,
     "sector": "Communication Services",
     "methods": {
       "pe_benchmark": {
-        "fair_value": 78.4,
+        "fair_value": 78.8,
         "weight": 5.0,
         "note": "EPS_TTM × 섹터 P/E (20)"
       },
       "forward_pe_benchmark": {
-        "fair_value": 90.2,
+        "fair_value": 90.26,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (17)"
       },
       "graham_number": {
-        "fair_value": 47.49,
+        "fair_value": 47.61,
         "weight": 2.0,
         "note": "sqrt(22.5 × EPS × 주당순자산)"
       }
     },
-    "fair_value": 75.76,
-    "valuation_gap": -0.3763,
+    "fair_value": 76.0,
+    "valuation_gap": -0.3251,
     "signal": "deep_value",
     "gap_series_weekly": [
       {
@@ -10260,10 +10264,28 @@
         "gap": -0.3936
       },
       {
-        "date": "2026-11-30",
-        "price": 47.25,
+        "date": "2026-12-04",
+        "price": 48.45,
         "fair_value": 78.4,
-        "gap": -0.3973
+        "gap": -0.382
+      },
+      {
+        "date": "2026-12-11",
+        "price": 47.93,
+        "fair_value": 78.4,
+        "gap": -0.3886
+      },
+      {
+        "date": "2026-12-18",
+        "price": 50.11,
+        "fair_value": 78.4,
+        "gap": -0.3608
+      },
+      {
+        "date": "2026-12-24",
+        "price": 51.29,
+        "fair_value": 78.4,
+        "gap": -0.3458
       }
     ],
     "qualitative": {

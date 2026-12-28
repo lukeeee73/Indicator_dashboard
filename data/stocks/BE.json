@@ -8398,18 +8398,90 @@
     {
       "date": "2026-11-30",
       "value": 192.42
+    },
+    {
+      "date": "2026-12-01",
+      "value": 227.22
+    },
+    {
+      "date": "2026-12-02",
+      "value": 225.79
+    },
+    {
+      "date": "2026-12-03",
+      "value": 227.18
+    },
+    {
+      "date": "2026-12-04",
+      "value": 215.51
+    },
+    {
+      "date": "2026-12-07",
+      "value": 195.27
+    },
+    {
+      "date": "2026-12-08",
+      "value": 188.74
+    },
+    {
+      "date": "2026-12-09",
+      "value": 193.59
+    },
+    {
+      "date": "2026-12-10",
+      "value": 180.31
+    },
+    {
+      "date": "2026-12-11",
+      "value": 175.94
+    },
+    {
+      "date": "2026-12-14",
+      "value": 176.65
+    },
+    {
+      "date": "2026-12-15",
+      "value": 178.16
+    },
+    {
+      "date": "2026-12-16",
+      "value": 192.02
+    },
+    {
+      "date": "2026-12-17",
+      "value": 212.21
+    },
+    {
+      "date": "2026-12-18",
+      "value": 212.87
+    },
+    {
+      "date": "2026-12-21",
+      "value": 210.72
+    },
+    {
+      "date": "2026-12-22",
+      "value": 207.01
+    },
+    {
+      "date": "2026-12-23",
+      "value": 217.51
+    },
+    {
+      "date": "2026-12-24",
+      "value": 212.42
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 56890261504.0,
-      "pe_ratio": 116.61818,
-      "forward_pe": 35.93908,
-      "eps_ttm": 1.65,
+      "market_cap": 62803394560.0,
+      "pe_ratio": 131.12346,
+      "forward_pe": 39.447857,
+      "eps_ttm": 1.62,
       "dividend_yield": 0.0,
       "profit_margin": 0.13533,
       "operating_margin": 0.14333999,
-      "price_to_book": 29.422018,
+      "price_to_book": 32.48012,
       "return_on_equity": 0.39609
     },
     "quarterly": [
@@ -8458,28 +8530,28 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-30",
-    "current_price": 192.42,
+    "as_of": "2026-12-24",
+    "current_price": 212.42,
     "sector": "Industrials",
     "methods": {
       "pe_benchmark": {
-        "fair_value": 33.0,
+        "fair_value": 32.4,
         "weight": 5.0,
         "note": "EPS_TTM × 섹터 P/E (20)"
       },
       "forward_pe_benchmark": {
-        "fair_value": 91.02,
+        "fair_value": 91.54,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (17)"
       },
       "graham_number": {
-        "fair_value": 15.58,
+        "fair_value": 15.44,
         "weight": 2.0,
         "note": "sqrt(22.5 × EPS × 주당순자산)"
       }
     },
-    "fair_value": 46.92,
-    "valuation_gap": 3.1008,
+    "fair_value": 46.75,
+    "valuation_gap": 3.5437,
     "signal": "expensive",
     "gap_series_weekly": [
       {
@@ -8615,10 +8687,28 @@
         "gap": 4.0006
       },
       {
-        "date": "2026-11-30",
-        "price": 192.42,
+        "date": "2026-12-04",
+        "price": 215.51,
         "fair_value": 32.6,
-        "gap": 4.9025
+        "gap": 5.6107
+      },
+      {
+        "date": "2026-12-11",
+        "price": 175.94,
+        "fair_value": 32.6,
+        "gap": 4.3969
+      },
+      {
+        "date": "2026-12-18",
+        "price": 212.87,
+        "fair_value": 32.6,
+        "gap": 5.5298
+      },
+      {
+        "date": "2026-12-24",
+        "price": 212.42,
+        "fair_value": 32.6,
+        "gap": 5.516
       }
     ],
     "qualitative": {

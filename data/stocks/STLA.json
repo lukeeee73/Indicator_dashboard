@@ -4,74 +4,6 @@
   "group": "자동차 / 모빌리티",
   "series": [
     {
-      "date": "2016-12-01",
-      "value": 4.13
-    },
-    {
-      "date": "2016-12-02",
-      "value": 4.07
-    },
-    {
-      "date": "2016-12-05",
-      "value": 4.32
-    },
-    {
-      "date": "2016-12-06",
-      "value": 4.41
-    },
-    {
-      "date": "2016-12-07",
-      "value": 4.52
-    },
-    {
-      "date": "2016-12-08",
-      "value": 4.51
-    },
-    {
-      "date": "2016-12-09",
-      "value": 4.48
-    },
-    {
-      "date": "2016-12-12",
-      "value": 4.52
-    },
-    {
-      "date": "2016-12-13",
-      "value": 4.61
-    },
-    {
-      "date": "2016-12-14",
-      "value": 4.53
-    },
-    {
-      "date": "2016-12-15",
-      "value": 4.66
-    },
-    {
-      "date": "2016-12-16",
-      "value": 4.69
-    },
-    {
-      "date": "2016-12-19",
-      "value": 4.72
-    },
-    {
-      "date": "2016-12-20",
-      "value": 4.84
-    },
-    {
-      "date": "2016-12-21",
-      "value": 4.83
-    },
-    {
-      "date": "2016-12-22",
-      "value": 4.71
-    },
-    {
-      "date": "2016-12-23",
-      "value": 4.82
-    },
-    {
       "date": "2016-12-27",
       "value": 4.85
     },
@@ -10050,27 +9982,106 @@
     {
       "date": "2026-11-30",
       "value": 3.7
+    },
+    {
+      "date": "2026-12-01",
+      "value": 3.7
+    },
+    {
+      "date": "2026-12-02",
+      "value": 3.64
+    },
+    {
+      "date": "2026-12-03",
+      "value": 3.5
+    },
+    {
+      "date": "2026-12-04",
+      "value": 3.44
+    },
+    {
+      "date": "2026-12-07",
+      "value": 3.34
+    },
+    {
+      "date": "2026-12-08",
+      "value": 3.24
+    },
+    {
+      "date": "2026-12-09",
+      "value": 3.27
+    },
+    {
+      "date": "2026-12-10",
+      "value": 3.22
+    },
+    {
+      "date": "2026-12-11",
+      "value": 3.34
+    },
+    {
+      "date": "2026-12-14",
+      "value": 3.07
+    },
+    {
+      "date": "2026-12-15",
+      "value": 3.02
+    },
+    {
+      "date": "2026-12-16",
+      "value": 2.73
+    },
+    {
+      "date": "2026-12-17",
+      "value": 2.82
+    },
+    {
+      "date": "2026-12-18",
+      "value": 2.87
+    },
+    {
+      "date": "2026-12-21",
+      "value": 3.09
+    },
+    {
+      "date": "2026-12-22",
+      "value": 3.05
+    },
+    {
+      "date": "2026-12-23",
+      "value": 3.17
+    },
+    {
+      "date": "2026-12-24",
+      "value": 3.22
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 10747006976.0,
+      "market_cap": 9352800256.0,
       "pe_ratio": null,
-      "forward_pe": 3.0769231,
-      "eps_ttm": -6.64,
+      "forward_pe": 2.8956835,
+      "eps_ttm": -6.25,
       "dividend_yield": 0.0,
       "profit_margin": -0.09549,
       "operating_margin": -0.00775,
-      "price_to_book": 0.17027788,
+      "price_to_book": 0.14818777,
       "return_on_equity": -0.26479998
     },
     "quarterly": [
+      {
+        "date": "2025-03-31",
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "eps": null
+      },
       {
         "date": "2025-06-30",
         "revenue": null,
         "operating_income": -1397000000.0,
         "net_income": -1869000000.0,
-        "eps": -0.65
+        "eps": null
       },
       {
         "date": "2025-09-30",
@@ -10081,10 +10092,10 @@
       },
       {
         "date": "2025-12-31",
-        "revenue": 42008000000.0,
+        "revenue": 42041000000.0,
         "operating_income": null,
         "net_income": null,
-        "eps": null
+        "eps": -5.4
       },
       {
         "date": "2026-03-31",
@@ -10110,18 +10121,18 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-30",
-    "current_price": 3.7,
+    "as_of": "2026-12-24",
+    "current_price": 3.22,
     "sector": "Consumer Discretionary",
     "methods": {
       "forward_pe_benchmark": {
-        "fair_value": 24.05,
+        "fair_value": 22.24,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (20)"
       }
     },
-    "fair_value": 24.05,
-    "valuation_gap": -0.8462,
+    "fair_value": 22.24,
+    "valuation_gap": -0.8552,
     "signal": "deep_value",
     "gap_series_weekly": [],
     "qualitative": {

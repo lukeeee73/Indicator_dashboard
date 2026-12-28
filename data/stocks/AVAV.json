@@ -4,74 +4,6 @@
   "group": "산업재 / 방산",
   "series": [
     {
-      "date": "2016-12-01",
-      "value": 27.84
-    },
-    {
-      "date": "2016-12-02",
-      "value": 28.0
-    },
-    {
-      "date": "2016-12-05",
-      "value": 28.58
-    },
-    {
-      "date": "2016-12-06",
-      "value": 29.34
-    },
-    {
-      "date": "2016-12-07",
-      "value": 27.62
-    },
-    {
-      "date": "2016-12-08",
-      "value": 29.02
-    },
-    {
-      "date": "2016-12-09",
-      "value": 28.88
-    },
-    {
-      "date": "2016-12-12",
-      "value": 28.11
-    },
-    {
-      "date": "2016-12-13",
-      "value": 27.93
-    },
-    {
-      "date": "2016-12-14",
-      "value": 27.37
-    },
-    {
-      "date": "2016-12-15",
-      "value": 27.35
-    },
-    {
-      "date": "2016-12-16",
-      "value": 27.26
-    },
-    {
-      "date": "2016-12-19",
-      "value": 27.96
-    },
-    {
-      "date": "2016-12-20",
-      "value": 27.98
-    },
-    {
-      "date": "2016-12-21",
-      "value": 27.45
-    },
-    {
-      "date": "2016-12-22",
-      "value": 27.07
-    },
-    {
-      "date": "2016-12-23",
-      "value": 26.84
-    },
-    {
       "date": "2016-12-27",
       "value": 27.36
     },
@@ -10050,19 +9982,91 @@
     {
       "date": "2026-11-30",
       "value": 100.26
+    },
+    {
+      "date": "2026-12-01",
+      "value": 102.93
+    },
+    {
+      "date": "2026-12-02",
+      "value": 103.71
+    },
+    {
+      "date": "2026-12-03",
+      "value": 108.66
+    },
+    {
+      "date": "2026-12-04",
+      "value": 104.06
+    },
+    {
+      "date": "2026-12-07",
+      "value": 99.59
+    },
+    {
+      "date": "2026-12-08",
+      "value": 104.64
+    },
+    {
+      "date": "2026-12-09",
+      "value": 140.05
+    },
+    {
+      "date": "2026-12-10",
+      "value": 139.84
+    },
+    {
+      "date": "2026-12-11",
+      "value": 135.82
+    },
+    {
+      "date": "2026-12-14",
+      "value": 130.22
+    },
+    {
+      "date": "2026-12-15",
+      "value": 127.53
+    },
+    {
+      "date": "2026-12-16",
+      "value": 123.46
+    },
+    {
+      "date": "2026-12-17",
+      "value": 133.92
+    },
+    {
+      "date": "2026-12-18",
+      "value": 137.33
+    },
+    {
+      "date": "2026-12-21",
+      "value": 143.27
+    },
+    {
+      "date": "2026-12-22",
+      "value": 139.39
+    },
+    {
+      "date": "2026-12-23",
+      "value": 137.47
+    },
+    {
+      "date": "2026-12-24",
+      "value": 135.39
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 5095283712.0,
+      "market_cap": 6880206848.0,
       "pe_ratio": null,
-      "forward_pe": 22.743824,
-      "eps_ttm": -4.05,
+      "forward_pe": 29.252514,
+      "eps_ttm": -3.46,
       "dividend_yield": 0.0,
-      "profit_margin": -0.10127,
-      "operating_margin": -0.00599,
-      "price_to_book": 1.1548164,
-      "return_on_equity": -0.04597
+      "profit_margin": -0.083129995,
+      "operating_margin": 0.00118,
+      "price_to_book": 1.5511612,
+      "return_on_equity": -0.039130002
     },
     "quarterly": [
       {
@@ -10074,7 +10078,7 @@
       },
       {
         "date": "2025-07-31",
-        "revenue": 454676000.0,
+        "revenue": null,
         "operating_income": -69272000.0,
         "net_income": -67370000.0,
         "eps": null
@@ -10091,7 +10095,7 @@
         "revenue": 408045000.0,
         "operating_income": -27732000.0,
         "net_income": -243823000.0,
-        "eps": -3.15
+        "eps": -4.9
       },
       {
         "date": "2026-04-30",
@@ -10106,22 +10110,29 @@
         "operating_income": -10871000.0,
         "net_income": -5066000.0,
         "eps": -0.1
+      },
+      {
+        "date": "2026-10-31",
+        "revenue": 549470000.0,
+        "operating_income": null,
+        "net_income": null,
+        "eps": 0.25
       }
     ]
   },
   "valuation": {
-    "as_of": "2026-11-30",
-    "current_price": 100.26,
+    "as_of": "2026-12-24",
+    "current_price": 135.39,
     "sector": "Industrials",
     "methods": {
       "forward_pe_benchmark": {
-        "fair_value": 74.94,
+        "fair_value": 78.68,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (17)"
       }
     },
-    "fair_value": 74.94,
-    "valuation_gap": 0.3379,
+    "fair_value": 78.68,
+    "valuation_gap": 0.7208,
     "signal": "expensive",
     "gap_series_weekly": [],
     "qualitative": {

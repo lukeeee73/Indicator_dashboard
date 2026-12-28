@@ -4,74 +4,6 @@
   "group": "바이오 / 제약 / 헬스케어",
   "series": [
     {
-      "date": "2016-12-01",
-      "value": 39.36
-    },
-    {
-      "date": "2016-12-02",
-      "value": 39.54
-    },
-    {
-      "date": "2016-12-05",
-      "value": 40.5
-    },
-    {
-      "date": "2016-12-06",
-      "value": 41.0
-    },
-    {
-      "date": "2016-12-07",
-      "value": 39.92
-    },
-    {
-      "date": "2016-12-08",
-      "value": 40.52
-    },
-    {
-      "date": "2016-12-09",
-      "value": 40.95
-    },
-    {
-      "date": "2016-12-12",
-      "value": 41.28
-    },
-    {
-      "date": "2016-12-13",
-      "value": 41.25
-    },
-    {
-      "date": "2016-12-14",
-      "value": 41.03
-    },
-    {
-      "date": "2016-12-15",
-      "value": 41.27
-    },
-    {
-      "date": "2016-12-16",
-      "value": 41.4
-    },
-    {
-      "date": "2016-12-19",
-      "value": 41.4
-    },
-    {
-      "date": "2016-12-20",
-      "value": 41.36
-    },
-    {
-      "date": "2016-12-21",
-      "value": 40.89
-    },
-    {
-      "date": "2016-12-22",
-      "value": 41.03
-    },
-    {
-      "date": "2016-12-23",
-      "value": 41.48
-    },
-    {
       "date": "2016-12-27",
       "value": 41.59
     },
@@ -721,7 +653,7 @@
     },
     {
       "date": "2017-08-18",
-      "value": 47.92
+      "value": 47.91
     },
     {
       "date": "2017-08-21",
@@ -10050,18 +9982,90 @@
     {
       "date": "2026-11-30",
       "value": 291.1
+    },
+    {
+      "date": "2026-12-01",
+      "value": 284.83
+    },
+    {
+      "date": "2026-12-02",
+      "value": 286.2
+    },
+    {
+      "date": "2026-12-03",
+      "value": 285.6
+    },
+    {
+      "date": "2026-12-04",
+      "value": 289.55
+    },
+    {
+      "date": "2026-12-07",
+      "value": 289.37
+    },
+    {
+      "date": "2026-12-08",
+      "value": 290.91
+    },
+    {
+      "date": "2026-12-09",
+      "value": 291.54
+    },
+    {
+      "date": "2026-12-10",
+      "value": 293.04
+    },
+    {
+      "date": "2026-12-11",
+      "value": 290.78
+    },
+    {
+      "date": "2026-12-14",
+      "value": 286.58
+    },
+    {
+      "date": "2026-12-15",
+      "value": 280.53
+    },
+    {
+      "date": "2026-12-16",
+      "value": 284.5
+    },
+    {
+      "date": "2026-12-17",
+      "value": 284.88
+    },
+    {
+      "date": "2026-12-18",
+      "value": 285.17
+    },
+    {
+      "date": "2026-12-21",
+      "value": 287.33
+    },
+    {
+      "date": "2026-12-22",
+      "value": 288.17
+    },
+    {
+      "date": "2026-12-23",
+      "value": 290.74
+    },
+    {
+      "date": "2026-12-24",
+      "value": 292.62
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 514553118720.0,
-      "pe_ratio": 50.01718,
-      "forward_pe": 17.949469,
-      "eps_ttm": 5.82,
-      "dividend_yield": 2.37,
+      "market_cap": 517239865344.0,
+      "pe_ratio": 50.71404,
+      "forward_pe": 18.024366,
+      "eps_ttm": 5.77,
+      "dividend_yield": 2.36,
       "profit_margin": 0.15666,
       "operating_margin": 0.36635,
-      "price_to_book": -112.263794,
+      "price_to_book": -112.84998,
       "return_on_equity": null
     },
     "quarterly": [
@@ -10117,23 +10121,23 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-30",
-    "current_price": 291.1,
+    "as_of": "2026-12-24",
+    "current_price": 292.62,
     "sector": "Healthcare",
     "methods": {
       "pe_benchmark": {
-        "fair_value": 104.76,
+        "fair_value": 103.86,
         "weight": 5.0,
         "note": "EPS_TTM × 섹터 P/E (18)"
       },
       "forward_pe_benchmark": {
-        "fair_value": 259.48,
+        "fair_value": 259.76,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (16)"
       }
     },
-    "fair_value": 162.78,
-    "valuation_gap": 0.7883,
+    "fair_value": 162.32,
+    "valuation_gap": 0.8027,
     "signal": "expensive",
     "gap_series_weekly": [
       {
@@ -10269,10 +10273,28 @@
         "gap": 1.791
       },
       {
-        "date": "2026-11-30",
-        "price": 291.1,
+        "date": "2026-12-04",
+        "price": 289.55,
         "fair_value": 104.58,
-        "gap": 1.7835
+        "gap": 1.7687
+      },
+      {
+        "date": "2026-12-11",
+        "price": 290.78,
+        "fair_value": 104.58,
+        "gap": 1.7805
+      },
+      {
+        "date": "2026-12-18",
+        "price": 285.17,
+        "fair_value": 104.58,
+        "gap": 1.7268
+      },
+      {
+        "date": "2026-12-24",
+        "price": 292.62,
+        "fair_value": 104.58,
+        "gap": 1.798
       }
     ],
     "qualitative": {

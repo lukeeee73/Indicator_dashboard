@@ -8262,19 +8262,91 @@
     {
       "date": "2026-11-30",
       "value": 2.89
+    },
+    {
+      "date": "2026-12-01",
+      "value": 2.68
+    },
+    {
+      "date": "2026-12-02",
+      "value": 2.52
+    },
+    {
+      "date": "2026-12-03",
+      "value": 2.5
+    },
+    {
+      "date": "2026-12-04",
+      "value": 2.4
+    },
+    {
+      "date": "2026-12-07",
+      "value": 2.37
+    },
+    {
+      "date": "2026-12-08",
+      "value": 2.32
+    },
+    {
+      "date": "2026-12-09",
+      "value": 2.31
+    },
+    {
+      "date": "2026-12-10",
+      "value": 2.48
+    },
+    {
+      "date": "2026-12-11",
+      "value": 2.63
+    },
+    {
+      "date": "2026-12-14",
+      "value": 2.76
+    },
+    {
+      "date": "2026-12-15",
+      "value": 2.58
+    },
+    {
+      "date": "2026-12-16",
+      "value": 2.52
+    },
+    {
+      "date": "2026-12-17",
+      "value": 2.53
+    },
+    {
+      "date": "2026-12-18",
+      "value": 2.67
+    },
+    {
+      "date": "2026-12-21",
+      "value": 2.75
+    },
+    {
+      "date": "2026-12-22",
+      "value": 2.75
+    },
+    {
+      "date": "2026-12-23",
+      "value": 2.63
+    },
+    {
+      "date": "2026-12-24",
+      "value": 2.66
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 7241378304.0,
+      "market_cap": 6665074688.0,
       "pe_ratio": null,
-      "forward_pe": 29.249947,
-      "eps_ttm": -0.27,
+      "forward_pe": 24.944893,
+      "eps_ttm": -0.05,
       "dividend_yield": 0.0,
-      "profit_margin": -0.04168,
-      "operating_margin": -0.03341,
-      "price_to_book": 11.855032,
-      "return_on_equity": -0.45318002
+      "profit_margin": -0.01048,
+      "operating_margin": -0.00709,
+      "price_to_book": 9.749729,
+      "return_on_equity": -0.09584
     },
     "quarterly": [
       {
@@ -8286,10 +8358,10 @@
       },
       {
         "date": "2025-06-30",
-        "revenue": 19008665000.0,
+        "revenue": null,
         "operating_income": -4908858000.0,
         "net_income": -5141307000.0,
-        "eps": -2.31
+        "eps": null
       },
       {
         "date": "2025-09-30",
@@ -8318,22 +8390,29 @@
         "operating_income": -347219000.0,
         "net_income": -721591000.0,
         "eps": -0.29
+      },
+      {
+        "date": "2026-09-30",
+        "revenue": 33954604000.0,
+        "operating_income": null,
+        "net_income": null,
+        "eps": -0.09
       }
     ]
   },
   "valuation": {
-    "as_of": "2026-11-30",
-    "current_price": 2.89,
+    "as_of": "2026-12-24",
+    "current_price": 2.66,
     "sector": "Consumer Discretionary",
     "methods": {
       "forward_pe_benchmark": {
-        "fair_value": 1.98,
+        "fair_value": 2.13,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (20)"
       }
     },
-    "fair_value": 1.98,
-    "valuation_gap": 0.4596,
+    "fair_value": 2.13,
+    "valuation_gap": 0.2488,
     "signal": "expensive",
     "gap_series_weekly": [],
     "qualitative": {

@@ -4,74 +4,6 @@
   "group": "유틸리티 / 전력",
   "series": [
     {
-      "date": "2016-12-01",
-      "value": 21.87
-    },
-    {
-      "date": "2016-12-02",
-      "value": 22.16
-    },
-    {
-      "date": "2016-12-05",
-      "value": 22.27
-    },
-    {
-      "date": "2016-12-06",
-      "value": 22.22
-    },
-    {
-      "date": "2016-12-07",
-      "value": 22.79
-    },
-    {
-      "date": "2016-12-08",
-      "value": 22.63
-    },
-    {
-      "date": "2016-12-09",
-      "value": 22.56
-    },
-    {
-      "date": "2016-12-12",
-      "value": 22.75
-    },
-    {
-      "date": "2016-12-13",
-      "value": 23.05
-    },
-    {
-      "date": "2016-12-14",
-      "value": 22.47
-    },
-    {
-      "date": "2016-12-15",
-      "value": 22.66
-    },
-    {
-      "date": "2016-12-16",
-      "value": 23.03
-    },
-    {
-      "date": "2016-12-19",
-      "value": 23.09
-    },
-    {
-      "date": "2016-12-20",
-      "value": 23.1
-    },
-    {
-      "date": "2016-12-21",
-      "value": 22.97
-    },
-    {
-      "date": "2016-12-22",
-      "value": 23.03
-    },
-    {
-      "date": "2016-12-23",
-      "value": 23.09
-    },
-    {
       "date": "2016-12-27",
       "value": 23.09
     },
@@ -7097,7 +7029,7 @@
     },
     {
       "date": "2023-12-19",
-      "value": 56.36
+      "value": 56.37
     },
     {
       "date": "2023-12-20",
@@ -7129,7 +7061,7 @@
     },
     {
       "date": "2024-01-02",
-      "value": 56.36
+      "value": 56.37
     },
     {
       "date": "2024-01-03",
@@ -10050,18 +9982,90 @@
     {
       "date": "2026-11-30",
       "value": 85.0
+    },
+    {
+      "date": "2026-12-01",
+      "value": 85.73
+    },
+    {
+      "date": "2026-12-02",
+      "value": 87.47
+    },
+    {
+      "date": "2026-12-03",
+      "value": 87.44
+    },
+    {
+      "date": "2026-12-04",
+      "value": 87.44
+    },
+    {
+      "date": "2026-12-07",
+      "value": 87.03
+    },
+    {
+      "date": "2026-12-08",
+      "value": 85.39
+    },
+    {
+      "date": "2026-12-09",
+      "value": 84.91
+    },
+    {
+      "date": "2026-12-10",
+      "value": 82.43
+    },
+    {
+      "date": "2026-12-11",
+      "value": 80.04
+    },
+    {
+      "date": "2026-12-14",
+      "value": 80.28
+    },
+    {
+      "date": "2026-12-15",
+      "value": 79.2
+    },
+    {
+      "date": "2026-12-16",
+      "value": 80.09
+    },
+    {
+      "date": "2026-12-17",
+      "value": 81.33
+    },
+    {
+      "date": "2026-12-18",
+      "value": 82.24
+    },
+    {
+      "date": "2026-12-21",
+      "value": 82.23
+    },
+    {
+      "date": "2026-12-22",
+      "value": 83.04
+    },
+    {
+      "date": "2026-12-23",
+      "value": 83.53
+    },
+    {
+      "date": "2026-12-24",
+      "value": 83.95
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 178271027200.0,
-      "pe_ratio": 15.315315,
-      "forward_pe": 19.41965,
+      "market_cap": 176068837376.0,
+      "pe_ratio": 15.126125,
+      "forward_pe": 19.212196,
       "eps_ttm": 5.55,
-      "dividend_yield": 2.93,
+      "dividend_yield": 2.97,
       "profit_margin": 0.40370998,
       "operating_margin": 0.30025998,
-      "price_to_book": 2.8988473,
+      "price_to_book": 2.8630378,
       "return_on_equity": 0.14064
     },
     "quarterly": [
@@ -10105,13 +10109,13 @@
         "revenue": 8090000000.0,
         "operating_income": 2599000000.0,
         "net_income": 4775000000.0,
-        "eps": 2.27673
+        "eps": 2.28
       }
     ]
   },
   "valuation": {
-    "as_of": "2026-11-30",
-    "current_price": 85.0,
+    "as_of": "2026-12-24",
+    "current_price": 83.95,
     "sector": "Utilities",
     "methods": {
       "pe_benchmark": {
@@ -10120,7 +10124,7 @@
         "note": "EPS_TTM × 섹터 P/E (16)"
       },
       "forward_pe_benchmark": {
-        "fair_value": 65.66,
+        "fair_value": 65.54,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (15)"
       },
@@ -10130,8 +10134,8 @@
         "note": "sqrt(22.5 × EPS × 주당순자산)"
       }
     },
-    "fair_value": 76.2,
-    "valuation_gap": 0.1155,
+    "fair_value": 76.16,
+    "valuation_gap": 0.1022,
     "signal": "overvalued",
     "gap_series_weekly": [
       {
@@ -10215,62 +10219,80 @@
       {
         "date": "2026-10-02",
         "price": 76.27,
-        "fair_value": 88.75,
-        "gap": -0.1406
+        "fair_value": 88.8,
+        "gap": -0.1411
       },
       {
         "date": "2026-10-09",
         "price": 76.82,
-        "fair_value": 88.75,
-        "gap": -0.1344
+        "fair_value": 88.8,
+        "gap": -0.1349
       },
       {
         "date": "2026-10-16",
         "price": 79.22,
-        "fair_value": 88.75,
-        "gap": -0.1074
+        "fair_value": 88.8,
+        "gap": -0.1079
       },
       {
         "date": "2026-10-23",
         "price": 81.5,
-        "fair_value": 88.75,
-        "gap": -0.0817
+        "fair_value": 88.8,
+        "gap": -0.0822
       },
       {
         "date": "2026-10-30",
         "price": 83.1,
-        "fair_value": 88.75,
-        "gap": -0.0636
+        "fair_value": 88.8,
+        "gap": -0.0642
       },
       {
         "date": "2026-11-06",
         "price": 86.32,
-        "fair_value": 88.75,
-        "gap": -0.0274
+        "fair_value": 88.8,
+        "gap": -0.0279
       },
       {
         "date": "2026-11-13",
         "price": 84.5,
-        "fair_value": 88.75,
-        "gap": -0.0479
+        "fair_value": 88.8,
+        "gap": -0.0484
       },
       {
         "date": "2026-11-20",
         "price": 82.84,
-        "fair_value": 88.75,
-        "gap": -0.0666
+        "fair_value": 88.8,
+        "gap": -0.0671
       },
       {
         "date": "2026-11-27",
         "price": 84.95,
-        "fair_value": 88.75,
-        "gap": -0.0428
+        "fair_value": 88.8,
+        "gap": -0.0434
       },
       {
-        "date": "2026-11-30",
-        "price": 85.0,
-        "fair_value": 88.75,
-        "gap": -0.0422
+        "date": "2026-12-04",
+        "price": 87.44,
+        "fair_value": 88.8,
+        "gap": -0.0153
+      },
+      {
+        "date": "2026-12-11",
+        "price": 80.04,
+        "fair_value": 88.8,
+        "gap": -0.0986
+      },
+      {
+        "date": "2026-12-18",
+        "price": 82.24,
+        "fair_value": 88.8,
+        "gap": -0.0739
+      },
+      {
+        "date": "2026-12-24",
+        "price": 83.95,
+        "fair_value": 88.8,
+        "gap": -0.0546
       }
     ],
     "qualitative": {

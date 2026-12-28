@@ -4,74 +4,6 @@
   "group": "반도체 — AI 칩 · 설계",
   "series": [
     {
-      "date": "2016-12-01",
-      "value": 25.18
-    },
-    {
-      "date": "2016-12-02",
-      "value": 25.32
-    },
-    {
-      "date": "2016-12-05",
-      "value": 25.53
-    },
-    {
-      "date": "2016-12-06",
-      "value": 25.59
-    },
-    {
-      "date": "2016-12-07",
-      "value": 25.96
-    },
-    {
-      "date": "2016-12-08",
-      "value": 26.18
-    },
-    {
-      "date": "2016-12-09",
-      "value": 25.95
-    },
-    {
-      "date": "2016-12-12",
-      "value": 25.85
-    },
-    {
-      "date": "2016-12-13",
-      "value": 25.83
-    },
-    {
-      "date": "2016-12-14",
-      "value": 25.66
-    },
-    {
-      "date": "2016-12-15",
-      "value": 25.53
-    },
-    {
-      "date": "2016-12-16",
-      "value": 25.54
-    },
-    {
-      "date": "2016-12-19",
-      "value": 25.69
-    },
-    {
-      "date": "2016-12-20",
-      "value": 25.92
-    },
-    {
-      "date": "2016-12-21",
-      "value": 25.78
-    },
-    {
-      "date": "2016-12-22",
-      "value": 25.52
-    },
-    {
-      "date": "2016-12-23",
-      "value": 25.76
-    },
-    {
       "date": "2016-12-27",
       "value": 25.88
     },
@@ -10050,18 +9982,90 @@
     {
       "date": "2026-11-30",
       "value": 306.92
+    },
+    {
+      "date": "2026-12-01",
+      "value": 312.13
+    },
+    {
+      "date": "2026-12-02",
+      "value": 307.1
+    },
+    {
+      "date": "2026-12-03",
+      "value": 306.2
+    },
+    {
+      "date": "2026-12-04",
+      "value": 292.62
+    },
+    {
+      "date": "2026-12-07",
+      "value": 290.14
+    },
+    {
+      "date": "2026-12-08",
+      "value": 307.0
+    },
+    {
+      "date": "2026-12-09",
+      "value": 311.87
+    },
+    {
+      "date": "2026-12-10",
+      "value": 297.33
+    },
+    {
+      "date": "2026-12-11",
+      "value": 300.29
+    },
+    {
+      "date": "2026-12-14",
+      "value": 305.74
+    },
+    {
+      "date": "2026-12-15",
+      "value": 302.26
+    },
+    {
+      "date": "2026-12-16",
+      "value": 307.23
+    },
+    {
+      "date": "2026-12-17",
+      "value": 322.16
+    },
+    {
+      "date": "2026-12-18",
+      "value": 324.33
+    },
+    {
+      "date": "2026-12-21",
+      "value": 322.41
+    },
+    {
+      "date": "2026-12-22",
+      "value": 277.71
+    },
+    {
+      "date": "2026-12-23",
+      "value": 278.68
+    },
+    {
+      "date": "2026-12-24",
+      "value": 279.62
     }
   ],
   "financials": {
     "snapshot": {
-      "market_cap": 84212408320.0,
-      "pe_ratio": 59.25097,
-      "forward_pe": 31.174362,
-      "eps_ttm": 5.18,
+      "market_cap": 76721856512.0,
+      "pe_ratio": 55.590454,
+      "forward_pe": 28.362278,
+      "eps_ttm": 5.03,
       "dividend_yield": 0.0,
       "profit_margin": 0.22514999,
       "operating_margin": 0.29937,
-      "price_to_book": 12.248874,
+      "price_to_book": 11.159357,
       "return_on_equity": 0.22869
     },
     "quarterly": [
@@ -10103,28 +10107,28 @@
     ]
   },
   "valuation": {
-    "as_of": "2026-11-30",
-    "current_price": 306.92,
+    "as_of": "2026-12-24",
+    "current_price": 279.62,
     "sector": "Technology",
     "methods": {
       "pe_benchmark": {
-        "fair_value": 145.04,
+        "fair_value": 140.84,
         "weight": 5.0,
         "note": "EPS_TTM × 섹터 P/E (28)"
       },
       "forward_pe_benchmark": {
-        "fair_value": 216.6,
+        "fair_value": 216.9,
         "weight": 3.0,
         "note": "내재 forward EPS × 섹터 Forward P/E (22)"
       },
       "graham_number": {
-        "fair_value": 54.04,
+        "fair_value": 53.25,
         "weight": 2.0,
         "note": "sqrt(22.5 × EPS × 주당순자산)"
       }
     },
-    "fair_value": 148.31,
-    "valuation_gap": 1.0695,
+    "fair_value": 146.14,
+    "valuation_gap": 0.9134,
     "signal": "expensive",
     "gap_series_weekly": [
       {
@@ -10260,10 +10264,28 @@
         "gap": 1.1578
       },
       {
-        "date": "2026-11-30",
-        "price": 306.92,
+        "date": "2026-12-04",
+        "price": 292.62,
         "fair_value": 140.84,
-        "gap": 1.1792
+        "gap": 1.0777
+      },
+      {
+        "date": "2026-12-11",
+        "price": 300.29,
+        "fair_value": 140.84,
+        "gap": 1.1321
+      },
+      {
+        "date": "2026-12-18",
+        "price": 324.33,
+        "fair_value": 140.84,
+        "gap": 1.3028
+      },
+      {
+        "date": "2026-12-24",
+        "price": 279.62,
+        "fair_value": 140.84,
+        "gap": 0.9854
       }
     ],
     "qualitative": {

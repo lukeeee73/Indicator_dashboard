@@ -33,28 +33,28 @@
         "revenue": null,
         "operating_income": null,
         "net_income": null,
-        "eps": 25.649
+        "eps": null
       },
       {
         "date": "2025-09-30",
         "revenue": 630082000000.0,
         "operating_income": 158459000000.0,
         "net_income": 123825000000.0,
-        "eps": null
+        "eps": -15.137
       },
       {
         "date": "2025-12-31",
         "revenue": 552047000000.0,
         "operating_income": 116139000000.0,
         "net_income": 118538000000.0,
-        "eps": null
+        "eps": 67.811
       },
       {
         "date": "2026-03-31",
         "revenue": 711818000000.0,
         "operating_income": 205644000000.0,
         "net_income": 214290000000.0,
-        "eps": null
+        "eps": 46.765
       },
       {
         "date": "2026-06-30",
@@ -68,7 +68,7 @@
         "revenue": 935067000000.0,
         "operating_income": 295369000000.0,
         "net_income": 212588000000.0,
-        "eps": null
+        "eps": -19.456
       }
     ]
   },
@@ -91,7 +91,14 @@
     "fair_value": 91.46,
     "valuation_gap": 0.8822,
     "signal": "expensive",
-    "gap_series_weekly": [],
+    "gap_series_weekly": [
+      {
+        "date": "2026-09-24",
+        "price": 172.15,
+        "fair_value": 3792.71,
+        "gap": -0.9546
+      }
+    ],
     "qualitative": {
       "as_of": "2026-12-01",
       "narrative_score": -0.1,
